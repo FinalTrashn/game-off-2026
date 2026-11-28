@@ -33,6 +33,8 @@ func _drop_item(name:String):
 	new_item.global_position.x = $"../..".global_position.x
 	
 	get_tree().current_scene.get_node("Items").add_child(new_item)
+	new_item.global_position.z = $"../..".global_position.z -0.2
+	new_item.get_node("Sprite3D").render_priority = new_item.global_position.z * 10
 	item_ui.update_items()
 
 func _swap_items():
