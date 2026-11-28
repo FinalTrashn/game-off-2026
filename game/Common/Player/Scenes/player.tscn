@@ -442,7 +442,7 @@ script = ExtResource("2_tt7f6")
 
 [node name="footsteps" type="AudioStreamPlayer" parent="Sounds" unique_id=43817015]
 stream = ExtResource("4_d5t6h")
-volume_db = 13.525
+volume_db = 5.365
 max_polyphony = 5
 bus = &"Footsteps"
 

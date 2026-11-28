@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://chedhimyqrxl8"]
 
 [ext_resource type="Script" uid="uid://b26g4w1gpv325" path="res://Scenes/Menus/DeathAnimations/death_fungus.gd" id="1_6oumo"]
+[ext_resource type="AudioStream" uid="uid://biou4t7sbem13" path="res://Common/FungusMan/Sounds/dod.ogg" id="2_e6upg"]
 
 [sub_resource type="Animation" id="Animation_6oumo"]
 length = 0.001
@@ -47,6 +48,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6oumo")
+
+[node name="Dod" type="AudioStreamPlayer" parent="." unique_id=714447522]
+stream = ExtResource("2_e6upg")
+volume_db = 10.505
+autoplay = true
+bus = &"Music"
 
 [node name="Label" type="Label" parent="." unique_id=1639022707]
 layout_mode = 0

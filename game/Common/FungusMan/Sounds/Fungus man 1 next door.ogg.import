@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bmnjrg37l5bg2"
+path="res://.godot/imported/Fungus man 1 next door.ogg-ea59cfc31b5bad868e0e6f3fe0f13503.oggvorbisstr"
+
+[deps]
+
+source_file="res://Common/FungusMan/Sounds/Fungus man 1 next door.ogg"
+dest_files=["res://.godot/imported/Fungus man 1 next door.ogg-ea59cfc31b5bad868e0e6f3fe0f13503.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

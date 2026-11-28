@@ -1,7 +1,7 @@
 extends Node
 
 func _ready() -> void:
-	var seed = 2323232
+	var seed: int = Time.get_unix_time_from_system()
 	var spawners = get_tree().get_nodes_in_group("ItemSpawnerRandom")
 	var items: Array = ItemSource.rando_items
 	

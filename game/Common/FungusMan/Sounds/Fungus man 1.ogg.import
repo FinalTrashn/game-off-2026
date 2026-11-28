@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dr5gwnan0ndi8"
+path="res://.godot/imported/Fungus man 1.ogg-bc239066897ac22f689f3e430de1bd9b.oggvorbisstr"
+
+[deps]
+
+source_file="res://Common/FungusMan/Sounds/Fungus man 1.ogg"
+dest_files=["res://.godot/imported/Fungus man 1.ogg-bc239066897ac22f689f3e430de1bd9b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

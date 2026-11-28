@@ -24,6 +24,9 @@ func spawn_item(item_name: String) -> void:
 
 	var new_item = item.instantiate()
 	new_item.set_item_name(item_name)
-
+	
+	#TODO: actually make this using signals when loading finished
+	await get_tree().create_timer(0.5).timeout
+	
 	get_tree().current_scene.get_node("Items").add_child(new_item)
 	new_item.global_position.x = global_position.x

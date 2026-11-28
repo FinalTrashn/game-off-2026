@@ -63,6 +63,8 @@ func _ready() -> void:
 	
 	_pick_new_random_destination()
 	sanity_controller.connect("insanity", on_sanity_change)
+	
+	set_new_time_timer()
 
 
 func _set_destination(destination: Vector3) -> void:
@@ -129,18 +131,21 @@ func collides_with_player(collision_shape: ShapeCast3D) -> bool:
 
 func handle_audio_volumes(delta: float):
 	var distance = abs(get_distance_to_player())
-	
-	if distance <= distance_close:
+
+	if (distance <= distance_close and \
+		sanity_controller.insanity_ratio >= sanity_lethal):
 		#print("Playing close")
 		target_vol_close = 3
 		target_vol_near = 0
 		target_vol_far = 0
-	elif distance <= distance_near:
+	elif (distance <= distance_near and \
+		sanity_controller.insanity_ratio >= sanity_visibility):
 		#print("Playing near")
 		target_vol_close = 0
 		target_vol_near = 3
 		target_vol_far = 0
-	elif distance <= distance_far:
+	elif (distance <= distance_far and \
+		sanity_controller.insanity_ratio >= sanity_visibility):
 		#print("Playing far")
 		target_vol_close = 0
 		target_vol_near = 0
@@ -205,3 +210,38 @@ func _physics_process(delta: float) -> void:
 			# TODO: Play chase sequence starting sound
 			waiting_grace_period = true
 			grace_timer = grace_period
+
+func set_new_time_timer():
+	$AudioStreamPlayer3D/Timer.start(randf_range(30.0,120.0))
+
+
+func _on_timer_timeout() -> void:
+	var audio: AudioStream
+	
+	print("far ",)
+	
+	var far = get_distance_to_player() > 50
+	
+	match randi_range(0,2):
+		0:
+			if far:
+				audio = load("res://Common/FungusMan/Sounds/Fungus man 1 next door.ogg")
+			else:
+				audio = load("res://Common/FungusMan/Sounds/Fungus man 1.ogg")
+		1:
+			if far:
+				audio = load("res://Common/FungusMan/Sounds/Fungus man 2 next door.ogg")
+			else:
+				audio = load("res://Common/FungusMan/Sounds/Fungus man 2.ogg")
+		2:
+			if far:
+				audio = load("res://Common/FungusMan/Sounds/Fungus man 3 next door.ogg")
+			else:
+				audio = load("res://Common/FungusMan/Sounds/Fungus man 3.ogg")
+	
+	$AudioStreamPlayer3D.stream = audio
+	$AudioStreamPlayer3D.play()
+	print("fungi played", audio.resource_path)
+	
+	
+	set_new_time_timer()
