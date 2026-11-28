@@ -47,7 +47,12 @@
 [ext_resource type="PackedScene" uid="uid://cg68jynbc4pkj" path="res://Common/Pedastol/pedastol.tscn" id="33_iycym"]
 [ext_resource type="PackedScene" uid="uid://ca0vl7aultlc0" path="res://Scenes/InGame/Rooms/CL_Backrooms/Backrooms.tscn" id="35_hjtbq"]
 [ext_resource type="PackedScene" uid="uid://bm7to0ayewfbw" path="res://Scenes/InGame/Rooms/CL_Storage/Storage Room.tscn" id="37_8swjn"]
+[ext_resource type="Script" uid="uid://dxmgy4tnxv0uu" path="res://Scenes/InGame/Main/leaver_plate.gd" id="39_fcxey"]
 [ext_resource type="PackedScene" uid="uid://nuomxlpkxtlg" path="res://Scenes/InGame/Rooms/END_Hall/EndHall.tscn" id="40_nfoxi"]
+[ext_resource type="Texture2D" uid="uid://5v456snr4kt6" path="res://Common/buttonPromptInteract.png" id="40_q3e22"]
+[ext_resource type="AudioStream" uid="uid://boof2i1t5ukt3" path="res://Common/Sounds/835881__matustrm__failed.ogg" id="41_as8dp"]
+[ext_resource type="PackedScene" uid="uid://37ep0nc86p6b" path="res://Common/BookShelf/book_shelf.tscn" id="45_aaeh5"]
+[ext_resource type="Script" uid="uid://bk6vrqns640q8" path="res://Scenes/InGame/Rooms/1F_Library/library.gd" id="45_sovg4"]
 [ext_resource type="Script" uid="uid://bn4m2fdxbiewe" path="res://Scenes/InGame/Main/random_item_spawner.gd" id="49_j6idr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_70f0n"]
@@ -224,6 +229,108 @@ albedo_texture = ExtResource("16_mg11r")
 material = SubResource("StandardMaterial3D_62y87")
 size = Vector2(4.51, 6.985)
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_uaa7l"]
+radius = 2.6477907
+
+[sub_resource type="Animation" id="Animation_q3e22"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_as8dp"]
+resource_name = "flip"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 0.96666664),
+"transitions": PackedFloat32Array(9.189581, 1),
+"update": 0,
+"values": [Vector3(0, 3.1415927, 0), Vector3(3.1415927, 3.1415927, 0)]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../AnimationPlayer/use")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [],
+"times": PackedFloat32Array()
+}
+tracks/1/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_aaeh5"]
+_data = {
+&"RESET": SubResource("Animation_q3e22"),
+&"flip": SubResource("Animation_as8dp")
+}
+
+[sub_resource type="Animation" id="Animation_hp4ic"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ButtonPrompt:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.628952, 1.7543498, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_nj4lg"]
+resource_name = "shake"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ButtonPrompt:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.3969048, 0.4969048, 0.5969048),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.628952, 1.7543498, 0), Vector3(0.50009155, 1.7543498, 0), Vector3(0.628952, 1.7543498, 0), Vector3(0.50009155, 1.7543498, 0), Vector3(0.628952, 1.7543498, 0), Vector3(0.50009155, 1.7543498, 0), Vector3(0.628952, 1.7543498, 0)]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimationPlayer/835881MatustrmFailed")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("41_as8dp")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sovg4"]
+_data = {
+&"RESET": SubResource("Animation_hp4ic"),
+&"shake": SubResource("Animation_nj4lg")
+}
+
 [sub_resource type="Curve3D" id="Curve3D_7mt2c"]
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 1.523, 0, 0, 0, 0, 0, 0, 0, -89.338776, 1.6110001, 0),
@@ -293,10 +400,13 @@ transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, -0.5)
 [node name="Leaver" parent="Items" unique_id=623837714 instance=ExtResource("8_4gcju")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 295.05182, 0.20924234, 0.49999997)
 
+[node name="Convex Wine" parent="Items" unique_id=1067764632 instance=ExtResource("8_4gcju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 379.94647, 0, 0)
+
 [node name="Library Key" parent="Items" unique_id=340849504 instance=ExtResource("8_4gcju")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 179.439, 0, 0)
 
-[node name="Fire Axt" parent="Items" unique_id=1067764632 instance=ExtResource("8_4gcju")]
+[node name="Fire Axt" parent="Items" unique_id=1578416029 instance=ExtResource("8_4gcju")]
 transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 55.939613, 0.026367184, 0.16718197)
 
 [node name="Main Entrance Key" parent="Items" unique_id=1262019678 instance=ExtResource("8_4gcju")]
@@ -601,6 +711,7 @@ is_stairs = true
 [node name="StorageRoom Entrance" parent="Rooms/CLMainRoom" unique_id=1245735401 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5012817, 1.0868164, -3.0320754)
 exit = NodePath("../../Storage Room/CLMR Locked")
+always_locked = true
 
 [node name="Coal Locked" parent="Rooms/CLMainRoom" unique_id=205570580 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7860107, 1.0622339, -0.61382675)
@@ -634,6 +745,45 @@ blocked_items = Array[String](["Knive"])
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0881958, 1.121028, -0.700037)
 exit = NodePath("../../CLMainRoom/Boiler Entrance")
 
+[node name="LeaverPlate" type="Area3D" parent="Rooms/Boiler Room" unique_id=1395954457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.575897, 2.312709, -0.96048427)
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("39_fcxey")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rooms/Boiler Room/LeaverPlate" unique_id=1999316572]
+shape = SubResource("SphereShape3D_uaa7l")
+
+[node name="Plate" type="Sprite3D" parent="Rooms/Boiler Room/LeaverPlate" unique_id=1307085526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10716343)
+shaded = true
+texture = ExtResource("16_mg11r")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Rooms/Boiler Room/LeaverPlate/Plate" unique_id=440039498]
+root_node = NodePath("../LeaverBox")
+libraries/ = SubResource("AnimationLibrary_aaeh5")
+
+[node name="use" type="AudioStreamPlayer" parent="Rooms/Boiler Room/LeaverPlate/Plate/AnimationPlayer" unique_id=788632876]
+bus = &"Sounds"
+
+[node name="LeaverBox" type="Node3D" parent="Rooms/Boiler Room/LeaverPlate/Plate" unique_id=1562634457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.040163457)
+
+[node name="Leaver" type="Sprite3D" parent="Rooms/Boiler Room/LeaverPlate/Plate/LeaverBox" unique_id=1272049413]
+transform = Transform3D(0.13310021, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.67789245, 0)
+shaded = true
+texture = ExtResource("16_mg11r")
+
+[node name="ButtonPrompt" type="Sprite3D" parent="Rooms/Boiler Room/LeaverPlate" unique_id=575103363]
+transform = Transform3D(0.09, 0, 0, 0, 0.09, 0, 0, 0, 0.09, 0.628952, 1.7543498, 0)
+texture = ExtResource("40_q3e22")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Rooms/Boiler Room/LeaverPlate" unique_id=619043548]
+libraries/ = SubResource("AnimationLibrary_sovg4")
+
+[node name="835881MatustrmFailed" type="AudioStreamPlayer" parent="Rooms/Boiler Room/LeaverPlate/AnimationPlayer" unique_id=1855265989]
+bus = &"Sounds"
+
 [node name="Coal Room" parent="Rooms" unique_id=66955886 instance=ExtResource("33_1wg2q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 364.6681, 0, 0)
 
@@ -659,6 +809,19 @@ exit = NodePath("../../Storage Room/Backroom Entrance")
 
 [node name="Library" parent="Rooms" unique_id=1799141925 instance=ExtResource("31_phtcn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 326.38254, 0, 0)
+script = ExtResource("45_sovg4")
+
+[node name="Red Shelf" parent="Rooms/Library" unique_id=1510881576 instance=ExtResource("45_aaeh5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.156036, 0.12594378, -0.92633116)
+
+[node name="Green Shelf" parent="Rooms/Library" unique_id=951850212 instance=ExtResource("45_aaeh5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.703705, 0.12594378, -0.92633116)
+
+[node name="Blue Shelf" parent="Rooms/Library" unique_id=1748837333 instance=ExtResource("45_aaeh5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.237854, 0.12594378, -0.92633116)
+
+[node name="Yellow Shelf" parent="Rooms/Library" unique_id=1313043501 instance=ExtResource("45_aaeh5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1438293, 0.12594378, -0.92633116)
 
 [node name="Ball Room Entrance" parent="Rooms/Library" unique_id=2038793098 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6350708, 1.0843271, -0.7358432)
@@ -737,4 +900,6 @@ grow_vertical = 0
 mouse_filter = 0
 texture = ExtResource("16_mg11r")
 
+[connection signal="body_entered" from="Rooms/Boiler Room/LeaverPlate" to="Rooms/Boiler Room/LeaverPlate" method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Rooms/Boiler Room/LeaverPlate" to="Rooms/Boiler Room/LeaverPlate" method="_on_area_3d_body_exited"]
 [connection signal="gui_input" from="CanvasLayer/SanityFill" to="Controller/SanityController" method="_on_sanity_fill_gui_input"]
