@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://4wv56m0kb17e"
+path="res://.godot/imported/Chase (FINAL V2).ogg-338ba0088490d24e5bc98be789f19227.oggvorbisstr"
+
+[deps]
+
+source_file="res://Common/Sounds/Chase (FINAL V2).ogg"
+dest_files=["res://.godot/imported/Chase (FINAL V2).ogg-338ba0088490d24e5bc98be789f19227.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

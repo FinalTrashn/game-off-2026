@@ -19,14 +19,7 @@ extends CharacterBody3D
 @onready var sanity_controller = get_tree().current_scene.get_node("Controller/SanityController")
 
 # AUDIO
-@export var distance_far: float = 35
-@export var distance_near: float = 20
-@export var distance_close: float = 12
-@export var fade: float = 2
-
-@onready var far_audio: AudioStreamPlayer = $"../../Far"
-@onready var near_audio: AudioStreamPlayer = $"../../Near"
-@onready var close_audio: AudioStreamPlayer = $"../../Close"
+@onready var chase_music: AudioStreamPlayer3D = $"../ChaseMusic"
 
 var target_vol_far = 0
 var target_vol_near = 0
@@ -55,10 +48,6 @@ func _ready() -> void:
 	
 	start_global = path_node.to_global(path_node.curve.get_point_position(0))
 	end_global = path_node.to_global(path_node.curve.get_point_position(path_node.curve.point_count - 1))
-	
-	close_audio.volume_linear = 0
-	near_audio.volume_linear = 0
-	far_audio.volume_linear = 0
 	
 	# _pick_new_random_destination()
 	# sanity_controller.connect("insanity", on_sanity_change)
@@ -129,38 +118,6 @@ func collides_with_player(collision_shape: ShapeCast3D) -> bool:
 	# player is visible if in collision and not in front of a wall
 	return not player_is_in_front_of_wall
 
-func handle_audio_volumes(delta: float):
-	var distance = abs(get_distance_to_player())
-
-	if (distance <= distance_close and \
-		sanity_controller.insanity_ratio >= sanity_lethal):
-		#print("Playing close")
-		target_vol_close = 3
-		target_vol_near = 0
-		target_vol_far = 0
-	elif (distance <= distance_near and \
-		sanity_controller.insanity_ratio >= sanity_visibility):
-		#print("Playing near")
-		target_vol_close = 0
-		target_vol_near = 3
-		target_vol_far = 0
-	elif (distance <= distance_far and \
-		sanity_controller.insanity_ratio >= sanity_visibility):
-		#print("Playing far")
-		target_vol_close = 0
-		target_vol_near = 0
-		target_vol_far = 3
-	else:
-		#print("Playing none")
-		target_vol_close = 0
-		target_vol_near = 0
-		target_vol_far = 0
-	
-	# fade audio
-	close_audio.volume_linear = move_toward(close_audio.volume_linear, target_vol_close, fade * delta)
-	near_audio.volume_linear= move_toward(near_audio.volume_linear, target_vol_near, fade * delta)
-	far_audio.volume_linear = move_toward(far_audio.volume_linear, target_vol_far, fade * delta)
-
 
 func _process(delta: float) -> void:
 	if waiting_grace_period:
@@ -179,7 +136,7 @@ func _process(delta: float) -> void:
 		return
 	
 	# Play appropriate audio:
-	handle_audio_volumes(delta)
+	# handle_audio_volumes(delta)
 	
 	# move toward the target point on the path
 	path_follow.progress = move_toward(path_follow.progress, target_progress, current_speed * delta)

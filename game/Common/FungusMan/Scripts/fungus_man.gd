@@ -164,6 +164,9 @@ func handle_audio_volumes(delta: float):
 
 
 func _process(delta: float) -> void:
+	# Play appropriate audio:
+	handle_audio_volumes(delta)
+	
 	if waiting_grace_period:
 		grace_timer -= delta
 		if grace_timer <= 0.0:
@@ -178,9 +181,6 @@ func _process(delta: float) -> void:
 			grace_period_ended = false
 			_pick_new_random_destination()
 		return
-	
-	# Play appropriate audio:
-	handle_audio_volumes(delta)
 	
 	# move toward the target point on the path
 	path_follow.progress = move_toward(path_follow.progress, target_progress, current_speed * delta)
@@ -218,9 +218,9 @@ func set_new_time_timer():
 	$AudioStreamPlayer3D/Timer.start(randf_range(30.0,120.0))
 
 func _set_proper_sprite_animation():
-	if current_speed == chase_speed and sprite.animation != "chase":
+	if current_speed == chase_speed and not is_waiting and not waiting_grace_period and sprite.animation != "chase":
 		sprite.play("chase")
-	elif current_speed == patrol_speed and sprite.animation != "idle":
+	elif current_speed == patrol_speed or is_waiting:
 		sprite.play("idle")
 
 func _on_timer_timeout() -> void:

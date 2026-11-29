@@ -29,9 +29,7 @@
 [ext_resource type="Texture2D" uid="uid://crq4b7skuwsce" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-16.png" id="27_4fnkf"]
 [ext_resource type="Texture2D" uid="uid://3k86813nsm3u" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-17.png" id="28_sfxlr"]
 [ext_resource type="Texture2D" uid="uid://cy2lvemo0mt32" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-18.png" id="29_bq1xt"]
-[ext_resource type="AudioStream" uid="uid://bpthpyye1pnum" path="res://Common/Sounds/Chase (FAR).ogg" id="30_sbffv"]
-[ext_resource type="AudioStream" uid="uid://crpdi541bfukx" path="res://Common/Sounds/Chase (NEAR).ogg" id="31_5l2dv"]
-[ext_resource type="AudioStream" uid="uid://d0w3b27cyi8o1" path="res://Common/Sounds/Chase (CLOSE).ogg" id="32_rbjk0"]
+[ext_resource type="AudioStream" uid="uid://4wv56m0kb17e" path="res://Common/Sounds/Chase (FINAL V2).ogg" id="30_m883d"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_fl6ly"]
 size = Vector3(82.16901, 1, 2)
@@ -274,23 +272,10 @@ collision_mask = 4
 [node name="Collision" type="CollisionShape3D" parent="Path3D/PathFollow3D/FungusMan" unique_id=1522145134]
 shape = SubResource("BoxShape3D_wkp3c")
 
-[node name="Far" type="AudioStreamPlayer" parent="Path3D" unique_id=1192912422]
-stream = ExtResource("30_sbffv")
-autoplay = true
+[node name="ChaseMusic" type="AudioStreamPlayer3D" parent="Path3D/PathFollow3D" unique_id=636803472]
+stream = ExtResource("30_m883d")
+volume_db = 2.5
 bus = &"Music"
-parameters/looping = true
-
-[node name="Near" type="AudioStreamPlayer" parent="Path3D" unique_id=1124161047]
-stream = ExtResource("31_5l2dv")
-autoplay = true
-bus = &"Music"
-parameters/looping = true
-
-[node name="Close" type="AudioStreamPlayer" parent="Path3D" unique_id=1622623576]
-stream = ExtResource("32_rbjk0")
-autoplay = true
-bus = &"Music"
-parameters/looping = true
 
 [connection signal="body_entered" from="chaseTrigger" to="." method="_on_chase_trigger_body_entered"]
 [connection signal="timeout" from="Path3D/PathFollow3D/FungusMan/AudioStreamPlayer3D/Timer" to="Path3D/PathFollow3D/FungusMan" method="_on_timer_timeout"]
