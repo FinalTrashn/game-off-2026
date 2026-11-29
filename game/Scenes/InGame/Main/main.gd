@@ -21,7 +21,7 @@ func finish_intro():
 	$"Rooms/Lab/Surgory Entrance2".always_locked = false
 	
 	%RoomController._reset_rooms_visibility()
-	%RoomController.show_room("Entrence Room")
+	%RoomController.show_room("Entrance Room")
 	
 	$Player/CanvasLayer/Ui/SanityFill.visible = true
 	
