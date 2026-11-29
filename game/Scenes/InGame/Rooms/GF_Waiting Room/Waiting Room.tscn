@@ -31,13 +31,17 @@ size = Vector3(7.8635745, 6.897705, 0.96292114)
 material = ExtResource("4_mrkc7")
 size = Vector2(63.24, 7.015)
 
-[sub_resource type="QuadMesh" id="QuadMesh_gdhdk"]
+[sub_resource type="QuadMesh" id="QuadMesh_kl26i"]
 material = ExtResource("4_mrkc7")
 size = Vector2(14.305, 7.015)
 
 [sub_resource type="QuadMesh" id="QuadMesh_ckxyw"]
 material = ExtResource("4_mrkc7")
 size = Vector2(3.755, 7.015)
+
+[sub_resource type="QuadMesh" id="QuadMesh_gdhdk"]
+material = ExtResource("4_mrkc7")
+size = Vector2(14.305, 7.015)
 
 [sub_resource type="QuadMesh" id="QuadMesh_58dwe"]
 material = ExtResource("4_mrkc7")
@@ -175,7 +179,7 @@ mesh = SubResource("QuadMesh_wn1kk")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=86825131]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, 0.05900383, 0.33773685, 0.019776344)
-mesh = SubResource("QuadMesh_gdhdk")
+mesh = SubResource("QuadMesh_kl26i")
 
 [node name="MeshInstance3D7" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=1674698155]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, 13.118351, 0.33773685, 0.019776344)

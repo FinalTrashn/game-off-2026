@@ -33,7 +33,7 @@ func _on_collision_change(is_colliding: bool, last_collider: Node, new_collider:
 	
 	var new_alpha = 1
 	if currently_on_background_layer:
-		new_alpha = 0.5
+		new_alpha = 0.15
 	
 	_change_opacity_of_wall(last_collider, 1)
 	_change_opacity_of_wall(new_collider, new_alpha)
@@ -55,7 +55,7 @@ func _input(event: InputEvent) -> void:
 		#else:
 			#push_warning("%s has no modulate (not a Sprite3D)" % w.name)
 			
-func _change_opacity_of_wall(wall: Node, alpha: float = 0.5):
+func _change_opacity_of_wall(wall: Node, alpha: float = 0.15):
 	if wall:
 		var children = wall.get_children()
 		#var sprites: Array[Sprite3D]
@@ -64,4 +64,6 @@ func _change_opacity_of_wall(wall: Node, alpha: float = 0.5):
 			if c is Sprite3D:
 				var tween = create_tween()
 				tween.tween_property(c, "modulate:a", alpha, 0.2)
-				#sprites.append(c) #disabled because maybe needed later
+			elif c is MeshInstance3D:
+				var tween = create_tween()
+				tween.tween_property(c, "transparency", 1.0 - alpha, 0.2)
