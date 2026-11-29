@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://hvqi3h6eh183"]
+
+[ext_resource type="Texture2D" uid="uid://i70iqmnovian" path="res://Scenes/InGame/Sprites/wall1.png" id="1_ogul5"]
+
+[resource]
+albedo_texture = ExtResource("1_ogul5")
+uv1_scale = Vector3(0.31, 0.31, 0.31)
+uv1_triplanar = true

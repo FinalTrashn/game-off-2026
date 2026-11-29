@@ -13,10 +13,10 @@ func allows_item(item_name: String) -> bool:
 func spawn_item(item_name: String) -> void:
 	_i_name = item_name
 	if has_item:
-		OS.crash("Spawner %s was given a second item" % name)
+		push_error("Spawner %s was given a second item" % name)
 		return
 	if not allows_item(item_name):
-		OS.crash("Spawner %s is blocked from holding %s" % [name, item_name])
+		push_error("Spawner %s is blocked from holding %s" % [name, item_name])
 		return
 	has_item = true
 
