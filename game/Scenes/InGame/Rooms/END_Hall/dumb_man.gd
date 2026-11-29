@@ -2,12 +2,12 @@ extends CharacterBody3D
 
 @export var patrol_speed: float = 2.0
 @export var investigation_speed: float = 4
-@export var chase_speed: float = 7
+@export var chase_speed: float = 6.8
 @export var wait_time_range: Vector2 = Vector2(1.5, 4.0)
 @export var min_patrol_distance: float = 8.0
 @export var sanity_visibility: float = 0.5
 @export var sanity_lethal: float = 0.7
-@export var grace_period: float = 1.5
+@export var grace_period: float = 0.7
 
 @onready var sprite: AnimatedSprite3D = $Sprite as AnimatedSprite3D
 @onready var path_follow: PathFollow3D = get_parent() as PathFollow3D
@@ -119,11 +119,11 @@ func on_sanity_change(sanity_ratio: float):
 
 
 func collides_with_player(collision_shape: ShapeCast3D) -> bool:
-	if not collision_shape.is_colliding() or not sanity_enough_for_attack:
+	if not collision_shape.is_colliding():
 		return false
 	
 	# check if player is in a safe area
-	var player_is_in_front_of_wall = not layer_controller.currently_on_background_layer and layer_controller.currently_colliding_with_wall
+	var player_is_in_front_of_wall = false
 	# TODO: make collision detected when not fully colliding with wall
 	
 	# player is visible if in collision and not in front of a wall
@@ -175,7 +175,7 @@ func _process(delta: float) -> void:
 		if wait_timer <= 0.0:
 			is_waiting = false
 			grace_period_ended = false
-			_pick_new_random_destination()
+			#_pick_new_random_destination()
 		return
 	
 	# Play appropriate audio:
