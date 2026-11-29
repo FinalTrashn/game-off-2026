@@ -465,7 +465,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.814201, 1.168, -0.9791857)
 exit = NodePath("../../Entrance Room/Entrance")
 
 [node name="CR Entrance" parent="Rooms/Waiting Room" unique_id=1086408560 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.312149, 1.4487033, -2.9609592)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.312149, 1.1840479, -2.8009338)
 exit = NodePath("../../CR/Entrance Waiting Room")
 
 [node name="Up Stairs" parent="Rooms/Waiting Room" unique_id=572772506 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
@@ -478,7 +478,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.828987, 1.1266499, -0.518
 exit = NodePath("../../Lab/Waiting Room Entrance")
 
 [node name="Dining Entrance" parent="Rooms/Waiting Room" unique_id=1775192129 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.325943, 1.4487033, -2.9609592)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.325943, 1.3079879, -2.7839622)
 exit = NodePath("../../Dining/Waiting Room Entrance")
 
 [node name="PileOfWood" parent="Rooms/Waiting Room" unique_id=486290073 instance=ExtResource("14_62y87")]
@@ -539,7 +539,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.3395195, 0, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.323109, 1.129, 0.07394862)
 
 [node name="Entrance Waiting Room" parent="Rooms/CR" unique_id=1590336971 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8223705, 1.129, -0.13319564)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8223705, 0.8882077, -0.9758066)
 exit = NodePath("../../Waiting Room/CR Entrance")
 
 [node name="Surgery" parent="Rooms" unique_id=944143579 instance=ExtResource("14_vvmuv")]
@@ -556,18 +556,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5706787, 0.66182804, -0.274
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.89469, 0, 0)
 
 [node name="Kitchen Entrance" parent="Rooms/Pantry" unique_id=1634902185 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.26921, 1.1373975, -1.0529156)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.26921, 0.82490516, -0.94604874)
 exit = NodePath("../../Kitchen/Pant Entrance")
 
 [node name="Lab" parent="Rooms" unique_id=1209847780 instance=ExtResource("10_1aapj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -213.15051, 0, 0)
 
 [node name="Waiting Room Entrance" parent="Rooms/Lab" unique_id=334820837 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.381027, 1.2466365, -0.57767004)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.381027, 1.1558412, -0.29091638)
 exit = NodePath("../../Waiting Room/Lab Entrance")
 
 [node name="Surgory Entrance2" parent="Rooms/Lab" unique_id=1191275570 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.000137, 1.2466365, -0.57767004)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.000137, 1.0223037, -0.36233371)
 exit = NodePath("../../Surgery/Lab Entrance")
 
 [node name="Shrooms" parent="Rooms/Lab" unique_id=256874706 instance=ExtResource("8_4gcju")]
@@ -672,12 +672,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -353.83597, 0, 0)
 script = ExtResource("31_yrjik")
 
 [node name="Library Entrance" parent="Rooms/Ball Room" unique_id=326138549 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.542267, 1.0216475, -2.4949522)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.542267, 1.1238352, -3.098936)
 exit = NodePath("../../Library/Ball Room Entrance")
 item_required = "Library Key"
 
 [node name="1FMH Entrance" parent="Rooms/Ball Room" unique_id=1047133612 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.61676, 1.0633671, -2.6418014)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.61676, 1.0633671, -3.1093152)
 exit = NodePath("../../1 Floor Main Hall/Ball Entrance")
 
 [node name="hiddenroom" type="StaticBody3D" parent="Rooms/Ball Room" unique_id=500971198]
@@ -757,7 +757,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0881958, 1.121028, -0.70003
 exit = NodePath("../../CLMainRoom/Boiler Entrance")
 
 [node name="LeaverPlate" type="Area3D" parent="Rooms/Boiler Room" unique_id=1395954457]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.575897, 2.312709, -0.96048427)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.575897, 2.312709, -1.2948782)
 collision_layer = 0
 collision_mask = 4
 script = ExtResource("39_fcxey")
@@ -778,7 +778,7 @@ libraries/ = SubResource("AnimationLibrary_aaeh5")
 bus = &"Sounds"
 
 [node name="LeaverBox" type="Node3D" parent="Rooms/Boiler Room/LeaverPlate/Plate" unique_id=1562634457]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1634521, 0, 0.12723112)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1634521, 0, 0.34996593)
 
 [node name="Leaver" type="Sprite3D" parent="Rooms/Boiler Room/LeaverPlate/Plate/LeaverBox" unique_id=1272049413]
 transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, -3.3698063, 0)
@@ -823,22 +823,22 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 326.38254, 0, 0)
 script = ExtResource("45_sovg4")
 
 [node name="Red Shelf" parent="Rooms/Library" unique_id=1510881576 instance=ExtResource("45_aaeh5")]
-transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.27, -8.156036, 1.508565, -0.92633116)
+transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.27, -8.156036, 1.508565, -0.8148185)
 item_needed = "Red Book"
 img = ExtResource("49_j8ex3")
 
 [node name="Green Shelf" parent="Rooms/Library" unique_id=951850212 instance=ExtResource("45_aaeh5")]
-transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.27, -4.703705, 1.508565, -0.92633116)
+transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.27, -4.703705, 1.508565, -0.8148185)
 item_needed = "Green Book"
 img = ExtResource("50_l6rpe")
 
 [node name="Blue Shelf" parent="Rooms/Library" unique_id=1748837333 instance=ExtResource("45_aaeh5")]
-transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.27, 3.237854, 1.508565, -0.92633116)
+transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.27, 3.237854, 1.508565, -0.8148185)
 item_needed = "Blue Book"
 img = ExtResource("51_sdp5e")
 
 [node name="Ball Room Entrance" parent="Rooms/Library" unique_id=2038793098 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6350708, 1.0843271, -0.7358432)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6350708, 1.3074149, -0.7358432)
 exit = NodePath("../../Ball Room/Library Entrance")
 
 [node name="Storage Room" parent="Rooms" unique_id=86460571 instance=ExtResource("37_8swjn")]

@@ -206,17 +206,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.877172, 3.4118652, 0.97153
 shape = SubResource("BoxShape3D_4s1x6")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Walls" unique_id=1397627827]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.19882369, 0.8917179)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -0.050786138, 0.8917179)
 mesh = SubResource("QuadMesh_n7tln")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Walls" unique_id=344787760]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.745963, -1.1430902)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4867887, -1.1430902)
 mesh = SubResource("QuadMesh_uaa7l")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Walls" unique_id=1074486675]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15.786354, 3.745963, 0.9564848)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15.786354, 3.4867887, 0.9564848)
 mesh = SubResource("QuadMesh_txkyv")
 
 [node name="MeshInstance3D4" type="MeshInstance3D" parent="Walls" unique_id=1957379370]
-transform = Transform3D(0, 0, -1.0000001, 0, 1, 0, 1.0000001, 0, 0, 15.834461, 3.745963, 0.9564848)
+transform = Transform3D(0, 0, -1.0000001, 0, 1, 0, 1.0000001, 0, 0, 15.834461, 3.4867887, 0.9564848)
 mesh = SubResource("QuadMesh_txkyv")
