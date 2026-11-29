@@ -10,7 +10,6 @@ var ending_overlay: TextureRect
 var gradient: GradientTexture2D
 
 func _ready() -> void:
-	await get_tree().create_timer(0.5).timeout #after this should run later
 	ending_overlay = player.get_node("CanvasLayer/Overlays/EndingFadeOut")
 	gradient = ending_overlay.texture
 

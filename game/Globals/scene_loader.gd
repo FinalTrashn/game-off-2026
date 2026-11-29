@@ -62,7 +62,7 @@ func _run(path: String, properties: Dictionary) -> void:
 
 	# Only show the loading screen if we actually have to wait
 	if status != ResourceLoader.THREAD_LOAD_LOADED or min_loading_time > 0.0:
-		_swap_scene((load(LOADING_SCREEN) as PackedScene).instantiate())
+		await _swap_scene((load(LOADING_SCREEN) as PackedScene).instantiate())
 		await _fade(0.0)
 
 		var elapsed := 0.0
@@ -97,7 +97,7 @@ func _run(path: String, properties: Dictionary) -> void:
 		else:
 			push_warning("SceneLoader: '%s' has no property '%s'" % [path, key])
 
-	_swap_scene(scene)
+	await _swap_scene(scene)
 	await _fade(0.0)  # new scene fades in
 	busy = false
 
@@ -133,11 +133,15 @@ func _process(_delta: float) -> void:
 
 func _swap_scene(new_scene: Node) -> void:
 	var tree := get_tree()
-	var old := tree.current_scene
-	tree.root.add_child(new_scene)
-	tree.current_scene = new_scene
-	if old:
-		old.queue_free()
+	var err := tree.change_scene_to_node(new_scene)
+	if err != OK:
+		push_error("SceneLoader: could not switch scene (error %d)" % err)
+		return
+
+	# The actual swap happens at the end of the frame. scene_changed fires only
+	# after the new scene is in the tree, is current_scene, and every _ready()
+	# has run. Waiting here means nothing ever sees a half-swapped scene.
+	await tree.scene_changed
 
 
 func _set_progress(value: float) -> void:

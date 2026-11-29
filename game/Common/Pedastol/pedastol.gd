@@ -10,7 +10,9 @@ var _player_in = false
 signal holding_changed(item: String)
 
 func _ready() -> void:
-	get_tree().create_timer(0.5).timeout.connect(_updateGui)#because otherwise the signals arent connected yet
+	# Deferred calls run at the end of the frame, after every node's _ready(),
+	# so the rooms have already connected to holding_changed.
+	call_deferred("_updateGui")
 	
 
 func _physics_process(delta: float) -> void:
