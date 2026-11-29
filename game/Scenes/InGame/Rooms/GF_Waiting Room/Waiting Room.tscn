@@ -15,6 +15,14 @@ size = Vector3(11.869995, 1.1855469, 1)
 material = ExtResource("3_ckxyw")
 size = Vector2(84.6, 4)
 
+[sub_resource type="QuadMesh" id="QuadMesh_607mn"]
+material = ExtResource("4_mrkc7")
+size = Vector2(11.48, 7.015)
+
+[sub_resource type="QuadMesh" id="QuadMesh_wn1kk"]
+material = ExtResource("4_mrkc7")
+size = Vector2(63.24, 7.015)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_b6oc8"]
 size = Vector3(14.017578, 6.897705, 0.96292114)
 
@@ -26,10 +34,6 @@ size = Vector3(0.5605469, 6.015747, 3.6120605)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cjcln"]
 size = Vector3(7.8635745, 6.897705, 0.96292114)
-
-[sub_resource type="QuadMesh" id="QuadMesh_wn1kk"]
-material = ExtResource("4_mrkc7")
-size = Vector2(63.24, 7.015)
 
 [sub_resource type="QuadMesh" id="QuadMesh_kl26i"]
 material = ExtResource("4_mrkc7")
@@ -46,10 +50,6 @@ size = Vector2(14.305, 7.015)
 [sub_resource type="QuadMesh" id="QuadMesh_58dwe"]
 material = ExtResource("4_mrkc7")
 size = Vector2(24.485, 7.015)
-
-[sub_resource type="QuadMesh" id="QuadMesh_607mn"]
-material = ExtResource("4_mrkc7")
-size = Vector2(11.48, 7.015)
 
 [sub_resource type="QuadMesh" id="QuadMesh_cx3q7"]
 material = ExtResource("4_mrkc7")
@@ -149,6 +149,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.591199, 0.656, 0.5)
 [node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=87022945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, -45.7787, 3.1524067, -1.1737595)
+mesh = SubResource("QuadMesh_607mn")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=204445889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, 0.027677536, 3.1524067, -1.8464899)
+mesh = SubResource("QuadMesh_wn1kk")
+
 [node name="TrennerWall" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.78275, 2.8146698, 0)
 collision_layer = 2
@@ -173,10 +181,6 @@ shape = SubResource("BoxShape3D_uaa7l")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -64.70238, 0, 0)
 shape = SubResource("BoxShape3D_cjcln")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=204445889]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, -16.755072, 0.33773685, -1.8464899)
-mesh = SubResource("QuadMesh_wn1kk")
-
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=86825131]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, 0.05900383, 0.33773685, 0.019776344)
 mesh = SubResource("QuadMesh_kl26i")
@@ -192,10 +196,6 @@ mesh = SubResource("QuadMesh_gdhdk")
 [node name="MeshInstance3D4" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=1689386263]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, -44.667366, 0.33773685, 0.019776344)
 mesh = SubResource("QuadMesh_58dwe")
-
-[node name="MeshInstance3D5" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=87022945]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, -62.56145, 0.33773685, -1.1737595)
-mesh = SubResource("QuadMesh_607mn")
 
 [node name="MeshInstance3D6" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=259244277]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, -64.55467, 0.35228944, 0.42498398)

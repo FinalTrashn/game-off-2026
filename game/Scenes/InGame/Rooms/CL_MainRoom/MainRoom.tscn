@@ -3,6 +3,10 @@
 [ext_resource type="Material" uid="uid://b8n8be2sxciq" path="res://Scenes/InGame/Sprites/floor2.tres" id="1_x7tf7"]
 [ext_resource type="Material" uid="uid://xrwxtrqrdl0k" path="res://Scenes/InGame/Sprites/wall2.tres" id="2_x7tf7"]
 
+[sub_resource type="QuadMesh" id="QuadMesh_ki5dq"]
+material = ExtResource("2_x7tf7")
+size = Vector2(40.215, 7.455)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(40.38501, 1.1855469, 1)
 
@@ -15,10 +19,6 @@ size = Vector3(36.929703, 7.723633, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4s1x6"]
 size = Vector3(0.07090759, 7.8237305, 2.1403809)
-
-[sub_resource type="QuadMesh" id="QuadMesh_ki5dq"]
-material = ExtResource("2_x7tf7")
-size = Vector2(40.215, 7.455)
 
 [sub_resource type="QuadMesh" id="QuadMesh_3ayto"]
 material = ExtResource("2_x7tf7")
@@ -57,6 +57,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 
 [node name="Background" type="Node3D" parent="BackgroundLayer" unique_id=550256398]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4840813, 0, -1)
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="BackgroundLayer/Background" unique_id=405162392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4840813, 3.4131827, -0.2488668)
+mesh = SubResource("QuadMesh_ki5dq")
 
 [node name="Floor" type="Node3D" parent="BackgroundLayer" unique_id=763499834]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
@@ -118,10 +122,6 @@ shape = SubResource("BoxShape3D_4s1x6")
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="Walls" unique_id=1764259673]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7683836, 3.4118652, -0.037253857)
 shape = SubResource("BoxShape3D_4s1x6")
-
-[node name="MeshInstance3D3" type="MeshInstance3D" parent="Walls" unique_id=405162392]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4131827, -1.225172)
-mesh = SubResource("QuadMesh_ki5dq")
 
 [node name="MeshInstance3D5" type="MeshInstance3D" parent="Walls" unique_id=643998039]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6403651, 3.4131827, 1.0769134)
