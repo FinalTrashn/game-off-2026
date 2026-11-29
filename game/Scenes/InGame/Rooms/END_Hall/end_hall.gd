@@ -1,6 +1,29 @@
 extends Node3D
 
+@export var vignette_max_out: float = 2
+@export var vignette_max_in: float = 0.501
+
+@onready var player = get_tree().current_scene.get_node("Player")
+@onready var ending_overlay: TextureRect = player.get_node("CanvasLayer/Overlays/EndingFadeOut")
+@onready var gradient: GradientTexture2D = ending_overlay.texture
+
+var chase_began = false
+var progress = 0 # between 0 and 1
 
 func _on_chase_trigger_body_entered(body: Node3D) -> void:
 	if body.name == "Player":
-		$Path3D/PathFollow3D/DumbMan.active = true
+		player.stamina_drain *= 0.5
+		player.current_stamina = player.max_stamina
+		
+		chase_began = true
+
+func _process(delta: float) -> void:
+	if chase_began:
+		progress += delta * 0.1
+		gradient.fill_to.x = lerp(vignette_max_out, vignette_max_in, progress)
+		gradient.fill_to.x = lerp(0, vignette_max_in, progress)
+		ending_overlay.modulate.a = progress
+		
+		if progress >= 1:
+			print("ROLL CREDITS")
+			#TODO: Credits

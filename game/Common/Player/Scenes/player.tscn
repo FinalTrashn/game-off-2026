@@ -466,6 +466,16 @@ _data = {
 &"fade_out_in": SubResource("Animation_0eqiv")
 }
 
+[sub_resource type="Gradient" id="Gradient_g0mnb"]
+interpolation_mode = 2
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 0.9019608)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_dp21v"]
+gradient = SubResource("Gradient_g0mnb")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(2, 0)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_fl6ly"]
 
 [node name="Player" type="CharacterBody3D" unique_id=2079493257 node_paths=PackedStringArray("stamina_bar", "blink_player")]
@@ -855,6 +865,17 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("25_vb7bj")
+
+[node name="EndingFadeOut" type="TextureRect" parent="CanvasLayer/Overlays" unique_id=1886997554]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_dp21v")
 
 [node name="WallCollider" type="ShapeCast3D" parent="." unique_id=837483549]
 transform = Transform3D(1.73, 0, 0, 0, 0.165, 0, 0, 0, 6.235, 0.09130931, 0, 0)

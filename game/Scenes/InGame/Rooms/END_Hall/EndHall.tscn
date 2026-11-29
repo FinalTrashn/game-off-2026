@@ -2,8 +2,36 @@
 
 [ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="1_dk2nm"]
 [ext_resource type="Script" uid="uid://bvm6da5r2yyi6" path="res://Scenes/InGame/Rooms/END_Hall/end_hall.gd" id="1_fti57"]
-[ext_resource type="Texture2D" uid="uid://cji3nxdfkbx88" path="res://Common/FungusMan/Sprites/fungi1.png" id="3_87hnw"]
 [ext_resource type="Script" uid="uid://cxijdtmtrx5eg" path="res://Scenes/InGame/Rooms/END_Hall/dumb_man.gd" id="3_kd3m4"]
+[ext_resource type="Texture2D" uid="uid://dy05pkfg3dj0k" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-1.png" id="4_m883d"]
+[ext_resource type="Texture2D" uid="uid://cuuel02lpipnt" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-2.png" id="5_mg6u8"]
+[ext_resource type="Texture2D" uid="uid://bf5i8jkq24btw" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-3.png" id="6_sbffv"]
+[ext_resource type="Texture2D" uid="uid://dpx3lntrgby74" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-4.png" id="7_5l2dv"]
+[ext_resource type="Texture2D" uid="uid://bvaekox3mu351" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-5.png" id="8_rbjk0"]
+[ext_resource type="Texture2D" uid="uid://bb7d2lg0g3rr6" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-6.png" id="9_ge44c"]
+[ext_resource type="Texture2D" uid="uid://ci2qckytpvy72" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-7.png" id="10_5dg0k"]
+[ext_resource type="Texture2D" uid="uid://rrhacwx08kg3" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-8.png" id="11_2tjct"]
+[ext_resource type="Texture2D" uid="uid://cbrbnja14tg0s" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-1.png" id="12_a28rt"]
+[ext_resource type="Texture2D" uid="uid://byx83rgqfntfw" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-2.png" id="13_f0882"]
+[ext_resource type="Texture2D" uid="uid://dqaxdu1w6ixb3" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-3.png" id="14_a2kug"]
+[ext_resource type="Texture2D" uid="uid://b0r3hg26w2fmg" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-4.png" id="15_qptcb"]
+[ext_resource type="Texture2D" uid="uid://cvktr1ragyklf" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-5.png" id="16_6hg8n"]
+[ext_resource type="Texture2D" uid="uid://d320ucl2pwppp" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-6.png" id="17_4fco2"]
+[ext_resource type="Texture2D" uid="uid://dq8v3fpd8jmnx" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-7.png" id="18_lmaew"]
+[ext_resource type="Texture2D" uid="uid://brgqfbfl27j7x" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-8.png" id="19_kumdd"]
+[ext_resource type="Texture2D" uid="uid://bgrlhlwger0de" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-9.png" id="20_p00fp"]
+[ext_resource type="Texture2D" uid="uid://15j64wbioxc2" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-10.png" id="21_cqy3k"]
+[ext_resource type="Texture2D" uid="uid://c41hqy5wxs6rn" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-11.png" id="22_2e3ea"]
+[ext_resource type="Texture2D" uid="uid://b3gj7l8dmb734" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-12.png" id="23_mdgit"]
+[ext_resource type="Texture2D" uid="uid://vne78lktnjsc" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-13.png" id="24_5a430"]
+[ext_resource type="Texture2D" uid="uid://3xt2cjgvjxje" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-14.png" id="25_ipavg"]
+[ext_resource type="Texture2D" uid="uid://dfoh6fbcjjtaq" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-15.png" id="26_tjm4t"]
+[ext_resource type="Texture2D" uid="uid://crq4b7skuwsce" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-16.png" id="27_4fnkf"]
+[ext_resource type="Texture2D" uid="uid://3k86813nsm3u" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-17.png" id="28_sfxlr"]
+[ext_resource type="Texture2D" uid="uid://cy2lvemo0mt32" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-18.png" id="29_bq1xt"]
+[ext_resource type="AudioStream" uid="uid://bpthpyye1pnum" path="res://Common/Sounds/Chase (FAR).ogg" id="30_sbffv"]
+[ext_resource type="AudioStream" uid="uid://crpdi541bfukx" path="res://Common/Sounds/Chase (NEAR).ogg" id="31_5l2dv"]
+[ext_resource type="AudioStream" uid="uid://d0w3b27cyi8o1" path="res://Common/Sounds/Chase (CLOSE).ogg" id="32_rbjk0"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_fl6ly"]
 size = Vector3(63.698, 1, 2)
@@ -26,10 +54,110 @@ radius = 8.513
 
 [sub_resource type="Curve3D" id="Curve3D_fti57"]
 _data = {
-"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 64.955, 0, 0),
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 65.925, 0, 0),
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ahd6l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_m883d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mg6u8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_sbffv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5l2dv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rbjk0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ge44c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5dg0k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_2tjct")
+}],
+"loop": 1,
+"name": &"chase",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_a28rt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_f0882")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_a2kug")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_qptcb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6hg8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_4fco2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_lmaew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_kumdd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_p00fp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_cqy3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_2e3ea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_mdgit")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_5a430")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ipavg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_tjm4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_4fnkf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_sfxlr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_bq1xt")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yenn0"]
+size = Vector3(1, 1, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jtr07"]
+size = Vector3(16, 1, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wkp3c"]
+size = Vector3(2, 4.5, 1)
 
 [node name="?" type="Node3D" unique_id=848268648]
 script = ExtResource("1_fti57")
@@ -100,24 +228,67 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.87837, 3.4118652, 0.728371
 shape = SubResource("BoxShape3D_pikvx")
 
 [node name="chaseTrigger" type="Area3D" parent="." unique_id=931111728]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.27042, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.200066, 1.644712, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="chaseTrigger" unique_id=223571322]
 shape = SubResource("SphereShape3D_uaa7l")
 
 [node name="Path3D" type="Path3D" parent="." unique_id=1811074669]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.01899, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.190742, 2.7074482, 0)
 curve = SubResource("Curve3D_fti57")
 
 [node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=1363410955]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+rotation_mode = 0
+loop = false
 
-[node name="DumbMan" type="CharacterBody3D" parent="Path3D/PathFollow3D" unique_id=996617487]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4690173, 0)
+[node name="FungusMan" type="CharacterBody3D" parent="Path3D/PathFollow3D" unique_id=1945170303]
+collision_layer = 8
 script = ExtResource("3_kd3m4")
 
-[node name="Sprite" type="Sprite3D" parent="Path3D/PathFollow3D/DumbMan" unique_id=1444339686]
-transform = Transform3D(-1.4206201e-08, 0, -0.544, 0, 0.29299998, 0, 0.325, 0, -2.3778997e-08, 0, 0, 0)
-texture = ExtResource("3_87hnw")
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Path3D/PathFollow3D/FungusMan" unique_id=1321237260]
+volume_db = 80.0
+
+[node name="Timer" type="Timer" parent="Path3D/PathFollow3D/FungusMan/AudioStreamPlayer3D" unique_id=768046910]
+one_shot = true
+
+[node name="Sprite" type="AnimatedSprite3D" parent="Path3D/PathFollow3D/FungusMan" unique_id=1526063818]
+transform = Transform3D(0.38, 0, 0, 0, 0.345, 0, 0, 0, 0.635, 0, 0, 0)
+shaded = true
+sprite_frames = SubResource("SpriteFrames_ahd6l")
+animation = &"idle"
+
+[node name="PlayerCollider" type="ShapeCast3D" parent="Path3D/PathFollow3D/FungusMan" unique_id=488402891]
+transform = Transform3D(1.54, 0, 0, 0, 4.835, 0, 0, 0, 1, 0, 0, 0.675)
+shape = SubResource("BoxShape3D_yenn0")
+target_position = Vector3(0, 0, 0)
+collision_mask = 4
+
+[node name="VisionCollider" type="ShapeCast3D" parent="Path3D/PathFollow3D/FungusMan" unique_id=178647779]
+transform = Transform3D(3.815, 0, 0, 0, 4.835, 0, 0, 0, 1, 24.78, 0, 0.675)
+shape = SubResource("BoxShape3D_jtr07")
+target_position = Vector3(0, 0, 0)
+collision_mask = 4
+
+[node name="Collision" type="CollisionShape3D" parent="Path3D/PathFollow3D/FungusMan" unique_id=1522145134]
+shape = SubResource("BoxShape3D_wkp3c")
+
+[node name="Far" type="AudioStreamPlayer" parent="Path3D" unique_id=1192912422]
+stream = ExtResource("30_sbffv")
+autoplay = true
+bus = &"Music"
+parameters/looping = true
+
+[node name="Near" type="AudioStreamPlayer" parent="Path3D" unique_id=1124161047]
+stream = ExtResource("31_5l2dv")
+autoplay = true
+bus = &"Music"
+parameters/looping = true
+
+[node name="Close" type="AudioStreamPlayer" parent="Path3D" unique_id=1622623576]
+stream = ExtResource("32_rbjk0")
+autoplay = true
+bus = &"Music"
+parameters/looping = true
 
 [connection signal="body_entered" from="chaseTrigger" to="." method="_on_chase_trigger_body_entered"]
+[connection signal="timeout" from="Path3D/PathFollow3D/FungusMan/AudioStreamPlayer3D/Timer" to="Path3D/PathFollow3D/FungusMan" method="_on_timer_timeout"]
