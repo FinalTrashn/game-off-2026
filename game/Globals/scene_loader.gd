@@ -19,6 +19,7 @@ var busy := false
 
 var _overlay: ColorRect
 var _tween: Tween
+var _fade_target_alpha: float = 0.0
 
 
 func _ready() -> void:
@@ -28,6 +29,7 @@ func _ready() -> void:
 	add_child(layer)
 
 	_overlay = ColorRect.new()
+	_overlay.name = "FadeOverlay"
 	_overlay.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_overlay.modulate.a = 0.0
 	_overlay.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -103,14 +105,29 @@ func _run(path: String, properties: Dictionary) -> void:
 func _fade(target_alpha: float) -> void:
 	if _tween:
 		_tween.kill()
+
+	_fade_target_alpha = target_alpha
 	_overlay.color = fade_color
-	_overlay.mouse_filter = Control.MOUSE_FILTER_STOP  # block clicks while fading
+	_overlay.mouse_filter = (
+		Control.MOUSE_FILTER_STOP if target_alpha > 0.0
+		else Control.MOUSE_FILTER_IGNORE
+	)
 
 	_tween = create_tween()
 	_tween.tween_property(_overlay, "modulate:a", target_alpha, fade_time)
 	await _tween.finished
 
-	if target_alpha == 0.0:
+	_overlay.mouse_filter = (
+		Control.MOUSE_FILTER_STOP if target_alpha > 0.0
+		else Control.MOUSE_FILTER_IGNORE
+	)
+
+func _process(_delta: float) -> void:
+	if (
+		_overlay != null
+		and _fade_target_alpha <= 0.0
+		and _overlay.modulate.a < 0.01
+	):
 		_overlay.mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 
