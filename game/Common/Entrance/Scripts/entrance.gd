@@ -25,7 +25,7 @@ func _ready() -> void:
 		unlocked = true
 	
 	if !exit:
-		push_error("Entrance in ",parent_room.name, " has no exit")
+		push_warning("Entrance in ",parent_room.name, " has no exit")
 	
 	if is_stairs:
 		$Sprite.texture = load("res://Common/Entrance/Sprites/buttonPromptKeyboard.png")

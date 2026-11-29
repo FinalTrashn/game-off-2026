@@ -348,17 +348,6 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Gradient" id="Gradient_8kos1"]
-interpolation_mode = 2
-offsets = PackedFloat32Array(0.35, 1)
-colors = PackedColorArray(0, 0, 0, 0, 0.101960786, 0.011764706, 0.07058824, 0.9019608)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_fl6ly"]
-gradient = SubResource("Gradient_8kos1")
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.95, 0.5)
-
 [node name="Main" type="Node3D" unique_id=848268648]
 script = ExtResource("1_sdp5e")
 
@@ -916,32 +905,5 @@ script = ExtResource("16_ng53i")
 [node name="RandomItemSpawner" type="Node" parent="Controller" unique_id=1598963348]
 script = ExtResource("49_j6idr")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2042959778]
-
-[node name="SanityFilter" type="TextureRect" parent="CanvasLayer" unique_id=2092454591]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-texture = SubResource("GradientTexture2D_fl6ly")
-
-[node name="SanityFill" type="TextureRect" parent="CanvasLayer" unique_id=962290768]
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -192.0
-offset_top = -188.0
-offset_right = -18.0
-offset_bottom = -14.0
-grow_horizontal = 0
-grow_vertical = 0
-mouse_filter = 0
-texture = ExtResource("16_mg11r")
-
 [connection signal="body_entered" from="Rooms/Boiler Room/LeaverPlate" to="Rooms/Boiler Room/LeaverPlate" method="_on_area_3d_body_entered"]
 [connection signal="body_exited" from="Rooms/Boiler Room/LeaverPlate" to="Rooms/Boiler Room/LeaverPlate" method="_on_area_3d_body_exited"]
-[connection signal="gui_input" from="CanvasLayer/SanityFill" to="Controller/SanityController" method="_on_sanity_fill_gui_input"]

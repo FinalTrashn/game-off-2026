@@ -381,6 +381,17 @@ _data = {
 &"fadein": SubResource("Animation_81r3h")
 }
 
+[sub_resource type="Gradient" id="Gradient_8kos1"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.35, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0.101960786, 0.011764706, 0.07058824, 0.9019608)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_g0mnb"]
+gradient = SubResource("Gradient_8kos1")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.95, 0.5)
+
 [sub_resource type="Animation" id="Animation_tb3la"]
 length = 0.001
 tracks/0/type = "value"
@@ -713,6 +724,82 @@ vertical_alignment = 1
 [node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer/Ui/RoomName" unique_id=950595974]
 libraries/ = SubResource("AnimationLibrary_g0mnb")
 
+[node name="SanityFilter" type="TextureRect" parent="CanvasLayer/Ui" unique_id=1214026995]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_g0mnb")
+
+[node name="SanityFill" type="TextureRect" parent="CanvasLayer/Ui" unique_id=1757009901]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -192.0
+offset_top = -188.0
+offset_right = -18.0
+offset_bottom = -14.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 0
+texture = ExtResource("54_rcdul")
+
+[node name="Debug" type="Panel" parent="CanvasLayer/Ui" unique_id=995190179]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("52_erxw7")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Ui/Debug" unique_id=1331711124]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fast" type="CheckBox" parent="CanvasLayer/Ui/Debug/VBoxContainer" unique_id=541914073]
+layout_mode = 2
+text = "Fast Boy"
+
+[node name="killFuingus" type="Button" parent="CanvasLayer/Ui/Debug/VBoxContainer" unique_id=432163001]
+layout_mode = 2
+text = "Kill fungus"
+
+[node name="DisableSanity" type="Button" parent="CanvasLayer/Ui/Debug/VBoxContainer" unique_id=1307570766]
+layout_mode = 2
+text = "Disable Insanity"
+
+[node name="OpenSecretBall" type="Button" parent="CanvasLayer/Ui/Debug/VBoxContainer" unique_id=1979310539]
+layout_mode = 2
+text = "OpenSecretBall
+"
+
+[node name="g" type="HBoxContainer" parent="CanvasLayer/Ui/Debug/VBoxContainer" unique_id=626959318]
+layout_mode = 2
+
+[node name="give" type="LineEdit" parent="CanvasLayer/Ui/Debug/VBoxContainer/g" unique_id=1258509095]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "give"
+
+[node name="Button" type="Button" parent="CanvasLayer/Ui/Debug/VBoxContainer/g" unique_id=1738367188]
+layout_mode = 2
+text = "G"
+
+[node name="Finish Intro" type="Button" parent="CanvasLayer/Ui/Debug/VBoxContainer" unique_id=52608792]
+layout_mode = 2
+text = "Finish Intro"
+
 [node name="Overlays" type="Control" parent="CanvasLayer" unique_id=520609969]
 process_mode = 3
 layout_mode = 3
@@ -721,6 +808,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 
 [node name="IntroAnimation" type="ColorRect" parent="CanvasLayer/Overlays" unique_id=149548269]
 process_mode = 3
@@ -766,56 +854,6 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("25_vb7bj")
 
-[node name="Debug" type="Panel" parent="CanvasLayer/Overlays" unique_id=995190179]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-script = ExtResource("52_erxw7")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Overlays/Debug" unique_id=1331711124]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Fast" type="CheckBox" parent="CanvasLayer/Overlays/Debug/VBoxContainer" unique_id=541914073]
-layout_mode = 2
-text = "Fast Boy"
-
-[node name="killFuingus" type="Button" parent="CanvasLayer/Overlays/Debug/VBoxContainer" unique_id=432163001]
-layout_mode = 2
-text = "Kill fungus"
-
-[node name="DisableSanity" type="Button" parent="CanvasLayer/Overlays/Debug/VBoxContainer" unique_id=1307570766]
-layout_mode = 2
-text = "Disable Insanity"
-
-[node name="OpenSecretBall" type="Button" parent="CanvasLayer/Overlays/Debug/VBoxContainer" unique_id=1979310539]
-layout_mode = 2
-text = "OpenSecretBall
-"
-
-[node name="g" type="HBoxContainer" parent="CanvasLayer/Overlays/Debug/VBoxContainer" unique_id=626959318]
-layout_mode = 2
-
-[node name="give" type="LineEdit" parent="CanvasLayer/Overlays/Debug/VBoxContainer/g" unique_id=1258509095]
-layout_mode = 2
-size_flags_horizontal = 3
-placeholder_text = "give"
-
-[node name="Button" type="Button" parent="CanvasLayer/Overlays/Debug/VBoxContainer/g" unique_id=1738367188]
-layout_mode = 2
-text = "G"
-
-[node name="Finish Intro" type="Button" parent="CanvasLayer/Overlays/Debug/VBoxContainer" unique_id=52608792]
-layout_mode = 2
-text = "Finish Intro"
-
 [node name="WallCollider" type="ShapeCast3D" parent="." unique_id=837483549]
 transform = Transform3D(1.73, 0, 0, 0, 0.165, 0, 0, 0, 6.235, 0.09130931, 0, 0)
 shape = SubResource("BoxShape3D_fl6ly")
@@ -823,10 +861,10 @@ target_position = Vector3(0, 0, 0)
 collision_mask = 2
 
 [connection signal="timeout" from="Timers/EntranceTimeout" to="Timers/EntranceTimeout" method="_on_timeout"]
+[connection signal="toggled" from="CanvasLayer/Ui/Debug/VBoxContainer/Fast" to="CanvasLayer/Ui/Debug" method="_on_fast_toggled"]
+[connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/killFuingus" to="CanvasLayer/Ui/Debug" method="_on_kill_fuingus_pressed"]
+[connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/DisableSanity" to="CanvasLayer/Ui/Debug" method="_on_disable_sanity_pressed"]
+[connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/OpenSecretBall" to="CanvasLayer/Ui/Debug" method="_on_open_secret_ball_pressed"]
+[connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/g/Button" to="CanvasLayer/Ui/Debug" method="_on_button_pressed_give"]
+[connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/Finish Intro" to="CanvasLayer/Ui/Debug" method="_on_finish_intro_pressed"]
 [connection signal="animation_finished" from="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" to="CanvasLayer/Overlays/IntroAnimation" method="_on_animation_player_animation_finished"]
-[connection signal="toggled" from="CanvasLayer/Overlays/Debug/VBoxContainer/Fast" to="CanvasLayer/Overlays/Debug" method="_on_fast_toggled"]
-[connection signal="pressed" from="CanvasLayer/Overlays/Debug/VBoxContainer/killFuingus" to="CanvasLayer/Overlays/Debug" method="_on_kill_fuingus_pressed"]
-[connection signal="pressed" from="CanvasLayer/Overlays/Debug/VBoxContainer/DisableSanity" to="CanvasLayer/Overlays/Debug" method="_on_disable_sanity_pressed"]
-[connection signal="pressed" from="CanvasLayer/Overlays/Debug/VBoxContainer/OpenSecretBall" to="CanvasLayer/Overlays/Debug" method="_on_open_secret_ball_pressed"]
-[connection signal="pressed" from="CanvasLayer/Overlays/Debug/VBoxContainer/g/Button" to="CanvasLayer/Overlays/Debug" method="_on_button_pressed_give"]
-[connection signal="pressed" from="CanvasLayer/Overlays/Debug/VBoxContainer/Finish Intro" to="CanvasLayer/Overlays/Debug" method="_on_finish_intro_pressed"]
