@@ -6,7 +6,7 @@
 
 [sub_resource type="QuadMesh" id="QuadMesh_sf8sm"]
 material = ExtResource("3_gy7it")
-size = Vector2(52.64, 7.13)
+size = Vector2(52.64, 7.675)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_j15l7"]
 size = Vector3(53.01013, 1.1855469, 1)
@@ -62,7 +62,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4840813, 0, -1)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="BackgroundLayer/Background" unique_id=1728764378]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5797343, 3.745963, -0.166785)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5797343, 3.46626, -0.166785)
 mesh = SubResource("QuadMesh_sf8sm")
 
 [node name="Floor" type="Node3D" parent="BackgroundLayer" unique_id=763499834]

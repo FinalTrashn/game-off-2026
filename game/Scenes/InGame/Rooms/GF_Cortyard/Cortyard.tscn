@@ -3,7 +3,9 @@
 [ext_resource type="Script" uid="uid://5plbm6riha1b" path="res://Scenes/InGame/Rooms/GF_Cortyard/3d_sounds.gd" id="1_ctowb"]
 [ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="1_j5jow"]
 [ext_resource type="AudioStream" uid="uid://hlnf6lbeioax" path="res://Common/Sounds/242048__turrus__lightning-strike.ogg" id="2_0puvp"]
+[ext_resource type="Texture2D" uid="uid://ckp6yea2t352r" path="res://Scenes/InGame/Sprites/floor4.png" id="3_73ssn"]
 [ext_resource type="Texture2D" uid="uid://bfam582f3ph7n" path="res://Common/RainDropCircle.png" id="5_73ssn"]
+[ext_resource type="Texture2D" uid="uid://bqkjd3yyx1lyw" path="res://Scenes/InGame/Sprites/floor1.png" id="5_q5glh"]
 
 [sub_resource type="Animation" id="Animation_t3jdc"]
 length = 0.001
@@ -57,11 +59,30 @@ _data = {
 &"flash": SubResource("Animation_ctowb")
 }
 
-[sub_resource type="BoxMesh" id="BoxMesh_fl6ly"]
-size = Vector3(63.698, 1, 12.090332)
+[sub_resource type="PlaneMesh" id="PlaneMesh_f1gsk"]
+size = Vector2(90.955, 52.465)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_77vx0"]
-albedo_texture = ExtResource("1_j5jow")
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_qd8ox"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_q5glh"]
+noise = SubResource("FastNoiseLite_qd8ox")
+
+[sub_resource type="Gradient" id="Gradient_1kenf"]
+colors = PackedColorArray(1, 0, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_0r8ue"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_u0sae"]
+noise = SubResource("FastNoiseLite_0r8ue")
+color_ramp = SubResource("Gradient_1kenf")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_73ssn"]
+albedo_texture = ExtResource("3_73ssn")
+metallic_specular = 0.0
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_u0sae")
+heightmap_texture = SubResource("NoiseTexture2D_q5glh")
+uv1_scale = Vector3(0.115, 0.115, 0.115)
 uv1_triplanar = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
@@ -198,8 +219,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Floor/Floor" unique_id=2102826387]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0012207031)
-mesh = SubResource("BoxMesh_fl6ly")
-surface_material_override/0 = SubResource("StandardMaterial3D_77vx0")
+mesh = SubResource("PlaneMesh_f1gsk")
+surface_material_override/0 = SubResource("StandardMaterial3D_73ssn")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Floor/Floor" unique_id=1090373279]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0037078857, 0.026367188, 0)
@@ -267,10 +288,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03353882, 3.4118652, -0.96
 shape = SubResource("BoxShape3D_8lvws")
 
 [node name="houseWall" type="Sprite3D" parent="ForegroundLayer/Walls" unique_id=1237726940]
-transform = Transform3D(-7.175024e-07, 0, 11.645, 0, 11.645, 0, -16.414543, 0, -5.090191e-07, -31.83652, 6.768366, 0.059235573)
+transform = Transform3D(-1.0774857e-07, 0, 1.754, 0, 1.754, 0, -2.465, 0, -7.666977e-08, -31.83652, 6.768366, 0.059235573)
 shaded = true
 render_priority = -1
-texture = ExtResource("1_j5jow")
+texture = ExtResource("5_q5glh")
 script = SubResource("GDScript_t3jdc")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=779499005]

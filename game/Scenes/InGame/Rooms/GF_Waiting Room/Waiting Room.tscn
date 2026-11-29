@@ -138,7 +138,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45.84021, 0.026367188, 0)
 shape = SubResource("BoxShape3D_mrkc7")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="BackgroundLayer/Floor/Floor" unique_id=706501967]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -10.688768, 0.1988237, 1.0629435)
+transform = Transform3D(1, 0, 0, 0, 0.14691812, 0.9891487, 0, -0.9891487, 0.14691812, -10.688768, 0.25853574, 1.0701691)
 mesh = SubResource("QuadMesh_mrkc7")
 
 [node name="Foreground" type="Node3D" parent="BackgroundLayer" unique_id=255377330]
