@@ -23,7 +23,7 @@ extends CharacterBody3D
 @export var distance_far: float = 35
 @export var distance_near: float = 20
 @export var distance_close: float = 12
-@export var fade: float = 2
+@export var fade: float = 8
 
 @onready var far_audio: AudioStreamPlayer = $"../../Far"
 @onready var near_audio: AudioStreamPlayer = $"../../Near"
