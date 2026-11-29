@@ -5,8 +5,14 @@ extends Node3D
 
 @onready var sanity_controller = get_tree().current_scene.get_node("Controller/SanityController")
 @onready var player = get_tree().current_scene.get_node("Player")
-@onready var ending_overlay: TextureRect = player.get_node("CanvasLayer/Overlays/EndingFadeOut")
-@onready var gradient: GradientTexture2D = ending_overlay.texture
+
+var ending_overlay: TextureRect
+var gradient: GradientTexture2D
+
+func _ready() -> void:
+	await get_tree().create_timer(0.5).timeout #after this should run later
+	ending_overlay = player.get_node("CanvasLayer/Overlays/EndingFadeOut")
+	gradient = ending_overlay.texture
 
 var chase_began = false
 var progress = 0 # between 0 and 1
