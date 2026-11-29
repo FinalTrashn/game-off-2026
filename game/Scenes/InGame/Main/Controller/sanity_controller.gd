@@ -27,7 +27,6 @@ func reset_sanity():
 		# TODO: disable shroom function
 		pass
 
-
 func _process(delta: float) -> void:
 	if %Player.insanity_disabled:
 		insanity_ratio = 0.0
