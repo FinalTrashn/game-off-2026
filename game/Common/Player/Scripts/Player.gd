@@ -250,11 +250,12 @@ func del_prim_item():
 func _physics_process(delta: float) -> void:
 	# check collision with wall
 	var currently_colliding = $WallCollider.is_colliding()
-	if is_colliding_with_wall != currently_colliding:
-		var new_collider = null
-		if currently_colliding:
-			new_collider = $WallCollider.get_collider(0)
-		
+	
+	var new_collider = null
+	if currently_colliding:
+		new_collider = $WallCollider.get_collider(0)
+	
+	if (is_colliding_with_wall != currently_colliding) or (new_collider != last_collider):
 		emit_signal("colliding_with_wall", currently_colliding, last_collider, new_collider)
 		is_colliding_with_wall = currently_colliding
 		last_collider = new_collider
