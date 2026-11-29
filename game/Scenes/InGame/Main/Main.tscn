@@ -64,6 +64,7 @@
 [ext_resource type="Texture2D" uid="uid://bdi5cnj8k187k" path="res://Common/BookShelf/RedShelf.png" id="49_j8ex3"]
 [ext_resource type="Texture2D" uid="uid://d037r7y4i05rq" path="res://Common/BookShelf/GreenShelf.png" id="50_l6rpe"]
 [ext_resource type="Texture2D" uid="uid://m6kp2u0awwvi" path="res://Common/BookShelf/BlueShelf.png" id="51_sdp5e"]
+[ext_resource type="AudioStream" uid="uid://dppkpbeewt4r0" path="res://Common/Sounds/640107__paulwidd8__eating-sound-effect.ogg" id="63_n1pow"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_70f0n"]
 sky_top_color = Color(0.0050497325, 0.0125051215, 0.077750765, 1)
@@ -897,6 +898,10 @@ script = ExtResource("5_stfqe")
 
 [node name="SanityController" type="Node" parent="Controller" unique_id=1315844438]
 script = ExtResource("16_8kos1")
+
+[node name="640107Paulwidd8EatingSoundEffect" type="AudioStreamPlayer" parent="Controller/SanityController" unique_id=992551073]
+stream = ExtResource("63_n1pow")
+bus = &"Sounds"
 
 [node name="RoomController" type="Node" parent="Controller" unique_id=2065030297]
 unique_name_in_owner = true
