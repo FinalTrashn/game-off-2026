@@ -1,22 +1,28 @@
 [gd_scene format=3 uid="uid://bc7phsvxt5jho"]
 
-[ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="1_sufud"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_fl6ly"]
-size = Vector3(29.382813, 1, 2)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_77vx0"]
-albedo_texture = ExtResource("1_sufud")
-uv1_triplanar = true
+[ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="1_jt3bs"]
+[ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="2_dq3qy"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(29.342773, 1.1855469, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_75dcp"]
+material = ExtResource("1_jt3bs")
+size = Vector2(29.095, 2)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8lvws"]
 size = Vector3(29.413086, 7.8237305, 0.28955078)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pikvx"]
 size = Vector3(0.07090759, 7.8237305, 3.6716309)
+
+[sub_resource type="QuadMesh" id="QuadMesh_iftbm"]
+material = ExtResource("2_dq3qy")
+size = Vector2(29.465, 7.015)
+
+[sub_resource type="QuadMesh" id="QuadMesh_1gajn"]
+material = ExtResource("2_dq3qy")
+size = Vector2(1.875, 7.76)
 
 [node name="TemplateFgRoom" type="Node3D" unique_id=848268648]
 
@@ -47,13 +53,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 
 [node name="Floor" type="StaticBody3D" parent="ForegroundLayer/Floor" unique_id=2032125679]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Floor/Floor" unique_id=2102826387]
-mesh = SubResource("BoxMesh_fl6ly")
-surface_material_override/0 = SubResource("StandardMaterial3D_77vx0")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Floor/Floor" unique_id=1090373279]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0037078857, 0.026367188, 0)
 shape = SubResource("BoxShape3D_7t2l5")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="ForegroundLayer/Floor/Floor" unique_id=1433984753]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.19882372, 0.016752422)
+mesh = SubResource("QuadMesh_75dcp")
 
 [node name="Foreground" type="Node3D" parent="ForegroundLayer" unique_id=201959878]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.656, 0.5)
@@ -61,26 +67,26 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.656, 0.5)
 [node name="Walls" type="StaticBody3D" parent="ForegroundLayer" unique_id=2122234735]
 collision_layer = 3
 
-[node name="bw" type="Sprite3D" parent="ForegroundLayer/Walls" unique_id=538931235]
-transform = Transform3D(22.855682, 0, 0, 0, 6.17357, 0, 0, 0, 1, 0, 3.4249332, -1.0097318)
-texture = ExtResource("1_sufud")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=357266718]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03353882, 3.4118652, -0.9626689)
 shape = SubResource("BoxShape3D_8lvws")
-
-[node name="sw" type="Sprite3D" parent="ForegroundLayer/Walls" unique_id=207326411]
-transform = Transform3D(-6.656556e-08, 0, 1, 0, 5.6383433, 0, -1.5228425, 0, -4.371139e-08, -14.660191, 3.2777796, 1.3813943e-06)
-texture = ExtResource("1_sufud")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=779499005]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.659075, 3.4118652, 0.72837114)
 shape = SubResource("BoxShape3D_pikvx")
 
-[node name="sw2" type="Sprite3D" parent="ForegroundLayer/Walls" unique_id=1079480024]
-transform = Transform3D(-6.656556e-08, 0, 1, 0, 5.6383433, 0, -1.5228425, 0, -4.371139e-08, 14.629158, 3.2777796, 1.4305115e-06)
-texture = ExtResource("1_sufud")
-
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=1040647187]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.630274, 3.4118652, 0.72837114)
 shape = SubResource("BoxShape3D_pikvx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Walls" unique_id=1665499609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027677774, 3.1371765, -0.8520078)
+mesh = SubResource("QuadMesh_iftbm")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="ForegroundLayer/Walls" unique_id=1759027350]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -14.440052, 3.37035, 0.082075715)
+mesh = SubResource("QuadMesh_1gajn")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="ForegroundLayer/Walls" unique_id=851367983]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 14.5966425, 3.37035, 0.08207516)
+mesh = SubResource("QuadMesh_1gajn")
