@@ -11,5 +11,6 @@ var rando_items = [
 	"Blue Book",
 	"Red Book",
 	"Green Book",
-	"Knive"
+	"Knive",
+	"Music Room Key"
 ]

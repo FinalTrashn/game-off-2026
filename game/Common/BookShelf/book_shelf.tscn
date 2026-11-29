@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://37ep0nc86p6b"]
 
 [ext_resource type="Script" uid="uid://g68o8r4iqyq6" path="res://Common/BookShelf/book_shelf.gd" id="1_xakkw"]
+[ext_resource type="Texture2D" uid="uid://m6kp2u0awwvi" path="res://Common/BookShelf/BlueShelf.png" id="2_cd78q"]
 [ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="2_quii1"]
 [ext_resource type="Texture2D" uid="uid://5v456snr4kt6" path="res://Common/buttonPromptInteract.png" id="3_3l826"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_uaa7l"]
-radius = 0.99609613
+radius = 5.1970367
 
 [node name="Shelf" type="Area3D" unique_id=1510881576]
 collision_layer = 0
@@ -15,14 +16,14 @@ script = ExtResource("1_xakkw")
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=81230432]
 transform = Transform3D(1.4108605, 0, 0, 0, 2.3482716, 0, 0, 0, 1, 0, 1.4960909, 0)
 shaded = true
-texture = ExtResource("2_quii1")
+texture = ExtResource("2_cd78q")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=265945344]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64934564, 0)
 shape = SubResource("SphereShape3D_uaa7l")
 
 [node name="ButtonPrompt" type="Sprite3D" parent="." unique_id=1651453194]
-transform = Transform3D(0.135, 0, 0, 0, 0.135, 0, 0, 0, 0.135, 1.437511, 2.6266847, 0.31859797)
+transform = Transform3D(0.28, 0, 0, 0, 0.28, 0, 0, 0, 0.28, 1.437511, 2.6266847, 0.31859797)
 texture = ExtResource("3_3l826")
 
 [node name="Item" type="Sprite3D" parent="." unique_id=152754083]

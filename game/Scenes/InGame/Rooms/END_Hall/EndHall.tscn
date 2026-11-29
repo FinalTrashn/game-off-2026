@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://nuomxlpkxtlg"]
 
 [ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="1_dk2nm"]
+[ext_resource type="Script" uid="uid://bvm6da5r2yyi6" path="res://Scenes/InGame/Rooms/END_Hall/end_hall.gd" id="1_fti57"]
+[ext_resource type="Texture2D" uid="uid://cji3nxdfkbx88" path="res://Common/FungusMan/Sprites/fungi1.png" id="3_87hnw"]
+[ext_resource type="Script" uid="uid://cxijdtmtrx5eg" path="res://Scenes/InGame/Rooms/END_Hall/dumb_man.gd" id="3_kd3m4"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_fl6ly"]
 size = Vector3(63.698, 1, 2)
@@ -18,7 +21,18 @@ size = Vector3(63.859802, 7.8237305, 0.28955078)
 [sub_resource type="BoxShape3D" id="BoxShape3D_pikvx"]
 size = Vector3(0.07090759, 7.8237305, 3.6716309)
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_uaa7l"]
+radius = 8.513
+
+[sub_resource type="Curve3D" id="Curve3D_fti57"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 64.955, 0, 0),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
 [node name="?" type="Node3D" unique_id=848268648]
+script = ExtResource("1_fti57")
 
 [node name="AmbientLightTop" type="AreaLight3D" parent="." unique_id=319551526]
 transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, 4.7997904, 4.842346, 1.860204)
@@ -84,3 +98,26 @@ texture = ExtResource("1_dk2nm")
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=1040647187]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.87837, 3.4118652, 0.72837114)
 shape = SubResource("BoxShape3D_pikvx")
+
+[node name="chaseTrigger" type="Area3D" parent="." unique_id=931111728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.27042, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="chaseTrigger" unique_id=223571322]
+shape = SubResource("SphereShape3D_uaa7l")
+
+[node name="Path3D" type="Path3D" parent="." unique_id=1811074669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.01899, 0, 0)
+curve = SubResource("Curve3D_fti57")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=1363410955]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="DumbMan" type="CharacterBody3D" parent="Path3D/PathFollow3D" unique_id=996617487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4690173, 0)
+script = ExtResource("3_kd3m4")
+
+[node name="Sprite" type="Sprite3D" parent="Path3D/PathFollow3D/DumbMan" unique_id=1444339686]
+transform = Transform3D(-1.4206201e-08, 0, -0.544, 0, 0.29299998, 0, 0.325, 0, -2.3778997e-08, 0, 0, 0)
+texture = ExtResource("3_87hnw")
+
+[connection signal="body_entered" from="chaseTrigger" to="." method="_on_chase_trigger_body_entered"]

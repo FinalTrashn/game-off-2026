@@ -232,6 +232,10 @@ func _process(delta: float) -> void:
 	# play animation
 	handle_animation()
 	
+	# fix out of bounce
+	if global_position.y <= 0.5:
+		global_position.y = 1.5
+	
 	move_and_slide()
 
 func set_prim_item(nam:String):

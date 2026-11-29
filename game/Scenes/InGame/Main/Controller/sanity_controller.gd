@@ -1,7 +1,7 @@
 extends Node
 
 @export var starting_insanity: float = 0
-@export var sanity_drain: float = 0.02
+@export var sanity_drain: float = 0.01
 @export var sanity_drain_worsen_percentage: float = 1.15
 @export var vignette_max_out: float = 1.5
 @export var vignette_max_in: float = 0.85

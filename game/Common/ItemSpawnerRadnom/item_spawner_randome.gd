@@ -30,3 +30,7 @@ func spawn_item(item_name: String) -> void:
 	
 	get_tree().current_scene.get_node("Items").add_child(new_item)
 	new_item.global_position.x = global_position.x
+	if global_position.z >= -1:#is in front
+		new_item.global_position.z = 0
+	else:
+		new_item.global_position.z = -2

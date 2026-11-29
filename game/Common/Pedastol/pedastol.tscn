@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="1_q8l3c"]
 [ext_resource type="Script" uid="uid://bvamnj0f32ryv" path="res://Common/Pedastol/pedastol.gd" id="1_ukl1a"]
+[ext_resource type="Texture2D" uid="uid://ckpu424rtlk5c" path="res://Common/Pedastol/Titelloses 388_20261126220420.png" id="2_v18y3"]
 [ext_resource type="Texture2D" uid="uid://5v456snr4kt6" path="res://Common/buttonPromptInteract.png" id="3_tbdc7"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_uaa7l"]
@@ -13,9 +14,9 @@ collision_mask = 4
 script = ExtResource("1_ukl1a")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=81230432]
-transform = Transform3D(1, 0, 0, 0, 1.5628432, 0, 0, 0, 1, 0, 0.91903186, 0)
+transform = Transform3D(0.075, 0, 0, 0, 0.116, 0, 0, 0, 0.075, 0.044275165, 0.97518194, 0)
 shaded = true
-texture = ExtResource("1_q8l3c")
+texture = ExtResource("2_v18y3")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=265945344]
 shape = SubResource("SphereShape3D_uaa7l")

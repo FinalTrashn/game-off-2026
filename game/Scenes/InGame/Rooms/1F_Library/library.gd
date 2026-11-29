@@ -22,4 +22,6 @@ func _updated_blue_shelf(item_name: String):
 func _check_right_choice():
 	print(right_choice)
 	if not right_choice.has(false):
-		print("right")
+		var tw = get_tree().create_tween()
+		tw.tween_property($"../../Items/Music Room Key", "position", Vector3(332.419,0.0,0.0),1.0)
+		$"../../Items/Music Room Key/848700Al3xKSfxKeysJiggle03".play()

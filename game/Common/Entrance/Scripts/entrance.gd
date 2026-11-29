@@ -20,6 +20,10 @@ func _ready() -> void:
 	player_overlay_player = player.get_node("CanvasLayer/Overlays/Black/AnimationPlayer")
 	player_overlay_player.connect("animation_finished", _fade_animation_finished)
 	
+	#autounlock
+	if not item_required:
+		unlocked = true
+	
 	if !exit:
 		push_error("Entrance in ",parent_room.name, " has no exit")
 	
@@ -42,8 +46,11 @@ func _input(event: InputEvent) -> void:
 			$Sounds/Locked.play()
 			return
 		
-		if not unlocked and (not item_required or player.get_node("Workers/InventoryManager").primary_item == item_required):
+		if item_required and player.get_prim_item() == item_required:
+			player.del_prim_item()
 			unlocked = true
+			$Sounds/Unlock.play()
+		
 		if unlocked:
 			player.get_node("Timers/EntranceTimeout").doEntranceTimoutThing()
 			handle_use_door()
