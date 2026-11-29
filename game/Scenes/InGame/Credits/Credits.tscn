@@ -1,0 +1,326 @@
+[gd_scene format=3 uid="uid://dt6vbshsue2vg"]
+
+[ext_resource type="Script" uid="uid://yts73ohpmhr4" path="res://Scenes/InGame/Credits/credits.gd" id="1_j8xeq"]
+[ext_resource type="Theme" uid="uid://cfatnju5ngdlw" path="res://Common/main_theme.tres" id="2_0ldix"]
+[ext_resource type="Texture2D" uid="uid://dwlohvvl5k56m" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-1.png" id="3_bfw3h"]
+[ext_resource type="Texture2D" uid="uid://cthpl7xx1kgix" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-2.png" id="4_lj838"]
+[ext_resource type="Texture2D" uid="uid://bkxynryiagssg" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-3.png" id="5_184xb"]
+[ext_resource type="Texture2D" uid="uid://d0oov35e7ti2u" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-4.png" id="6_4hemr"]
+[ext_resource type="Texture2D" uid="uid://dapx16xdbb4e6" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-5.png" id="7_236uu"]
+[ext_resource type="Texture2D" uid="uid://wueajippic78" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-6.png" id="8_rs3lc"]
+[ext_resource type="Texture2D" uid="uid://dc0n7236n5cs6" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-7.png" id="9_tdo5x"]
+[ext_resource type="Texture2D" uid="uid://dsrspsn6rmw6n" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-8.png" id="10_tqofw"]
+[ext_resource type="Texture2D" uid="uid://bbcmc8011oxf0" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-9.png" id="11_jd60e"]
+[ext_resource type="Texture2D" uid="uid://yo4s52rf8jrm" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-10.png" id="12_rtdfs"]
+[ext_resource type="Texture2D" uid="uid://bry6ffokhgnmw" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-11.png" id="13_n48r1"]
+[ext_resource type="Texture2D" uid="uid://d6q2l3eukhcy" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-12.png" id="14_nfmcr"]
+[ext_resource type="Texture2D" uid="uid://ytl8wa65kuc5" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-13.png" id="15_vult0"]
+[ext_resource type="Texture2D" uid="uid://cbrbnja14tg0s" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-1.png" id="16_851uy"]
+[ext_resource type="Texture2D" uid="uid://byx83rgqfntfw" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-2.png" id="17_5fj5n"]
+[ext_resource type="Texture2D" uid="uid://dqaxdu1w6ixb3" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-3.png" id="18_hn71f"]
+[ext_resource type="Texture2D" uid="uid://b0r3hg26w2fmg" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-4.png" id="19_0vhih"]
+[ext_resource type="Texture2D" uid="uid://cvktr1ragyklf" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-5.png" id="20_fhxk7"]
+[ext_resource type="Texture2D" uid="uid://d320ucl2pwppp" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-6.png" id="21_xvovp"]
+[ext_resource type="Texture2D" uid="uid://dq8v3fpd8jmnx" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-7.png" id="22_peqm5"]
+[ext_resource type="Texture2D" uid="uid://brgqfbfl27j7x" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-8.png" id="23_8nu2k"]
+[ext_resource type="Texture2D" uid="uid://bgrlhlwger0de" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-9.png" id="24_cddc4"]
+[ext_resource type="Texture2D" uid="uid://15j64wbioxc2" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-10.png" id="25_x27nd"]
+[ext_resource type="Texture2D" uid="uid://c41hqy5wxs6rn" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-11.png" id="26_fie0r"]
+[ext_resource type="Texture2D" uid="uid://b3gj7l8dmb734" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-12.png" id="27_b4abw"]
+[ext_resource type="Texture2D" uid="uid://vne78lktnjsc" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-13.png" id="28_w8rnk"]
+[ext_resource type="Texture2D" uid="uid://3xt2cjgvjxje" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-14.png" id="29_rtafy"]
+[ext_resource type="Texture2D" uid="uid://dfoh6fbcjjtaq" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-15.png" id="30_0snwf"]
+[ext_resource type="Texture2D" uid="uid://crq4b7skuwsce" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-16.png" id="31_me0wv"]
+[ext_resource type="Texture2D" uid="uid://3k86813nsm3u" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-17.png" id="32_g6p5n"]
+[ext_resource type="Texture2D" uid="uid://cy2lvemo0mt32" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-18.png" id="33_81acf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fl6ly"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_bfw3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_lj838")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_184xb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4hemr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_236uu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rs3lc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tdo5x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tqofw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_jd60e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rtdfs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_n48r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_nfmcr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_vult0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7t2l5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_851uy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_5fj5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_hn71f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_0vhih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fhxk7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_xvovp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_peqm5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_8nu2k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_cddc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_x27nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_fie0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_b4abw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_w8rnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_rtafy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_0snwf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_me0wv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_g6p5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_81acf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="Animation" id="Animation_ykqc3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer2/ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_vsdbb"]
+resource_name = "new_animation"
+length = 9.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer2/ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.0333333, 2.0333333, 8.033334, 8.933333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_esiav"]
+_data = {
+&"RESET": SubResource("Animation_ykqc3"),
+&"new_animation": SubResource("Animation_vsdbb")
+}
+
+[node name="Credits" type="Node2D" unique_id=1380492734]
+script = ExtResource("1_j8xeq")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1977685992]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1868823898]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Text" type="Control" parent="CanvasLayer" unique_id=1537314690]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_0ldix")
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=1896504039]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -448.0
+offset_top = 173.0
+offset_right = -123.0
+offset_bottom = 254.0
+grow_horizontal = 0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_constants/line_separation = 9
+theme_override_font_sizes/normal_font_size = 35
+text = "UuBroot
+FinalTrashCan"
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=770902833]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -500.0
+offset_top = 118.0
+offset_right = -119.0
+offset_bottom = 158.0
+grow_horizontal = 0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 43
+text = "Code & Management"
+vertical_alignment = 1
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=1894756536]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -448.0
+offset_top = 339.0
+offset_right = -123.0
+offset_bottom = 391.0
+grow_horizontal = 0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_constants/line_separation = 9
+theme_override_font_sizes/normal_font_size = 35
+text = "SubConDeezNuts"
+vertical_alignment = 1
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=205220704]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -496.0
+offset_top = 284.0
+offset_right = -119.0
+offset_bottom = 324.0
+grow_horizontal = 0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 43
+text = "Design & Art"
+vertical_alignment = 1
+
+[node name="RichTextLabel5" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=1267367956]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -448.0
+offset_top = 466.0
+offset_right = -73.0
+offset_bottom = 523.0
+grow_horizontal = 0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_constants/line_separation = 9
+theme_override_font_sizes/normal_font_size = 35
+text = "Mein Scheiß Hund Gniesbert"
+vertical_alignment = 1
+
+[node name="RichTextLabel6" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=445622504]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -496.0
+offset_top = 411.0
+offset_right = -119.0
+offset_bottom = 451.0
+grow_horizontal = 0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 43
+text = "Sound"
+vertical_alignment = 1
+
+[node name="Player" type="AnimatedSprite2D" parent="." unique_id=5119676]
+position = Vector2(171.28229, 165.03963)
+rotation = -0.23212878
+scale = Vector2(0.49284196, 0.4928419)
+sprite_frames = SubResource("SpriteFrames_fl6ly")
+frame_progress = 0.27440712
+
+[node name="FungusMan" type="AnimatedSprite2D" parent="." unique_id=59865334]
+position = Vector2(400.00003, 429)
+rotation = 0.116937056
+scale = Vector2(0.21818958, 0.21818957)
+sprite_frames = SubResource("SpriteFrames_7t2l5")
+frame_progress = 0.70621955
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1238941417]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=2079353914]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1361632051]
+libraries/ = SubResource("AnimationLibrary_esiav")
+autoplay = &"new_animation"
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

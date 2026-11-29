@@ -26,4 +26,4 @@ func _process(delta: float) -> void:
 		
 		if progress >= 1:
 			print("ROLL CREDITS")
-			#TODO: Credits
+			SceneLoader.go_to("res://Scenes/InGame/Credits/Credits.tscn")

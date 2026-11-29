@@ -24,7 +24,7 @@ size = Vector3(10, 1, 2)
 size = Vector3(14.017578, 6.897705, 0.96292114)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cjcln"]
-size = Vector3(26.026855, 6.897705, 0.96292114)
+size = Vector3(8.20134, 6.897705, 0.96292114)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cjcln"]
 load_path = "res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.s3tc.ctex"
@@ -176,6 +176,15 @@ texture = ExtResource("1_e5vmy")
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=18682078]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13.325415, -0.2619419, -0.35099638)
 shape = SubResource("BoxShape3D_uaa7l")
+
+[node name="Sprite3D6" type="Sprite3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=956462492]
+transform = Transform3D(6.318, 0, 0, 0, 4.63, 0, 0, 0, 1, -64.62394, 0, 0)
+shaded = true
+texture = ExtResource("1_e5vmy")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=1268721246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -64.577965, 0, 0)
+shape = SubResource("BoxShape3D_cjcln")
 
 [node name="SideWalls" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=273592874]
 

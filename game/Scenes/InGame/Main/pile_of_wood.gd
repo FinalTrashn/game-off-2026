@@ -35,6 +35,7 @@ func _input(event: InputEvent) -> void:
 			#removes any things to interact with
 			$Area3D.queue_free()
 			button_prompt.queue_free()
+			%Player.del_prim_item()
 			
 			#final start and deletion
 			$AnimationPlayer/use.play()
