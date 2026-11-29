@@ -25,7 +25,7 @@ func finish_intro():
 	
 	$Player/CanvasLayer/Ui/SanityFill.visible = true
 	
-	var new_pos = $"Rooms/Entrence Room/MainEntrance".global_position
+	var new_pos = $"Rooms/Entrance Room/MainEntrance".global_position
 	var on_background = new_pos.z < -%LayerController.background_z_offset
 	%LayerController.set_currently_on_background_layer(on_background)
 	var z_pos = 0 if not on_background else -%LayerController.background_z_offset

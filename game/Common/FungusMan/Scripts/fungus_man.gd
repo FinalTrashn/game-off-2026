@@ -189,7 +189,7 @@ func _process(delta: float) -> void:
 	var dx = global_position.x - last_x
 	if abs(dx) > 0.001:
 		var facing_left = dx < 0
-		sprite.flip_h = facing_left
+		sprite.flip_h = not facing_left
 		vision_collider.position.x = -3.0 if facing_left else 3.0
 	last_x = global_position.x
 	
