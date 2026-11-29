@@ -25,9 +25,8 @@ func spawn_item(item_name: String) -> void:
 	var new_item = item.instantiate()
 	new_item.set_item_name(item_name)
 	
-	#TODO: actually make this using signals when loading finished
-	await get_tree().create_timer(0.5).timeout
-	
+	# SceneLoader swaps scenes atomically, so current_scene is already the new
+	# scene by the time any _ready() in it runs.
 	get_tree().current_scene.get_node("Items").add_child(new_item)
 	new_item.global_position.x = global_position.x
 	if global_position.z >= -1:#is in front
