@@ -7,7 +7,7 @@ extends Node
 @export var vignette_max_in: float = 0.85
 var insanity_ratio: float
 
-@onready var sanity_filter: TextureRect = $"../../CanvasLayer/SanityFilter"
+@onready var sanity_filter: TextureRect = %Player/CanvasLayer/Ui/SanityFilter
 @onready var gradient: GradientTexture2D = sanity_filter.texture
 
 signal insanity(float)
@@ -16,6 +16,9 @@ signal insanity(float)
 func _ready() -> void:
 	insanity_ratio = starting_insanity
 	sanity_filter.modulate.a = starting_insanity
+	
+	%Player/CanvasLayer/Ui/SanityFill.gui_input.connect(_on_sanity_fill_gui_input)
+	#print(%Player/CanvasLayer/Ui/SanityFill.gui_input)
 
 
 func reset_sanity():

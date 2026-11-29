@@ -4,7 +4,7 @@ var intro_active = true
 
 func _ready() -> void:
 	%Items.position = Vector3(0,100,-0.5) #"hides" them
-	$CanvasLayer/SanityFill.visible = false
+	$Player/CanvasLayer/Ui/SanityFill.visible = false
 	
 	$"Rooms/Waiting Room/CR Entrance".always_locked = true
 	$"Rooms/Waiting Room/Dining Entrance".always_locked = true
@@ -23,7 +23,7 @@ func finish_intro():
 	%RoomController._reset_rooms_visibility()
 	%RoomController.show_room("Entrence Room")
 	
-	$CanvasLayer/SanityFill.visible = true
+	$Player/CanvasLayer/Ui/SanityFill.visible = true
 	
 	var new_pos = $"Rooms/Entrence Room/MainEntrance".global_position
 	var on_background = new_pos.z < -%LayerController.background_z_offset
