@@ -68,7 +68,7 @@ func _handle_room_change(room_name: String):
 			insanity_changed.emit(true)
 		_:
 			footstep_sound = $Sounds/footsteps
-			insanity_changed.emit(false)
+			#insanity_changed.emit(false) # moved to after tutorials
 
 func _ready() -> void:
 	if layer_controller:

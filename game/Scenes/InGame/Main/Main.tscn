@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bjdtyobw63xur"]
 
+[ext_resource type="Script" uid="uid://dv842jau2hh5s" path="res://Scenes/InGame/Main/main.gd" id="1_sdp5e"]
 [ext_resource type="PackedScene" uid="uid://bcleukcqgmo4n" path="res://Common/Player/Scenes/player.tscn" id="1_td30v"]
 [ext_resource type="Shader" uid="uid://co3b6pjlrfgar" path="res://Common/Shaders/3d/rain_floor.gdshader" id="3_b35b2"]
 [ext_resource type="Script" uid="uid://cwvoiwj6qr8lu" path="res://Scenes/InGame/Main/room_manager.gd" id="3_fx46b"]
@@ -359,6 +360,7 @@ fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.95, 0.5)
 
 [node name="Main" type="Node3D" unique_id=848268648]
+script = ExtResource("1_sdp5e")
 
 [node name="BlackHoleWithFog" type="WorldEnvironment" parent="." unique_id=1405360915]
 environment = SubResource("Environment_stfqe")
@@ -449,14 +451,14 @@ script = ExtResource("9_8d4mu")
 [node name="Rooms" type="Node3D" parent="." unique_id=754864513]
 script = ExtResource("3_fx46b")
 
-[node name="Dinging" parent="Rooms" unique_id=779119736 instance=ExtResource("4_s0738")]
+[node name="Dining" parent="Rooms" unique_id=779119736 instance=ExtResource("4_s0738")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.082542, 0, 0)
 
-[node name="Kitchen Entrance" parent="Rooms/Dinging" unique_id=2079732095 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
+[node name="Kitchen Entrance" parent="Rooms/Dining" unique_id=2079732095 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.4929085, 1.1522875, -2.321016)
 exit = NodePath("../../Kitchen/Dining Entrance")
 
-[node name="Waiting Room Entrance" parent="Rooms/Dinging" unique_id=1894213556 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
+[node name="Waiting Room Entrance" parent="Rooms/Dining" unique_id=1894213556 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.94989, 1.1475148, -2.377471)
 exit = NodePath("../../Waiting Room/Dining Entrance")
 
@@ -487,7 +489,7 @@ exit = NodePath("../../Lab/Waiting Room Entrance")
 
 [node name="Dining Entrance" parent="Rooms/Waiting Room" unique_id=1775192129 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.325943, 1.4487033, -2.9609592)
-exit = NodePath("../../Dinging/Waiting Room Entrance")
+exit = NodePath("../../Dining/Waiting Room Entrance")
 
 [node name="PileOfWood" parent="Rooms/Waiting Room" unique_id=486290073 instance=ExtResource("14_62y87")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.68505, 0, -2.0415173)
@@ -534,7 +536,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0539246, 0.7154653, -2.1107
 
 [node name="Dining Entrance" parent="Rooms/Kitchen" unique_id=344677237 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.02388, 1.1938503, -2.6903372)
-exit = NodePath("../../Dinging/Kitchen Entrance")
+exit = NodePath("../../Dining/Kitchen Entrance")
 
 [node name="Pant Entrance" parent="Rooms/Kitchen" unique_id=508742498 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.235016, 1.1938503, -2.6903372)
@@ -570,9 +572,6 @@ exit = NodePath("../../Kitchen/Pant Entrance")
 [node name="Lab" parent="Rooms" unique_id=1209847780 instance=ExtResource("10_1aapj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -213.15051, 0, 0)
 
-[node name="ItemSpawnerRandom" parent="Rooms/Lab" unique_id=1549897336 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.680679, 0.11914253, -2.0431142)
-
 [node name="Waiting Room Entrance" parent="Rooms/Lab" unique_id=334820837 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.381027, 1.2466365, -0.57767004)
 exit = NodePath("../../Waiting Room/Lab Entrance")
@@ -580,6 +579,9 @@ exit = NodePath("../../Waiting Room/Lab Entrance")
 [node name="Surgory Entrance2" parent="Rooms/Lab" unique_id=1191275570 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.000137, 1.2466365, -0.57767004)
 exit = NodePath("../../Surgury/Lab Entrance")
+
+[node name="Shrooms" parent="Rooms/Lab" unique_id=256874706 instance=ExtResource("8_4gcju")]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 15.25, 0.554, -2)
 
 [node name="1 Floor Main Hall" parent="Rooms" unique_id=544678660 instance=ExtResource("23_iu00n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -269.04517, 0, 0)

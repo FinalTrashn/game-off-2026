@@ -1,7 +1,123 @@
 [gd_scene format=3 uid="uid://bdee3xxqrwi1q"]
 
 [ext_resource type="Script" uid="uid://f1in27nulwvn" path="res://Common/FungusMan/Scripts/fungus_man.gd" id="1_nklej"]
-[ext_resource type="Texture2D" uid="uid://cji3nxdfkbx88" path="res://Common/FungusMan/Sprites/fungi1.png" id="2_nklej"]
+[ext_resource type="Texture2D" uid="uid://dy05pkfg3dj0k" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-1.png" id="2_ldr1h"]
+[ext_resource type="Texture2D" uid="uid://cbrbnja14tg0s" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-1.png" id="2_u1llj"]
+[ext_resource type="Texture2D" uid="uid://byx83rgqfntfw" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-2.png" id="3_a6uxg"]
+[ext_resource type="Texture2D" uid="uid://cuuel02lpipnt" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-2.png" id="3_k3226"]
+[ext_resource type="Texture2D" uid="uid://dqaxdu1w6ixb3" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-3.png" id="4_a4dae"]
+[ext_resource type="Texture2D" uid="uid://bf5i8jkq24btw" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-3.png" id="4_k6vyd"]
+[ext_resource type="Texture2D" uid="uid://dpx3lntrgby74" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-4.png" id="5_qmk8e"]
+[ext_resource type="Texture2D" uid="uid://b0r3hg26w2fmg" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-4.png" id="5_yubw7"]
+[ext_resource type="Texture2D" uid="uid://bvaekox3mu351" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-5.png" id="6_d5vo5"]
+[ext_resource type="Texture2D" uid="uid://cvktr1ragyklf" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-5.png" id="6_vxsue"]
+[ext_resource type="Texture2D" uid="uid://bb7d2lg0g3rr6" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-6.png" id="7_lmv12"]
+[ext_resource type="Texture2D" uid="uid://d320ucl2pwppp" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-6.png" id="7_tuybp"]
+[ext_resource type="Texture2D" uid="uid://dq8v3fpd8jmnx" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-7.png" id="8_e1wek"]
+[ext_resource type="Texture2D" uid="uid://ci2qckytpvy72" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-7.png" id="8_imntm"]
+[ext_resource type="Texture2D" uid="uid://brgqfbfl27j7x" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-8.png" id="9_38l8q"]
+[ext_resource type="Texture2D" uid="uid://rrhacwx08kg3" path="res://Common/FungusMan/Sprites/chase/Unbenanntes_Projekt-8.png" id="9_eg7jb"]
+[ext_resource type="Texture2D" uid="uid://bgrlhlwger0de" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-9.png" id="10_ldr1h"]
+[ext_resource type="Texture2D" uid="uid://15j64wbioxc2" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-10.png" id="11_k3226"]
+[ext_resource type="Texture2D" uid="uid://c41hqy5wxs6rn" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-11.png" id="12_k6vyd"]
+[ext_resource type="Texture2D" uid="uid://b3gj7l8dmb734" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-12.png" id="13_qmk8e"]
+[ext_resource type="Texture2D" uid="uid://vne78lktnjsc" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-13.png" id="14_d5vo5"]
+[ext_resource type="Texture2D" uid="uid://3xt2cjgvjxje" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-14.png" id="15_lmv12"]
+[ext_resource type="Texture2D" uid="uid://dfoh6fbcjjtaq" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-15.png" id="16_imntm"]
+[ext_resource type="Texture2D" uid="uid://crq4b7skuwsce" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-16.png" id="17_eg7jb"]
+[ext_resource type="Texture2D" uid="uid://3k86813nsm3u" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-17.png" id="18_4s15w"]
+[ext_resource type="Texture2D" uid="uid://cy2lvemo0mt32" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-18.png" id="19_va56k"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uaa7l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ldr1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_k3226")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_k6vyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qmk8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_d5vo5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lmv12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_imntm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_eg7jb")
+}],
+"loop": 1,
+"name": &"chase",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_u1llj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_a6uxg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_a4dae")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yubw7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vxsue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tuybp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_e1wek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_38l8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ldr1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_k3226")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_k6vyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_qmk8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_d5vo5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_lmv12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_imntm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_eg7jb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_4s15w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_va56k")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fl6ly"]
 size = Vector3(1, 1, 3)
@@ -26,9 +142,12 @@ volume_db = 80.0
 [node name="Timer" type="Timer" parent="FungusMan/AudioStreamPlayer3D" unique_id=1928303657]
 one_shot = true
 
-[node name="Sprite" type="Sprite3D" parent="FungusMan" unique_id=1467965218]
-transform = Transform3D(0.325, 0, 0, 0, 0.293, 0, 0, 0, 0.544, 0, 0, 0)
-texture = ExtResource("2_nklej")
+[node name="Sprite" type="AnimatedSprite3D" parent="FungusMan" unique_id=179301351]
+transform = Transform3D(0.38, 0, 0, 0, 0.345, 0, 0, 0, 0.635, 0, 0, 0)
+shaded = true
+sprite_frames = SubResource("SpriteFrames_uaa7l")
+animation = &"idle"
+frame_progress = 0.17793548
 
 [node name="PlayerCollider" type="ShapeCast3D" parent="FungusMan" unique_id=1484589373]
 transform = Transform3D(1.54, 0, 0, 0, 4.835, 0, 0, 0, 1, 0, 0, 0.675)

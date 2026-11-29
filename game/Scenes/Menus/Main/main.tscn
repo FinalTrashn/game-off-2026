@@ -9,11 +9,12 @@
 [ext_resource type="Script" uid="uid://bbge1dbtae3yo" path="res://Scenes/Menus/Main/random_pictures.gd" id="6_1ayyv"]
 [ext_resource type="Script" uid="uid://ea8ijfouyild" path="res://Scenes/Menus/Main/cursor_follow.gd" id="6_jjy8q"]
 [ext_resource type="Shader" uid="uid://b28f8270bsc3r" path="res://Common/Shaders/mask.gdshader" id="6_qq142"]
-[ext_resource type="Texture2D" uid="uid://crwl504g16ws7" path="res://icon.svg" id="7_qq142"]
+[ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="7_qq142"]
 [ext_resource type="Script" uid="uid://boug2h0hdln4p" path="res://Scenes/Menus/Main/buttons.gd" id="8_nhe1w"]
 [ext_resource type="AudioStream" uid="uid://fiyt4b75ofs0" path="res://Common/Sounds/thunder_short.ogg" id="9_kqlp2"]
 [ext_resource type="Script" uid="uid://cctc7hevv8uky" path="res://Scenes/Menus/Main/settings.gd" id="10_gxvha"]
 [ext_resource type="FontFile" uid="uid://18kmbnsvfio8" path="res://Common/Fonts/18thCentury Regular.ttf" id="11_xb8hu"]
+[ext_resource type="Script" uid="uid://504ivnskowj7" path="res://Scenes/Menus/Main/skip_intro.gd" id="12_c3dn2"]
 [ext_resource type="Texture2D" uid="uid://bkfqajg18n1uk" path="res://Common/refresh_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" id="15_72w1o"]
 [ext_resource type="Texture2D" uid="uid://4xmnb7ita1bq" path="res://Common/refresh_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 Kopie.png" id="16_c3dn2"]
 
@@ -316,6 +317,28 @@ layout_mode = 2
 mouse_default_cursor_shape = 3
 text = "Exit"
 
+[node name="SkipIntro" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1783263154]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -185.0
+offset_top = -4.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("12_c3dn2")
+
+[node name="CheckButton" type="CheckButton" parent="MarginContainer/VBoxContainer/SkipIntro" unique_id=23453575]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Skip Intro"
+
 [node name="CursorFollow" type="Control" parent="." unique_id=1813736849]
 anchors_preset = 0
 script = ExtResource("6_jjy8q")
@@ -525,6 +548,7 @@ theme_override_constants/separation = 19
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Buttons/MarginContainer/VBoxContainer/Settings" to="MarginContainer/VBoxContainer/Buttons" method="_on_settings_pressed"]
 [connection signal="mouse_entered" from="MarginContainer/VBoxContainer/Buttons/MarginContainer/VBoxContainer/Exit" to="MarginContainer/VBoxContainer/Buttons" method="_on_start_mouse_entered"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Buttons/MarginContainer/VBoxContainer/Exit" to="MarginContainer/VBoxContainer/Buttons" method="_on_exit_pressed"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/SkipIntro/CheckButton" to="MarginContainer/VBoxContainer/SkipIntro" method="_on_check_button_toggled"]
 [connection signal="pressed" from="Overlay/Control/SettingsClose" to="MarginContainer/VBoxContainer/Buttons" method="_on_settings_close_pressed"]
 [connection signal="pressed" from="Overlay/Control/SettingsClose/Settings/MarginContainer/VBoxContainer/Volume/HBoxContainer/Reset" to="Overlay/Control/SettingsClose/Settings" method="_on_volume_reset_pressed"]
 [connection signal="value_changed" from="Overlay/Control/SettingsClose/Settings/MarginContainer/VBoxContainer/Volume/Everything/HSlider" to="Overlay/Control/SettingsClose/Settings" method="_on_every_slider_value_changed"]

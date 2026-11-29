@@ -29,7 +29,11 @@ func _process(delta: float) -> void:
 	target_position.z += target_z_offset
 	target_position.y = target_y_offset
 	
-	global_position = global_position.lerp(target_position, follow_speed * delta)
+	if target_position.distance_to(global_position) >= 10:
+		print("Camera teleported")
+		global_position = target_position
+	else:
+		global_position = global_position.lerp(target_position, follow_speed * delta)
 	
 
 func _on_layer_changed(is_background: bool) -> void:

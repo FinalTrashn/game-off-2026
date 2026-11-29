@@ -13,10 +13,13 @@ func hold_item_prim(name: String):
 		else:
 			_drop_item(secondary_item)
 			_swap_items()
-		
-	primary_item = name
 	
-	item_ui.update_items()
+	#special case for story shrooms
+	if name == "Shrooms":
+		$"../../CanvasLayer/Overlays/IntroAnimation".play()
+	else:
+		primary_item = name
+		item_ui.update_items()
 
 func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("drop_item"):

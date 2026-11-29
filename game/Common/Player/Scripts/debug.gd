@@ -40,3 +40,7 @@ func _on_open_secret_ball_pressed() -> void:
 func _on_button_pressed_give() -> void:
 	%InventoryManager.hold_item_prim($VBoxContainer/g/give.text)
 	$"../../Ui/Items".update_items()
+
+
+func _on_finish_intro_pressed() -> void:
+	$"../../../..".finish_intro()

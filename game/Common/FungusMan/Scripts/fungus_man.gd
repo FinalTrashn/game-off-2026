@@ -10,7 +10,7 @@ extends CharacterBody3D
 @export var sanity_lethal: float = 0.7
 @export var grace_period: float = 1.5
 
-@onready var sprite: Sprite3D = $Sprite as Sprite3D
+@onready var sprite: AnimatedSprite3D = $Sprite as AnimatedSprite3D
 @onready var path_follow: PathFollow3D = get_parent() as PathFollow3D
 @onready var path_node: Path3D = path_follow.get_parent() as Path3D
 @onready var player = $"../../../Player"
@@ -63,6 +63,7 @@ func _ready() -> void:
 	
 	_pick_new_random_destination()
 	sanity_controller.connect("insanity", on_sanity_change)
+	on_sanity_change(0.0)#so the sprite gets hidden
 	
 	set_new_time_timer()
 
@@ -210,12 +211,23 @@ func _physics_process(delta: float) -> void:
 			# TODO: Play chase sequence starting sound
 			waiting_grace_period = true
 			grace_timer = grace_period
+	
+	_set_proper_sprite_animation()
 
 func set_new_time_timer():
 	$AudioStreamPlayer3D/Timer.start(randf_range(30.0,120.0))
 
+func _set_proper_sprite_animation():
+	if current_speed == chase_speed and sprite.animation != "chase":
+		sprite.play("chase")
+	elif current_speed == patrol_speed and sprite.animation != "idle":
+		sprite.play("idle")
 
 func _on_timer_timeout() -> void:
+	if $"../../..".intro_active:
+		set_new_time_timer()
+		return
+	
 	var audio: AudioStream
 	
 	print("far ",)
