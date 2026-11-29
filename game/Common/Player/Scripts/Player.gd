@@ -22,7 +22,7 @@ var is_preparing_jump: bool = false
 # stamina values
 @export var max_stamina = 100
 var current_stamina = max_stamina
-@export var stamina_drain = 35
+@export var stamina_drain = 25
 @export var stamina_regen = 20
 var currently_penalty_recharging = false
 

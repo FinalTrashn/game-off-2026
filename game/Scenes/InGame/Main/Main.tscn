@@ -452,7 +452,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.94989, 1.1475148, -2.37747
 exit = NodePath("../../Waiting Room/Dining Entrance")
 
 [node name="Waiting Room" parent="Rooms" unique_id=388544862 instance=ExtResource("7_5ac6x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.77108, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.738625, -2.3841858e-07, 0.00809288)
 
 [node name="Down Stairs" parent="Rooms/Waiting Room" unique_id=1054853913 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.947044, 1.1911931, -2.824713)

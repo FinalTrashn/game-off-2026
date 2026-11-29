@@ -4,7 +4,7 @@ extends Node
 @export var sanity_drain: float = 0.01
 @export var sanity_drain_worsen_percentage: float = 1.15
 @export var vignette_max_out: float = 1.5
-@export var vignette_max_in: float = 0.85
+@export var vignette_max_in: float = 0.95
 var insanity_ratio: float
 
 @onready var sanity_filter: TextureRect = %Player/CanvasLayer/Ui/SanityFilter

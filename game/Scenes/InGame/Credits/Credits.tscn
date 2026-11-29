@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://yts73ohpmhr4" path="res://Scenes/InGame/Credits/credits.gd" id="1_j8xeq"]
 [ext_resource type="Theme" uid="uid://cfatnju5ngdlw" path="res://Common/main_theme.tres" id="2_0ldix"]
+[ext_resource type="AudioStream" uid="uid://d0iqq4lrk1cy3" path="res://Common/Sounds/Credits.ogg" id="2_bfw3h"]
 [ext_resource type="Texture2D" uid="uid://dwlohvvl5k56m" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-1.png" id="3_bfw3h"]
 [ext_resource type="Texture2D" uid="uid://cthpl7xx1kgix" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-2.png" id="4_lj838"]
 [ext_resource type="Texture2D" uid="uid://bkxynryiagssg" path="res://Common/Player/Sprites/Idle/idle_wind/idle_wind-3.png" id="5_184xb"]
@@ -33,6 +34,8 @@
 [ext_resource type="Texture2D" uid="uid://crq4b7skuwsce" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-16.png" id="31_me0wv"]
 [ext_resource type="Texture2D" uid="uid://3k86813nsm3u" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-17.png" id="32_g6p5n"]
 [ext_resource type="Texture2D" uid="uid://cy2lvemo0mt32" path="res://Common/FungusMan/Sprites/idle/Unbenanntes_Projekt-18.png" id="33_81acf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fl6ly"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_fl6ly"]
 animations = [{
@@ -160,7 +163,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_vsdbb"]
 resource_name = "new_animation"
-length = 15.0
+length = 2.1333334
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -168,20 +171,42 @@ tracks/0/path = NodePath("CanvasLayer2/ColorRect:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(1.0333333, 2.0333333, 13.066667, 13.966666),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
+"times": PackedFloat32Array(1.0333333, 2.0333333),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_0ldix"]
+resource_name = "new_animation_2"
+length = 2.1333334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer2/ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.0333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_esiav"]
 _data = {
 &"RESET": SubResource("Animation_ykqc3"),
-&"new_animation": SubResource("Animation_vsdbb")
+&"new_animation": SubResource("Animation_vsdbb"),
+&"new_animation_2": SubResource("Animation_0ldix")
 }
 
 [node name="Credits" type="Node2D" unique_id=1380492734]
 script = ExtResource("1_j8xeq")
+
+[node name="CreditsTheme" type="AudioStreamPlayer" parent="." unique_id=1432966111]
+stream = ExtResource("2_bfw3h")
+autoplay = true
+parameters/looping = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1977685992]
 layer = -1
@@ -208,9 +233,9 @@ anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -448.0
-offset_top = 173.0
+offset_top = 233.0
 offset_right = -123.0
-offset_bottom = 254.0
+offset_bottom = 314.0
 grow_horizontal = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_constants/line_separation = 9
@@ -225,9 +250,9 @@ anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -500.0
-offset_top = 118.0
+offset_top = 178.0
 offset_right = -119.0
-offset_bottom = 158.0
+offset_bottom = 218.0
 grow_horizontal = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/normal_font_size = 43
@@ -240,9 +265,9 @@ anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -448.0
-offset_top = 339.0
+offset_top = 399.0
 offset_right = -123.0
-offset_bottom = 391.0
+offset_bottom = 451.0
 grow_horizontal = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_constants/line_separation = 9
@@ -256,9 +281,9 @@ anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -496.0
-offset_top = 284.0
+offset_top = 344.0
 offset_right = -119.0
-offset_bottom = 324.0
+offset_bottom = 384.0
 grow_horizontal = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/normal_font_size = 43
@@ -271,9 +296,9 @@ anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -448.0
-offset_top = 457.0
+offset_top = 517.0
 offset_right = -73.0
-offset_bottom = 514.0
+offset_bottom = 574.0
 grow_horizontal = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_constants/line_separation = 9
@@ -287,14 +312,40 @@ anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -496.0
-offset_top = 411.0
+offset_top = 471.0
 offset_right = -119.0
-offset_bottom = 451.0
+offset_bottom = 511.0
 grow_horizontal = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/normal_font_size = 43
 text = "Sound"
 vertical_alignment = 1
+
+[node name="RichTextLabel7" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=1741572002]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -664.0
+offset_top = 62.0
+offset_right = -131.0
+offset_bottom = 137.0
+grow_horizontal = 0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 71
+text = "Thanks For Playing!"
+vertical_alignment = 1
+
+[node name="ClickRecognizer" type="Button" parent="CanvasLayer" unique_id=839750774]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fl6ly")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_fl6ly")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fl6ly")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_fl6ly")
 
 [node name="Player" type="AnimatedSprite2D" parent="." unique_id=5119676]
 position = Vector2(171.28229, 165.03963)
@@ -302,7 +353,7 @@ rotation = -0.23212878
 scale = Vector2(0.49284196, 0.4928419)
 sprite_frames = SubResource("SpriteFrames_fl6ly")
 autoplay = "default"
-frame_progress = 0.046982355
+frame_progress = 0.7555193
 
 [node name="FungusMan" type="AnimatedSprite2D" parent="." unique_id=59865334]
 position = Vector2(400.00003, 429)
@@ -310,7 +361,7 @@ rotation = 0.116937056
 scale = Vector2(0.21818958, 0.21818957)
 sprite_frames = SubResource("SpriteFrames_7t2l5")
 autoplay = "default"
-frame_progress = 0.88365334
+frame_progress = 0.6945315
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1238941417]
 
@@ -320,9 +371,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1361632051]
 libraries/ = SubResource("AnimationLibrary_esiav")
 autoplay = &"new_animation"
 
+[connection signal="gui_input" from="CanvasLayer/ClickRecognizer" to="." method="_on_click_recognizer_gui_input"]
+[connection signal="pressed" from="CanvasLayer/ClickRecognizer" to="." method="_on_click_recognizer_pressed"]
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
