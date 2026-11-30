@@ -18,6 +18,7 @@ extends CharacterBody3D
 @onready var vision_collider: ShapeCast3D = $VisionCollider as ShapeCast3D
 @onready var layer_controller = $"../../../Controller/LayerController"
 @onready var sanity_controller = $"../../../Controller/SanityController"
+@onready var glow: AreaLight3D = $Glow
 
 # AUDIO
 @export var distance_far: float = 35
@@ -116,6 +117,7 @@ func get_distance_to_player() -> float:
 
 func on_sanity_change(sanity_ratio: float):
 	sprite.modulate.a = clamp(remap(sanity_ratio, sanity_visibility, 1.0, 0.0, 1.0), 0.0, 1.0)
+	glow.light_energy = clamp(remap(sanity_ratio, sanity_visibility, 1.0, 0.0, 1.0), 0.0, 0.6)
 	sanity_enough_for_attack = sanity_ratio >= sanity_lethal
 
 
