@@ -61,8 +61,10 @@ func handle_use_door():
 	player_overlay_player.play("fade_out_in")
 	get_tree().paused = true
 	$Sounds/DoorNormal.play()
-	exit.move_fungus_man_if_in_range()
-	await get_tree().create_timer(0.2, true).connect("timeout", func(): move_player())
+	
+	await get_tree().create_timer(0.2, true).connect("timeout", func(): 
+		exit.move_fungus_man_if_in_range()
+		move_player())
 	player.room_changed.emit(exit.parent_room.name)
 
 func move_player():
@@ -72,7 +74,7 @@ func move_player():
 	var z_pos = 0 if not on_background else -layer_controller.background_z_offset
 	player.global_position = Vector3(new_pos.x, new_pos.y, z_pos)
 	
-	player.get_node("Sprite").render_priority = -2 if on_background else 0
+	player.get_node("Sprite").render_priority = -2 * 20 if on_background else 0
 
 func move_fungus_man_if_in_range():
 	if !fungus_man:
@@ -83,11 +85,11 @@ func move_fungus_man_if_in_range():
 		var right_pos = Vector3(global_position.x + fungus_man_x_pushback, global_position.y, global_position.z)
 		var left_pos = Vector3(global_position.x - fungus_man_x_pushback, global_position.y, global_position.z)
 		
-		var min_x = min(abs(fungus_man.start_global.x), abs(fungus_man.end_global.x))
-		var max_x = max(abs(fungus_man.start_global.x), abs(fungus_man.end_global.x))
-		
-		var can_go_right = abs(right_pos.x) >= min_x and abs(right_pos.x) <= max_x
-		var can_go_left = abs(left_pos.x) >= min_x and abs(left_pos.x) <= max_x
+		var min_x = min(fungus_man.start_global.x, fungus_man.end_global.x)
+		var max_x = max(fungus_man.start_global.x, fungus_man.end_global.x)
+
+		var can_go_right = right_pos.x >= min_x and right_pos.x <= max_x
+		var can_go_left = left_pos.x >= min_x and left_pos.x <= max_x
 		
 		var chosen_pos = Vector3()
 		if randi_range(0, 1) == 0:
@@ -97,6 +99,7 @@ func move_fungus_man_if_in_range():
 		
 		fungus_man._set_position(chosen_pos)
 		fungus_man.grace_period *= 3
+		fungus_man._start_waiting()
 		await get_tree().create_timer(4.5, true).timeout
 		fungus_man.grace_period /= 3
 		

@@ -16,9 +16,9 @@ func switch_layer():
 		var tween = get_tree().create_tween()
 		var to = Vector3(player.global_position.x, player.global_position.y, player.global_position.z)
 		if currently_on_background_layer:
-			to.z -= background_z_offset
+			to.z = -background_z_offset
 		else:
-			to.z += background_z_offset
+			to.z = 0
 		tween.tween_property(player, "global_position", to, 0.3)		
 		tween.finished.connect(func(): emit_signal("layer_changed", currently_on_background_layer))
 		emit_signal("layer_changed", currently_on_background_layer)
