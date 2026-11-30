@@ -7,7 +7,7 @@ extends CharacterBody3D
 @export var wait_time_range: Vector2 = Vector2(1.5, 4.0)
 @export var min_patrol_distance: float = 8.0
 @export var sanity_visibility: float = 0.5
-@export var sanity_lethal: float = 0.7
+@export var sanity_lethal: float = 0.8
 @export var grace_period: float = 1.5
 
 @onready var sprite: AnimatedSprite3D = $Sprite as AnimatedSprite3D
