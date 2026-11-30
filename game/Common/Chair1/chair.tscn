@@ -1,10 +1,9 @@
 [gd_scene format=3 uid="uid://cd711pwici2qd"]
 
+[ext_resource type="PackedScene" uid="uid://1sq40t2ispff" path="res://Common/Chair1/chair.blend" id="1_sq54u"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_w3lt0"]
 size = Vector3(1, 1.1688232, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_w3lt0"]
-size = Vector3(1, 1.1444092, 1)
 
 [node name="Chair" type="StaticBody3D" unique_id=660549112]
 
@@ -12,6 +11,5 @@ size = Vector3(1, 1.1444092, 1)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08441162, 0)
 shape = SubResource("BoxShape3D_w3lt0")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=378477782]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07220459, 0)
-mesh = SubResource("BoxMesh_w3lt0")
+[node name="chair" parent="." unique_id=589752743 instance=ExtResource("1_sq54u")]
+transform = Transform3D(0.39, 0, 0, 0, 0.39, 0, 0, 0, 0.39, 0, 0, 0)

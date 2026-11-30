@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="16_mg11r"]
 [ext_resource type="Script" uid="uid://lt52d1syn01x" path="res://Scenes/InGame/Main/room_controller.gd" id="16_ng53i"]
 [ext_resource type="PackedScene" uid="uid://b7q1ykxytxr4b" path="res://Scenes/InGame/Rooms/GF_Cortyard/Cortyard.tscn" id="18_ng53i"]
+[ext_resource type="Texture2D" uid="uid://hrkqvecqkfta" path="res://Scenes/InGame/Sprites/cobweb.png" id="19_krusx"]
 [ext_resource type="PackedScene" uid="uid://pu46my4wldo5" path="res://Scenes/InGame/Rooms/1F_MainHall/1F_MainHall.tscn" id="23_iu00n"]
 [ext_resource type="PackedScene" uid="uid://dddmh8540lkhw" path="res://Scenes/InGame/Rooms/1F_Dresser/Dresser.tscn" id="24_vea1n"]
 [ext_resource type="PackedScene" uid="uid://df3fbyj0eaqky" path="res://Scenes/InGame/Rooms/1F_MasterBath/MasterBath.tscn" id="25_ituyg"]
@@ -469,7 +470,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.312149, 1.1840479, -2.8009
 exit = NodePath("../../CR/Entrance Waiting Room")
 
 [node name="Up Stairs" parent="Rooms/Waiting Room" unique_id=572772506 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.698326, 1.1894968, -2.614235)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.698326, 1.1894968, -2.1417494)
 exit = NodePath("../../1 Floor Main Hall/Stairs Down")
 is_stairs = true
 
@@ -503,9 +504,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31684113, 1.1875, 0.2575073
 shape = SubResource("BoxShape3D_ej4cl")
 
 [node name="Sprite3D" type="Sprite3D" parent="Rooms/Waiting Room/BigCobweb" unique_id=414601527]
-transform = Transform3D(2.617071, 1.041193, -0.49590367, -0.3379504, 2.7713807, 0.43746942, 1.9272017, -0.92791873, 0.75013345, 0.4069214, 1.3650464, -0.10636544)
-shaded = true
-texture = ExtResource("16_mg11r")
+transform = Transform3D(0.6671572, 0.26512027, -0.12397594, -0.08615207, 0.7056801, 0.10936735, 0.49129224, -0.23627707, 0.18753332, 0.4069214, 1.3650464, -0.10636544)
+texture = ExtResource("19_krusx")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Rooms/Waiting Room/BigCobweb" unique_id=156090107]
+transform = Transform3D(0.25028294, -0.67720175, 0.104553476, -0.74012125, -0.3246846, -0.051021505, 0.28890866, -0.2451085, -0.22128126, -0.6278838, 1.3536526, -0.30740738)
+texture = ExtResource("19_krusx")
 
 [node name="Entrance Room" parent="Rooms" unique_id=494643628 instance=ExtResource("6_70f0n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.574226, 0, 0)
