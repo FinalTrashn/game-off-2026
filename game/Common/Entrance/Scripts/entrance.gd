@@ -96,6 +96,10 @@ func move_fungus_man_if_in_range():
 			chosen_pos = right_pos if can_go_right else left_pos
 		
 		fungus_man._set_position(chosen_pos)
+		fungus_man.grace_period *= 3
+		await get_tree().create_timer(4.5, true).timeout
+		fungus_man.grace_period /= 3
+		
 
 func _physics_process(delta: float) -> void:
 	if always_locked:
