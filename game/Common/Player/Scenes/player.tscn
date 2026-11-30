@@ -63,6 +63,23 @@
 [ext_resource type="Script" uid="uid://cgny5t4qtyn0l" path="res://Common/Player/Scripts/room_name_ui.gd" id="59_81r3h"]
 [ext_resource type="Texture2D" uid="uid://dx2ibeq21w30q" path="res://Scenes/InGame/Sprites/g_shroom.png" id="60_dp21v"]
 [ext_resource type="Script" uid="uid://dd56i87xhsol2" path="res://Common/Player/Scenes/intro_animation.gd" id="60_g0mnb"]
+[ext_resource type="AudioStream" uid="uid://bcjnlqsjko1nf" path="res://Scenes/InGame/Cutscenes/1/1.ogg" id="63_nkfu0"]
+[ext_resource type="Texture2D" uid="uid://02hxywjxyb4k" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-1.png" id="63_tb3la"]
+[ext_resource type="AudioStream" uid="uid://cn50ncfey5rgh" path="res://Scenes/InGame/Cutscenes/1/2.ogg" id="64_02p6t"]
+[ext_resource type="Texture2D" uid="uid://pj5ffgfttoal" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-2.png" id="64_nfg0u"]
+[ext_resource type="AudioStream" uid="uid://c8t6cp3shuvlr" path="res://Chase (FAR).ogg" id="65_b5qfb"]
+[ext_resource type="Texture2D" uid="uid://b4l8jtvej2cup" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-3.png" id="65_kdnnw"]
+[ext_resource type="AudioStream" uid="uid://dppkpbeewt4r0" path="res://Common/Sounds/640107__paulwidd8__eating-sound-effect.ogg" id="66_0x4e2"]
+[ext_resource type="Texture2D" uid="uid://bh3cl45i4gvi8" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-4.png" id="66_mfa2m"]
+[ext_resource type="AudioStream" uid="uid://jamo7djre1n6" path="res://Common/Sounds/391724__jpolito__jp_circuitbox_locked01.ogg" id="67_0x4e2"]
+[ext_resource type="Texture2D" uid="uid://bpdj5s32p3s6j" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-5.png" id="67_oqhct"]
+[ext_resource type="AudioStream" uid="uid://bka35srfqn55w" path="res://Common/Sounds/4odaso.ogg" id="68_3dkg6"]
+[ext_resource type="Texture2D" uid="uid://qn8yx168qqr6" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-6.png" id="68_nkfu0"]
+[ext_resource type="Texture2D" uid="uid://dbuqge6ndat8y" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-7.png" id="69_02p6t"]
+[ext_resource type="AudioStream" uid="uid://t6rfljt4p5m4" path="res://Common/Sounds/glow.ogg" id="69_djih8"]
+[ext_resource type="Texture2D" uid="uid://b0lx8uc384ygw" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-8.png" id="70_b5qfb"]
+[ext_resource type="Texture2D" uid="uid://1gotm0fpfrb1" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-9.png" id="71_0x4e2"]
+[ext_resource type="Texture2D" uid="uid://d0ugbinrtnpd2" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-10.png" id="72_3dkg6"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q8hir"]
 size = Vector3(1.7888527, 3.9063416, 0.7302246)
@@ -398,30 +415,477 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Label:position")
+tracks/0/path = NodePath("GridContainer/1:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0, 0)]
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("GridContainer/2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("GridContainer/3:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("GridContainer/4:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("GridContainer/5:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("GridContainer/6:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("GridContainer2/7:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("GridContainer2/8:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("GridContainer2/9:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("10:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("AnimationPlayer/Glow:volume_db")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-21.038]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("AnimationPlayer/3bg:volume_db")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("AnimationPlayer/foot:pitch_scale")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
 }
 
 [sub_resource type="Animation" id="Animation_dp21v"]
 resource_name = "animation"
-length = 5.6666665
+length = 36.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Label:position")
+tracks/0/path = NodePath("GridContainer/1:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.033333335, 1.7666667, 3.4666667, 5.1666665),
+"times": PackedFloat32Array(0, 1.3, 19.1, 23.69951),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(0, 0), Vector2(586, 264), Vector2(399, 384), Vector2(944, 480)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("GridContainer/2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(3.6, 4.8, 19.066668, 23.69951),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("GridContainer/3:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(4.477819, 5.8, 18.766666, 23.69951),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("GridContainer/4:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(9, 10.322182, 19, 23.69951),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("GridContainer/5:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(12.044485, 13.4, 18.933332, 23.69951),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("GridContainer/6:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(16.933332, 18.288847, 20.733334, 23.69951),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("GridContainer2/7:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(20.444487, 21.800001, 28.433332, 30.798183),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("GridContainer2/8:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(23.5, 24.855513, 28.666666, 30.798183),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("GridContainer2/9:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(27.266666, 28.555515, 29.576336, 30.798183),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("10:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(29.977818, 31.266666, 33.19557, 34.93188),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/10/type = "audio"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("AnimationPlayer/1")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("63_nkfu0")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("63_nkfu0")
+}],
+"times": PackedFloat32Array(0.099999994, 20.6)
+}
+tracks/10/use_blend = true
+tracks/11/type = "audio"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("AnimationPlayer/2")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("64_02p6t")
+}],
+"times": PackedFloat32Array(4.1)
+}
+tracks/11/use_blend = true
+tracks/12/type = "audio"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("AnimationPlayer/3bg")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"clips": [{
+"end_offset": 10.611955,
+"start_offset": 0.0,
+"stream": ExtResource("65_b5qfb")
+}],
+"times": PackedFloat32Array(4.5666666)
+}
+tracks/12/use_blend = true
+tracks/13/type = "audio"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("AnimationPlayer/3eat")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("66_0x4e2")
+}],
+"times": PackedFloat32Array(4.5666666)
+}
+tracks/13/use_blend = true
+tracks/14/type = "audio"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("AnimationPlayer/foot")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_d5t6h")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_d5t6h")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_d5t6h")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_d5t6h")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_d5t6h")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_d5t6h")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_d5t6h")
+}],
+"times": PackedFloat32Array(12.166667, 12.4, 12.666667, 13, 13.433333, 13.933333, 14.3)
+}
+tracks/14/use_blend = true
+tracks/15/type = "audio"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("AnimationPlayer/391724JpolitoJpCircuitboxLocked01")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("67_0x4e2")
+}],
+"times": PackedFloat32Array(17.166666)
+}
+tracks/15/use_blend = true
+tracks/16/type = "audio"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("AnimationPlayer/391724JpolitoJpCircuitboxLocked01")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"clips": [],
+"times": PackedFloat32Array()
+}
+tracks/16/use_blend = true
+tracks/17/type = "audio"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("AnimationPlayer/4Odaso")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("68_3dkg6")
+}],
+"times": PackedFloat32Array(23.766666)
+}
+tracks/17/use_blend = true
+tracks/18/type = "audio"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("AnimationPlayer/Glow")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"clips": [{
+"end_offset": 37.382973,
+"start_offset": 0.0,
+"stream": ExtResource("69_djih8")
+}],
+"times": PackedFloat32Array(27.066668)
+}
+tracks/18/use_blend = true
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("AnimationPlayer/Glow:volume_db")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(33.933334, 35.666668),
+"transitions": PackedFloat32Array(1, 0.4352752),
+"update": 0,
+"values": [-21.038, -80.0]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("AnimationPlayer/3bg:volume_db")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(33, 35.8),
+"transitions": PackedFloat32Array(1, 0.53588665),
+"update": 0,
+"values": [0.0, -80.0]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("AnimationPlayer/foot:pitch_scale")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(12.033334, 12.966666, 14.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [1.0, 0.79, 1.0]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_tb3la"]
@@ -567,6 +1031,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 10.0
+offset_bottom = 49.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -579,8 +1045,8 @@ offset_bottom = 137.0
 layout_mode = 2
 
 [node name="SecItem" type="Control" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer" unique_id=1416133613]
-custom_minimum_size = Vector2(90, 100)
-custom_maximum_size = Vector2(-1, 100)
+custom_minimum_size = Vector2(90, 120)
+custom_maximum_size = Vector2(-1, 120)
 propagate_maximum_size = true
 layout_mode = 2
 
@@ -597,6 +1063,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -2.0
+offset_bottom = 12.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -606,9 +1074,10 @@ texture = ExtResource("54_rcdul")
 expand_mode = 4
 
 [node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer/SecItem/Panel/VBoxContainer" unique_id=488556018]
-custom_minimum_size = Vector2(0, 10)
-custom_maximum_size = Vector2(-1, 10)
+custom_minimum_size = Vector2(0, 20)
+custom_maximum_size = Vector2(-1, 20)
 layout_mode = 2
+size_flags_vertical = 3
 theme_override_font_sizes/normal_font_size = 11
 text = "tesset"
 horizontal_alignment = 1
@@ -620,8 +1089,8 @@ offset_bottom = 17.0
 text = "2"
 
 [node name="PrimItem" type="Control" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer" unique_id=774079435]
-custom_minimum_size = Vector2(90, 100)
-custom_maximum_size = Vector2(-1, 100)
+custom_minimum_size = Vector2(90, 120)
+custom_maximum_size = Vector2(-1, 120)
 propagate_maximum_size = true
 layout_mode = 2
 
@@ -654,8 +1123,8 @@ texture = ExtResource("54_rcdul")
 expand_mode = 4
 
 [node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer/PrimItem/MarginContainer/Panel/VBoxContainer" unique_id=1197531849]
-custom_minimum_size = Vector2(0, 10)
-custom_maximum_size = Vector2(-1, 10)
+custom_minimum_size = Vector2(0, 20)
+custom_maximum_size = Vector2(-1, 20)
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 11
 text = "tesset"
@@ -668,16 +1137,18 @@ offset_bottom = 17.0
 text = "1"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer" unique_id=2113845663]
+custom_minimum_size = Vector2(0, 21.22)
 layout_mode = 2
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer2" unique_id=872517741]
 custom_minimum_size = Vector2(0, 24.475)
 custom_maximum_size = Vector2(21.105, 15.44)
 layout_mode = 2
+size_flags_vertical = 4
 texture = ExtResource("55_nufn8")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer2" unique_id=1414158714]
-custom_minimum_size = Vector2(8.505, 0)
+custom_minimum_size = Vector2(19.725, -1)
 layout_mode = 2
 text = "R"
 horizontal_alignment = 1
@@ -691,10 +1162,11 @@ size_flags_horizontal = 3
 custom_minimum_size = Vector2(0, 24.475)
 custom_maximum_size = Vector2(21.105, 15.44)
 layout_mode = 2
+size_flags_vertical = 4
 texture = ExtResource("56_mqbmh")
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer2" unique_id=1490566037]
-custom_minimum_size = Vector2(8.505, 0)
+custom_minimum_size = Vector2(19.485, -1)
 layout_mode = 2
 text = "Q"
 horizontal_alignment = 1
@@ -837,6 +1309,203 @@ script = ExtResource("60_g0mnb")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer/Overlays/IntroAnimation" unique_id=1133521668]
 libraries/ = SubResource("AnimationLibrary_tb3la")
+
+[node name="Glow" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=947771351]
+volume_db = -21.038
+bus = &"Music"
+
+[node name="391724JpolitoJpCircuitboxLocked01" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=1603310982]
+volume_db = -18.712
+
+[node name="4Odaso" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=408404547]
+
+[node name="foot" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=367738123]
+bus = &"Footsteps"
+
+[node name="3bg" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=1078797938]
+bus = &"Music"
+
+[node name="3eat" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=1678100257]
+
+[node name="2" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=312787919]
+bus = &"Sounds"
+
+[node name="1" type="AudioStreamPlayer" parent="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" unique_id=1433882359]
+bus = &"Sounds"
+
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer/Overlays/IntroAnimation" unique_id=528304488]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="1" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer" unique_id=120274740]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer/1" unique_id=1051309087]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("63_tb3la")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="2" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer" unique_id=1132119607]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer/2" unique_id=106307599]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("64_nfg0u")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="3" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer" unique_id=73926926]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer/3" unique_id=432608179]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("65_kdnnw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="4" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer" unique_id=766897947]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer/4" unique_id=621035499]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("66_mfa2m")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="5" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer" unique_id=53793013]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer/5" unique_id=1609398477]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("67_oqhct")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="6" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer" unique_id=417269387]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer/6" unique_id=1829556139]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("68_nkfu0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer2" type="GridContainer" parent="CanvasLayer/Overlays/IntroAnimation" unique_id=1349723231]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="7" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer2" unique_id=2034738745]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer2/7" unique_id=357246914]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("69_02p6t")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="8" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer2" unique_id=2098285914]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer2/8" unique_id=131331217]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("70_b5qfb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="9" type="AspectRatioContainer" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer2" unique_id=726339127]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation/GridContainer2/9" unique_id=910368214]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("71_0x4e2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="10" type="TextureRect" parent="CanvasLayer/Overlays/IntroAnimation" unique_id=1893728706]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -275.0
+offset_top = -275.0
+offset_right = 275.0
+offset_bottom = 275.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("72_3dkg6")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Label" type="Label" parent="CanvasLayer/Overlays/IntroAnimation" unique_id=921563359]
 layout_mode = 0

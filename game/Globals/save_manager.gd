@@ -1,18 +1,21 @@
 extends Node
 
 const SAVE_PATH := "user://save.json"
+const DEFAULT_VOLUME := 0.5
+const DB_OFFSET := 0.0
 
 @export var auto_save := true
 
 @onready var sound_bus_id = AudioServer.get_bus_index("Sounds")
 @onready var music_bus_id = AudioServer.get_bus_index("Music")
 @onready var master_bus_id = AudioServer.get_bus_index("Master")
+@onready var ambient_bus_id = AudioServer.get_bus_index("Ambiance")
 
 var _data: Dictionary = {}
 
 func _ready() -> void:
 	load_data()
-	_setSoundAtBeginning()
+	_set_sound_at_beginning()
 
 func set_value(key: String, value: String) -> void:
 	_data[key] = value
@@ -54,16 +57,24 @@ func load_data() -> void:
 		push_warning("SaveManager: save file was invalid, starting fresh.")
 		_data = {}
 
-func _setSoundAtBeginning():
-	var old_sound_vol = SaveManager.get_value("sound-volume")
-	var old_music_vol = SaveManager.get_value("music-volume")
-	var old_master_vol = SaveManager.get_value("master-volume")
-	
-	##setting saved volume to bus
-	if old_sound_vol:
-		AudioServer.set_bus_volume_db(sound_bus_id, linear_to_db(float(old_sound_vol))+10)
-	if old_music_vol:
-		AudioServer.set_bus_volume_db(music_bus_id, linear_to_db(float(old_music_vol))+10)
-	if old_master_vol:
-		AudioServer.set_bus_volume_db(master_bus_id, linear_to_db(float(old_master_vol))+10)
-	
+func _slider_to_db(value: float) -> float:
+	return linear_to_db(value) + DB_OFFSET
+
+func _get_volume(key: String) -> float:
+	if has_key(key):
+		return clampf(float(get_value(key)), 0.0, 1.0)
+	return DEFAULT_VOLUME
+
+func _set_sound_at_beginning() -> void:
+	var buses := {
+		"sound-volume": sound_bus_id,
+		"music-volume": music_bus_id,
+		"master-volume": master_bus_id,
+		"ambient-volume": ambient_bus_id,
+	}
+	for key in buses:
+		var bus_id: int = buses[key]
+		if bus_id == -1:
+			push_warning("SaveManager: bus for '%s' not found, check the bus name." % key)
+			continue
+		AudioServer.set_bus_volume_db(bus_id, _slider_to_db(_get_volume(key)))

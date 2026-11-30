@@ -50,6 +50,7 @@ folder_colors={
 "res://Globals/": "red",
 "res://Scenes/": "blue",
 "res://Scenes/InGame/": "yellow",
+"res://Scenes/InGame/Cutscenes/": "red",
 "res://Scenes/InGame/Sprites/": "pink",
 "res://Scenes/Menus/": "teal",
 "res://Scenes/Test/": "pink"

@@ -2,6 +2,8 @@
 
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="2_pktov"]
 [ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="3_87wbx"]
+[ext_resource type="PackedScene" uid="uid://cur07oucjgsa5" path="res://Common/Table/table.blend" id="3_xmw8l"]
+[ext_resource type="PackedScene" uid="uid://ch08fdrjoanub" path="res://Common/TutorialPrompt/TutorialPrompt.tscn" id="4_xmw8l"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(35.07422, 1.1855469, 1)
@@ -116,3 +118,22 @@ mesh = SubResource("QuadMesh_xmw8l")
 
 [node name="Foreground" type="Node3D" parent="ForegroundLayer" unique_id=201959878]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.656, 0.5)
+
+[node name="table" parent="ForegroundLayer" unique_id=704709263 instance=ExtResource("3_xmw8l")]
+transform = Transform3D(0.10024469, 0, -0.9949628, 0, 1, 0, 0.9949628, 0, 0.10024469, 7.218978, -0.100013256, 0.072244644)
+
+[node name="table3" parent="ForegroundLayer" unique_id=744538860 instance=ExtResource("3_xmw8l")]
+transform = Transform3D(-0.9965252, 0, -0.08329123, 0, 1, 0, 0.08329123, 0, -0.9965252, -0.7536173, -0.100013256, -1.0213711)
+
+[node name="table4" parent="ForegroundLayer" unique_id=1719730448 instance=ExtResource("3_xmw8l")]
+transform = Transform3D(-0.3308126, 0, 0.9436964, 0, 1, 0, -0.9436964, 0, -0.3308126, -10.276342, -0.100013256, -1.764755)
+
+[node name="table5" parent="ForegroundLayer" unique_id=238017412 instance=ExtResource("3_xmw8l")]
+transform = Transform3D(-0.3308126, 0, 0.9436964, 0, 1, 0, -0.9436964, 0, -0.3308126, -10.276342, 1.0005727, -1.764755)
+
+[node name="table2" parent="ForegroundLayer" unique_id=1152337996 instance=ExtResource("3_xmw8l")]
+transform = Transform3D(-0.021087062, 0, -0.99977773, 0, 1, 0, 0.99977773, 0, -0.021087062, 7.218978, -0.100013256, -2.0480027)
+
+[node name="TutorialPrompt" parent="." unique_id=596184970 instance=ExtResource("4_xmw8l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.472329, 1.9681163, -2.7341444)
+text = "Press \"Space\" to jump."

@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://ckp6yea2t352r" path="res://Scenes/InGame/Sprites/floor4.png" id="3_73ssn"]
 [ext_resource type="Texture2D" uid="uid://bfam582f3ph7n" path="res://Common/RainDropCircle.png" id="5_73ssn"]
 [ext_resource type="Texture2D" uid="uid://bqkjd3yyx1lyw" path="res://Scenes/InGame/Sprites/floor1.png" id="5_q5glh"]
+[ext_resource type="PackedScene" uid="uid://ch08fdrjoanub" path="res://Common/TutorialPrompt/TutorialPrompt.tscn" id="7_qd8ox"]
 
 [sub_resource type="Animation" id="Animation_t3jdc"]
 length = 0.001
@@ -316,5 +317,9 @@ trail_enabled = true
 trail_lifetime = 0.06
 process_material = SubResource("ParticleProcessMaterial_0puvp")
 draw_pass_1 = SubResource("RibbonTrailMesh_73ssn")
+
+[node name="TutorialPrompt" parent="." unique_id=596184970 instance=ExtResource("7_qd8ox")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.00926, 1.8067489, -0.817894)
+text = "Move with: \"a\" and \"d\""
 
 [connection signal="timeout" from="3dSounds/LightningTimer" to="3dSounds" method="_on_timer_timeout"]

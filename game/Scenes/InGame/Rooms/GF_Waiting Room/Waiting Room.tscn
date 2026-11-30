@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cd711pwici2qd" path="res://Common/Chair1/chair.tscn" id="2_jyjoe"]
 [ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="3_ckxyw"]
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="4_mrkc7"]
+[ext_resource type="PackedScene" uid="uid://ch08fdrjoanub" path="res://Common/TutorialPrompt/TutorialPrompt.tscn" id="4_wn1kk"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(64.75586, 1.1855469, 1)
@@ -206,6 +207,10 @@ mesh = SubResource("QuadMesh_58dwe")
 [node name="MeshInstance3D6" type="MeshInstance3D" parent="ForegroundLayer/Background/TrennerWall" unique_id=259244277]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 8.4703295e-22, 0, 1, -64.55467, 0.35228944, 0.42498398)
 mesh = SubResource("QuadMesh_cx3q7")
+
+[node name="TutorialPrompt" parent="ForegroundLayer/Background/TrennerWall" unique_id=596184970 instance=ExtResource("4_wn1kk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.733664, 1.0105624, 0.061366558)
+text = "Press \"w\" and \"s\" to switch layers."
 
 [node name="SideWalls" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=273592874]
 

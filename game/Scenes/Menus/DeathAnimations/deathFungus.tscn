@@ -2,36 +2,101 @@
 
 [ext_resource type="Script" uid="uid://b26g4w1gpv325" path="res://Scenes/Menus/DeathAnimations/death_fungus.gd" id="1_6oumo"]
 [ext_resource type="AudioStream" uid="uid://biou4t7sbem13" path="res://Common/FungusMan/Sounds/dod.ogg" id="2_e6upg"]
+[ext_resource type="Texture2D" uid="uid://c883natui62ou" path="res://Scenes/Menus/DeathAnimations/Sprites/Unbenanntes_Projekt-1 2.png" id="3_hx3w7"]
+[ext_resource type="Texture2D" uid="uid://ceuou8xovanlp" path="res://Scenes/Menus/DeathAnimations/Sprites/Unbenanntes_Projekt-2 2.png" id="4_53hsp"]
+[ext_resource type="Texture2D" uid="uid://ccy3sf3p4xao2" path="res://Scenes/Menus/DeathAnimations/Sprites/Unbenanntes_Projekt-3 2.png" id="5_2gdx4"]
+[ext_resource type="Texture2D" uid="uid://lski0crg8ab4" path="res://Scenes/Menus/DeathAnimations/Sprites/Unbenanntes_Projekt-4 2.png" id="6_57i6r"]
+[ext_resource type="Texture2D" uid="uid://ce3oocv3j62wm" path="res://Scenes/Menus/DeathAnimations/Sprites/Unbenanntes_Projekt-5 2.png" id="7_hp361"]
 
 [sub_resource type="Animation" id="Animation_6oumo"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Label:position")
+tracks/0/path = NodePath("GridContainer/1:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(381, 215)]
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("GridContainer/5:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_pt05x"]
 resource_name = "anim"
-length = 4.0
+length = 6.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Label:position")
+tracks/0/path = NodePath("GridContainer/1:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.033333335, 1.2, 2.6666667, 3.8666666),
+"times": PackedFloat32Array(0, 0.06666667, 3.0792146, 3.1666667),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(381, 215), Vector2(808, 248), Vector2(253, 81), Vector2(73, 398)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("GridContainer/2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.40001926, 0.46666667, 3.0792146, 3.1666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("GridContainer/3:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.7666859, 0.96666664, 3.0792146, 3.1666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("GridContainer/4:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.1333333, 1.5666667, 3.0792146, 3.1666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("GridContainer/5:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(1.7, 2.2666473, 3.0666666, 3.1666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_6oumo"]
@@ -55,16 +120,91 @@ volume_db = 10.505
 autoplay = true
 bus = &"Music"
 
-[node name="Label" type="Label" parent="." unique_id=1639022707]
-layout_mode = 0
-offset_left = 381.0
-offset_top = 215.0
-offset_right = 854.0
-offset_bottom = 492.0
-text = "Pilze san schlecht"
-
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=429791852]
 libraries/ = SubResource("AnimationLibrary_6oumo")
 autoplay = &"anim"
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=325303629]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="1" type="AspectRatioContainer" parent="GridContainer" unique_id=1731899129]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer/1" unique_id=104666789]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("3_hx3w7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="2" type="AspectRatioContainer" parent="GridContainer" unique_id=486127092]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer/2" unique_id=2128456899]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("4_53hsp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="3" type="AspectRatioContainer" parent="GridContainer" unique_id=1149495043]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer/3" unique_id=1331571559]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("5_2gdx4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="4" type="AspectRatioContainer" parent="GridContainer" unique_id=421654331]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer/4" unique_id=234483683]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("6_57i6r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="5" type="AspectRatioContainer" parent="GridContainer" unique_id=1204825771]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer/5" unique_id=514129163]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("7_hp361")
+expand_mode = 1
+stretch_mode = 5
 
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

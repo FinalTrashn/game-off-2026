@@ -28,7 +28,7 @@ func _ready() -> void:
 		push_warning("Entrance in ",parent_room.name, " has no exit")
 	
 	if is_stairs:
-		$Sprite.texture = load("res://Common/Entrance/Sprites/buttonPromptKeyboard.png")
+		$Sprite.texture = load("res://Common/Entrance/Sprites/stairs.png")
 		$Sounds/DoorNormal.stream = load("res://Common/Sounds/thunder.ogg")
 	
 	if always_locked and rotation.y != 0.0:

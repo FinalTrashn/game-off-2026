@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ch08fdrjoanub"]
+
+[ext_resource type="Script" uid="uid://bdthsybbu7m4k" path="res://Common/TutorialPrompt/tutorial_prompt.gd" id="1_np65w"]
+[ext_resource type="FontFile" uid="uid://18kmbnsvfio8" path="res://Common/Fonts/18thCentury Regular.ttf" id="2_6xebs"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_w3lt0"]
+radius = 2.5416572
+
+[node name="TutorialPrompt" type="Sprite3D" unique_id=596184970]
+script = ExtResource("1_np65w")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1931104227]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1891127927]
+shape = SubResource("SphereShape3D_w3lt0")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1188527922]
+text = "This is a template Text"
+font = ExtResource("2_6xebs")
+font_size = 53
+
+[connection signal="body_exited" from="Area3D" to="." method="_on_body_exited"]
