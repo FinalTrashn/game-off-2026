@@ -22,7 +22,7 @@ func _on_chase_trigger_body_entered(body: Node3D) -> void:
 	if body.name == "Player" and not chase_began:
 		print("CHASE")
 		dumb_man.chase_music.play()
-		player.stamina_drain *= 0.3
+		player.stamina_drain *= 0.45
 		player.current_stamina = player.max_stamina
 		sanity_controller.sanity_drain = 3
 		chase_began = true

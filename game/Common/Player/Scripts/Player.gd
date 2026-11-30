@@ -175,7 +175,7 @@ func handle_sprinting(delta):
 		if current_stamina < 100 and is_on_floor():
 			current_stamina += stamina_regen * delta
 		# stamina is fully recovered, remove penalty
-		elif currently_penalty_recharging:
+		elif currently_penalty_recharging and is_on_floor():
 			stamina_bar.tint_progress = Color(11.551, 0.293, 13.531)
 			currently_penalty_recharging = false
 			blink_player.stop()

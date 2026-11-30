@@ -341,8 +341,10 @@ layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_top = -49.0
-offset_right = 1152.0
+offset_left = 48.0
+offset_top = -75.0
+offset_right = 1112.0
+offset_bottom = -9.0
 grow_vertical = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 text = "assets from: pixabay, sketchfab
@@ -369,7 +371,7 @@ autoplay = "default"
 frame_progress = 0.7555193
 
 [node name="FungusMan" type="AnimatedSprite2D" parent="." unique_id=59865334]
-position = Vector2(400.00003, 429)
+position = Vector2(397, 405.99997)
 rotation = 0.116937056
 scale = Vector2(0.21818958, 0.21818957)
 sprite_frames = SubResource("SpriteFrames_7t2l5")

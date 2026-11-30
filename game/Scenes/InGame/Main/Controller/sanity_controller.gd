@@ -1,8 +1,8 @@
 extends Node
 
 @export var starting_insanity: float = 0
-@export var sanity_drain: float = 0.01
-@export var sanity_drain_worsen_percentage: float = 1.15
+@export var sanity_drain: float = 0.008
+@export var sanity_drain_worsen_percentage: float = 1.20
 @export var vignette_max_out: float = 1.5
 @export var vignette_max_in: float = 0.95
 var insanity_ratio: float
@@ -46,7 +46,7 @@ func _process(delta: float) -> void:
 
 
 func _on_sanity_fill_gui_input(event: InputEvent) -> void:
-	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+	if insanity_ratio > 0.3 and event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		print("SanityFill clicked")
 		$"640107Paulwidd8EatingSoundEffect".play()
 		reset_sanity()

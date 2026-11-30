@@ -164,4 +164,8 @@ collision_mask = 4
 [node name="Collision" type="CollisionShape3D" parent="FungusMan" unique_id=1356087930]
 shape = SubResource("BoxShape3D_7t2l5")
 
+[node name="Glow" type="AreaLight3D" parent="FungusMan" unique_id=1664752311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5378999, 0)
+light_energy = 0.6
+
 [connection signal="timeout" from="FungusMan/AudioStreamPlayer3D/Timer" to="FungusMan" method="_on_timer_timeout"]
