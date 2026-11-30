@@ -23,15 +23,15 @@ The only way to stop this is to take **shrooms**, which refill your sanity at th
 ## CREDITS
 
 ### Code & Management
-UuBroot
-
-FinalTrashCan
+* UuBroot
+* FinalTrashCan
 
 ### Design & Art
-Subcon
+* Subcon
+* mathon
 
 ### Sound
-Fabian
+* Fabian
 
 ## Disclaimer
 * **assets** from: pixabay, sketchfab
