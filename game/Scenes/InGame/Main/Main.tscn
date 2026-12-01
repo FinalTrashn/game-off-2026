@@ -27,7 +27,6 @@
 [ext_resource type="PackedScene" uid="uid://c1t01g1smawnb" path="res://Scenes/InGame/Rooms/GF_Surgury/Surgury.tscn" id="14_vvmuv"]
 [ext_resource type="Script" uid="uid://pinrfc45r5d2" path="res://Scenes/InGame/Main/Controller/sanity_controller.gd" id="16_8kos1"]
 [ext_resource type="AudioStream" uid="uid://db6a1e4cryry2" path="res://Common/Sounds/585257__lesaucisson__swoosh-1.ogg" id="16_8swjn"]
-[ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="16_mg11r"]
 [ext_resource type="Script" uid="uid://lt52d1syn01x" path="res://Scenes/InGame/Main/room_controller.gd" id="16_ng53i"]
 [ext_resource type="Texture2D" uid="uid://cgupu65vvjyv0" path="res://Scenes/InGame/Main/textures/Untitled.png" id="18_ihmeh"]
 [ext_resource type="PackedScene" uid="uid://b7q1ykxytxr4b" path="res://Scenes/InGame/Rooms/GF_Cortyard/Cortyard.tscn" id="18_ng53i"]
@@ -56,6 +55,7 @@
 [ext_resource type="Script" uid="uid://dxmgy4tnxv0uu" path="res://Scenes/InGame/Main/leaver_plate.gd" id="39_fcxey"]
 [ext_resource type="Texture2D" uid="uid://k4vlocwp8ifo" path="res://Common/Leaver/leaverPlate.png" id="40_18eq8"]
 [ext_resource type="PackedScene" uid="uid://nuomxlpkxtlg" path="res://Scenes/InGame/Rooms/END_Hall/EndHall.tscn" id="40_nfoxi"]
+[ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="40_nyghb"]
 [ext_resource type="Texture2D" uid="uid://5v456snr4kt6" path="res://Common/buttonPromptInteract.png" id="40_q3e22"]
 [ext_resource type="Texture2D" uid="uid://can361qsa07lp" path="res://Common/Leaver/Leaver3d.png" id="41_8cv16"]
 [ext_resource type="AudioStream" uid="uid://boof2i1t5ukt3" path="res://Common/Sounds/835881__matustrm__failed.ogg" id="41_as8dp"]
@@ -564,11 +564,8 @@ _data = {
 &"do": SubResource("Animation_hjtbq")
 }
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_62y87"]
-albedo_texture = ExtResource("16_mg11r")
-
 [sub_resource type="QuadMesh" id="QuadMesh_uaa7l"]
-material = SubResource("StandardMaterial3D_62y87")
+material = ExtResource("40_nyghb")
 size = Vector2(4.51, 6.985)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_uaa7l"]

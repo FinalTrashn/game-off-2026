@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://detjgcea67taa"]
+
+[ext_resource type="PackedScene" uid="uid://bsihxnaytqohc" path="res://Common/Painting/painting.blend" id="1_ukh10"]
+[ext_resource type="Script" uid="uid://b2pbl7chgt5x5" path="res://Common/Painting/painting.gd" id="1_vurxk"]
+[ext_resource type="Texture2D" uid="uid://d0w5xchyjovkm" path="res://Common/Painting/sd1.jpg" id="3_8uktu"]
+
+[node name="Painting" type="Node3D" unique_id=43062500]
+script = ExtResource("1_vurxk")
+
+[node name="painting" parent="." unique_id=1825142263 instance=ExtResource("1_ukh10")]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1134265127]
+transform = Transform3D(-2.3167035e-08, 0, 0.53, 0, 0.53, 0, -0.53, 0, -2.3167035e-08, 0, 0, 0)
+texture = ExtResource("3_8uktu")

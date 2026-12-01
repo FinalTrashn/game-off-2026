@@ -4,6 +4,10 @@
 [ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="2_txkyv"]
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="3_s60wb"]
 [ext_resource type="Texture2D" uid="uid://wr4es624ucch" path="res://Common/Titelloses 375_20261117201918.png" id="4_s60wb"]
+[ext_resource type="PackedScene" uid="uid://detjgcea67taa" path="res://Common/Painting/painting.tscn" id="5_n7tln"]
+[ext_resource type="Texture2D" uid="uid://bmetvc0ygf5x8" path="res://Scenes/InGame/Rooms/1F_BallRoom/portrait_convex.jpg" id="6_bwibq"]
+[ext_resource type="Texture2D" uid="uid://c312wvyaq7qyt" path="res://Scenes/InGame/Rooms/1F_BallRoom/portrait_concave.jpg" id="7_eu475"]
+[ext_resource type="Texture2D" uid="uid://v4biq5k7fsd0" path="res://Scenes/InGame/Rooms/1F_BallRoom/portrait_thick.jpg" id="8_lf0xv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(31.82837, 1.1855469, 1)
@@ -250,3 +254,15 @@ shadow_enabled = true
 shadow_bias = 1.147
 spot_range = 11.91414
 spot_attenuation = 0.8
+
+[node name="Painting" parent="." unique_id=43062500 instance=ExtResource("5_n7tln")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.940235, 4.419809, -3.0441294)
+image = ExtResource("6_bwibq")
+
+[node name="Painting2" parent="." unique_id=1058894776 instance=ExtResource("5_n7tln")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.2793527, 4.419809, -3.0441294)
+image = ExtResource("7_eu475")
+
+[node name="Painting3" parent="." unique_id=1661603901 instance=ExtResource("5_n7tln")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.5356307, 4.419809, -3.0441294)
+image = ExtResource("8_lf0xv")

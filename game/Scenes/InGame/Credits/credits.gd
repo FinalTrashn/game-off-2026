@@ -5,6 +5,9 @@ extends Node2D
 var animation_count = 0
 var clicked = false
 
+func _ready() -> void:
+	$CanvasLayer2/ColorRect.visible = true
+
 func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 	animation_count += 1
 	

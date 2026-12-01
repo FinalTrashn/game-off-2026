@@ -160,10 +160,22 @@ tracks/0/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1)]
 }
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/Text/MarginContainer:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_vsdbb"]
 resource_name = "new_animation"
-length = 2.1333334
+length = 4.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -175,6 +187,18 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/Text/MarginContainer:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(3.1333334, 3.6666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_0ldix"]
@@ -206,6 +230,7 @@ script = ExtResource("1_j8xeq")
 [node name="CreditsTheme" type="AudioStreamPlayer" parent="." unique_id=1432966111]
 stream = ExtResource("2_bfw3h")
 autoplay = true
+bus = &"Music"
 parameters/looping = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1977685992]
@@ -226,6 +251,22 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_0ldix")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Text" unique_id=1003169958]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+offset_right = 375.0
+offset_bottom = 25.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Label" type="Label" parent="CanvasLayer/Text/MarginContainer" unique_id=82947138]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Click to go back to the main menu."
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="CanvasLayer/Text" unique_id=1896504039]
 layout_mode = 1
@@ -349,7 +390,7 @@ offset_bottom = -1.0
 grow_vertical = 0
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/normal_font_size = 19
-text = "assets from: pixabay, sketchfab
+text = "assets from: pixabay, sketchfab, freesound
 mushroom assets from: Pflanzen und Tiere; Ein Naturführer, Christoph Needon, Dr. Johannes Petermann, Peter Scheffel, Bernd Scheiba, Urania Verlag and Kräuter und Pilze, I. Gabriel, D. Kellermann, Dr. med. G. Weber, K. Kronberg, G. Kronberg, Breitenstein Wien
 these assets belong to the respective copyright holders"
 
@@ -359,6 +400,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_default_cursor_shape = 3
 theme_override_styles/normal = SubResource("StyleBoxEmpty_fl6ly")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_fl6ly")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_fl6ly")
@@ -383,7 +425,6 @@ frame_progress = 0.6945315
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1238941417]
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=2079353914]
-visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
