@@ -154,7 +154,7 @@ func handle_sprinting(delta):
 	# stop from using stamina if no stamina left
 	if current_stamina <= 0 and not currently_penalty_recharging:
 		currently_penalty_recharging = true
-		stamina_bar.tint_progress = Color.WEB_MAROON
+		stamina_bar.tint_progress = Color.WHITE
 		blink_player.play("Blink")
 
 	# handle sprinting if not on penalty
@@ -176,14 +176,13 @@ func handle_sprinting(delta):
 			current_stamina += stamina_regen * delta
 		# stamina is fully recovered, remove penalty
 		elif currently_penalty_recharging and is_on_floor():
-			stamina_bar.tint_progress = Color(11.551, 0.293, 13.531)
+			stamina_bar.tint_progress = Color.WHITE
 			currently_penalty_recharging = false
 			blink_player.stop()
 	
 	# visualize on ui progress bar
 	if stamina_bar:
 		stamina_bar.value = current_stamina
-
 
 func _process(delta: float) -> void:
 	# print(current_stamina)
@@ -237,6 +236,14 @@ func _process(delta: float) -> void:
 		global_position.y = 1.5
 	
 	move_and_slide()
+	
+	if stamina_bar:
+		print(current_stamina)
+		if current_stamina >= 100.0:
+			$CanvasLayer/Staminabar.modulate = lerp($CanvasLayer/Staminabar.modulate, Color.TRANSPARENT, 0.05)
+		else:
+			$CanvasLayer/Staminabar.modulate = lerp($CanvasLayer/Staminabar.modulate, Color.WHITE, 0.05)
+
 
 func set_prim_item(nam:String):
 	%InventoryManager.hold_item_prim(nam)

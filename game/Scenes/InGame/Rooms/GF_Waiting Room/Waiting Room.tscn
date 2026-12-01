@@ -171,7 +171,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 [node name="Floor" type="StaticBody3D" parent="BackgroundLayer/Floor" unique_id=1895948215]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="BackgroundLayer/Floor/Floor" unique_id=2013088521]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0037078857, 0.026367188, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0043120384, 0.026367188, 0)
 shape = SubResource("BoxShape3D_7t2l5")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="BackgroundLayer/Floor/Floor" unique_id=1028804783]
@@ -179,7 +179,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45.84021, 0.026367188, 0)
 shape = SubResource("BoxShape3D_mrkc7")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="BackgroundLayer/Floor/Floor" unique_id=706501967]
-transform = Transform3D(1, 0, 0, 0, 0.14691812, 0.9891487, 0, -0.9891487, 0.14691812, -10.241152, 0.25853574, 0.040873528)
+transform = Transform3D(1, 0, 0, 0, 0.14691812, 0.9891487, 0, -0.9891487, 0.14691812, -10.255289, 0.25853574, 0.04489231)
 mesh = SubResource("QuadMesh_mrkc7")
 
 [node name="Foreground" type="Node3D" parent="BackgroundLayer" unique_id=255377330]

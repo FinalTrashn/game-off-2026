@@ -144,6 +144,30 @@ mouse_default_cursor_shape = 10
 max_value = 1.0
 step = 0.01
 
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1094449878]
+layout_mode = 2
+theme_override_constants/separation = 19
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=128773903]
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1516683370]
+custom_minimum_size = Vector2(168.87, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Window Mode:"
+
+[node name="WindowMode" type="OptionButton" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=2097155417]
+layout_mode = 2
+selected = 0
+item_count = 3
+popup/item_0/text = "Window"
+popup/item_0/id = 0
+popup/item_1/text = "Fullscreen"
+popup/item_1/id = 1
+popup/item_2/text = "Borderless Window"
+popup/item_2/id = 2
+
 [node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=663801610]
 layout_mode = 2
 size_flags_vertical = 3
@@ -171,4 +195,5 @@ theme_override_constants/separation = 19
 [connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume/Sound/HSlider" to="." method="_on_sound_slider_value_changed"]
 [connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume/Music/HSlider" to="." method="_on_mmusic_slider_value_changed"]
 [connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume/Ambient Sounds/HSlider" to="." method="_on_ambient_sounds_value_changed"]
+[connection signal="item_selected" from="MarginContainer/VBoxContainer/HBoxContainer/WindowMode" to="." method="_on_window_mode_item_selected"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/BottomButtons/Close" to="." method="_on_close_pressed"]

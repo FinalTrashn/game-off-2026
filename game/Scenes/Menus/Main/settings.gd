@@ -59,3 +59,15 @@ func _on_volume_reset_pressed() -> void:
 
 func _on_close_pressed() -> void:
 	close.emit()
+
+
+func _on_window_mode_item_selected(index: int) -> void:
+	print(index)
+	match index:
+		0:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+		1:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+		2:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MAXIMIZED)
+			DisplayServer.window_get_flag(DisplayServer.WINDOW_FLAG_BORDERLESS)

@@ -57,7 +57,6 @@ func _input(event: InputEvent) -> void:
 		_refill_sanity()
 
 func _refill_sanity():
-	print(%Player/CanvasLayer/Ui/SanityFill/AnimationPlayer.current_animation)
 	if not %Player/CanvasLayer/Ui/SanityFill/AnimationPlayer.is_playing():
 		%Player/CanvasLayer/Ui/SanityFill/AnimationPlayer.play("eat")
 		$"640107Paulwidd8EatingSoundEffect".play()
