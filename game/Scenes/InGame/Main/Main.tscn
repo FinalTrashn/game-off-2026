@@ -2,11 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dv842jau2hh5s" path="res://Scenes/InGame/Main/main.gd" id="1_sdp5e"]
 [ext_resource type="PackedScene" uid="uid://bcleukcqgmo4n" path="res://Common/Player/Scenes/player.tscn" id="1_td30v"]
-[ext_resource type="Shader" uid="uid://co3b6pjlrfgar" path="res://Common/Shaders/3d/rain_floor.gdshader" id="3_b35b2"]
 [ext_resource type="Script" uid="uid://cwvoiwj6qr8lu" path="res://Scenes/InGame/Main/room_manager.gd" id="3_fx46b"]
 [ext_resource type="Script" uid="uid://cp1htpn7ywhrp" path="res://Common/Camera/Scripts/camera.gd" id="3_qvh5f"]
 [ext_resource type="Script" uid="uid://ds4yr2r0331tc" path="res://Scenes/InGame/Main/Controller/layer_controller.gd" id="4_70f0n"]
-[ext_resource type="Script" uid="uid://dxfgfr200w0h8" path="res://Common/Tools/rain_puddles_mesh.gd" id="4_rd06x"]
 [ext_resource type="PackedScene" uid="uid://c5y27x76v2vit" path="res://Scenes/InGame/Rooms/GF_Dining/Dining.tscn" id="4_s0738"]
 [ext_resource type="PackedScene" uid="uid://djwnjfreimque" path="res://Scenes/InGame/Main/MainEntrance/MainEntrance.tscn" id="4_unmd2"]
 [ext_resource type="PackedScene" uid="uid://c46a66umbr48p" path="res://Common/Entrance/Scenes/entrance.tscn" id="5_kyxfq"]
@@ -85,36 +83,7 @@ sky_material = SubResource("ProceduralSkyMaterial_70f0n")
 background_mode = 2
 sky = SubResource("Sky_kyxfq")
 tonemap_mode = 2
-ssao_enabled = true
-sdfgi_enabled = true
-glow_enabled = true
 volumetric_fog_enabled = true
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_h7gso"]
-render_priority = -1
-shader = ExtResource("3_b35b2")
-shader_parameter/puddle_color = Color(0.01, 0.3, 0.28, 0.7)
-shader_parameter/puddle_reflectivness = 2.0
-shader_parameter/puddle_micro_mask_size = 5.0
-shader_parameter/puddle_macro_mask_size = 25.0
-shader_parameter/puddle_mask_threshold = 0.33
-shader_parameter/ssr_resolution = 1.0
-shader_parameter/ssr_max_travel = 30.0
-shader_parameter/ssr_max_diff = 4.0
-shader_parameter/ssr_screen_border_fadeout = 0.3
-shader_parameter/ripple_max_radius = 2.0
-shader_parameter/ripple_scale = 1.0
-shader_parameter/ripple_speed = 0.5
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_hp4ic"]
-_surfaces = [{
-"aabb": AABB(-1, -1, 0, 4, 4, 1e-05),
-"format": 34359738369,
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 3,
-"vertex_data": PackedByteArray("AACAvwAAgL8AAAAAAABAQAAAgL8AAAAAAACAvwAAQEAAAAAA")
-}]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ahvxq"]
 resource_name = "Material.001"
@@ -705,14 +674,6 @@ process_mode = 3
 transform = Transform3D(1, 0, 0, 0, 0.9961947, 0.08715574, 0, -0.08715574, 0.9961947, 185.54578, 5, 7)
 script = ExtResource("3_qvh5f")
 player = NodePath("../Player")
-
-[node name="RainDropFloorEffect" type="MeshInstance3D" parent="Camera" unique_id=854644599]
-material_override = SubResource("ShaderMaterial_h7gso")
-cast_shadow = 0
-extra_cull_margin = 16384.0
-gi_mode = 0
-mesh = SubResource("ArrayMesh_hp4ic")
-script = ExtResource("4_rd06x")
 
 [node name="AmbientLight" type="Node3D" parent="." unique_id=834956244]
 transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, 4.7997904, 4.842346, 1.860204)

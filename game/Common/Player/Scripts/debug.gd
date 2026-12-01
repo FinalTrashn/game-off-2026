@@ -48,3 +48,7 @@ func _on_finish_intro_pressed() -> void:
 
 func _on_hideplayer_pressed() -> void:
 	$"../../..".visible != $"../../..".visible
+
+
+func _on_playintrothingi_pressed() -> void:
+	$"../../Overlays/IntroAnimation".play()

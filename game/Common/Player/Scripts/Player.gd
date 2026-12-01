@@ -61,8 +61,6 @@ func _set_insanity(b:bool):
 
 func _handle_room_change(room_name: String):
 	print("i am in ", room_name)
-	if room_name != "Cortyard":
-		$"../Camera/RainDropFloorEffect".visible = false
 	%RoomController.show_room(room_name)
 	
 	#footstep sounds
