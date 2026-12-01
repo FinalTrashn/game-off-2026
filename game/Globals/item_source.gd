@@ -7,10 +7,11 @@ func get_item_sprite_from_name(iname: String) -> Texture2D:
 	push_warning("Item sprite not found: " + item_sprite_address)
 	return null
 
+# Items here must not already be placed in Main.tscn under "Items":
+# "Music Room Key" is a story item with a fixed placement (moved by library.gd).
 var rando_items = [
 	"Blue Book",
 	"Red Book",
 	"Green Book",
-	"Knive",
-	"Music Room Key"
+	"Knive"
 ]

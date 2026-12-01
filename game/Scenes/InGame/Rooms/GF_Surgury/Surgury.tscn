@@ -80,6 +80,7 @@ light_energy = 1.6
 light_cull_mask = 4294966275
 shadow_enabled = true
 shadow_caster_mask = 4294966275
+area_range = 6.0
 area_size = Vector2(50.348717, 0.43663782)
 
 [node name="ForegroundLayer" type="Node3D" parent="." unique_id=313849714]

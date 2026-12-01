@@ -53,9 +53,15 @@ func _on_sanity_fill_gui_input(event: InputEvent) -> void:
 		_refill_sanity()
 
 func _input(event: InputEvent) -> void:
-	if Input.is_action_just_pressed("eat"):
+	if Input.is_action_just_pressed("eat") and %Player/CanvasLayer/Ui/SanityFill.visible:
 		_refill_sanity()
 
 func _refill_sanity():
-	$"640107Paulwidd8EatingSoundEffect".play()
-	reset_sanity()
+	print(%Player/CanvasLayer/Ui/SanityFill/AnimationPlayer.current_animation)
+	if not %Player/CanvasLayer/Ui/SanityFill/AnimationPlayer.is_playing():
+		%Player/CanvasLayer/Ui/SanityFill/AnimationPlayer.play("eat")
+		$"640107Paulwidd8EatingSoundEffect".play()
+		%Player/CanvasLayer/Ui/SanityFill/Control/GPUParticles2D.emitting = true
+		reset_sanity()
+	else:
+		print("animation in eating playing")

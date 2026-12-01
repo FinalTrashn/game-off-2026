@@ -65,6 +65,17 @@ shadow_enabled = true
 shadow_caster_mask = 4294966275
 area_size = Vector2(50.348717, 0.43663782)
 
+[node name="AmbientLightSpecial" type="AreaLight3D" parent="." unique_id=1514678048]
+transform = Transform3D(1, 0, 0, 0, 0.2637348, 0.96459526, 0, -0.96459526, 0.2637348, -7.156329, 3.3299408, -2.203515)
+layers = 3
+light_color = Color(0.8752322, 0.72877073, 0.38616657, 1)
+light_energy = 0.1
+light_cull_mask = 4294966275
+shadow_enabled = true
+shadow_caster_mask = 4294966275
+area_range = 12.134
+area_size = Vector2(11.434708, 0.43663782)
+
 [node name="BackgroundLayer" type="Node3D" parent="." unique_id=681735042]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 

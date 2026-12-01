@@ -22,6 +22,15 @@ size = Vector3(35, 6, 1)
 material = ExtResource("2_pktov")
 size = Vector2(35.165, 6.425)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_w3lt0"]
+size = Vector3(2.0061035, 1.4481201, 5.5839844)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_82wne"]
+size = Vector3(3.6889954, 3.824646, 3.6203613)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xmw8l"]
+size = Vector3(3.4016724, 1.4481201, 5.5839844)
+
 [sub_resource type="QuadMesh" id="QuadMesh_xmw8l"]
 material = ExtResource("3_87wbx")
 size = Vector2(35.075, 4.345)
@@ -87,9 +96,6 @@ shape = SubResource("BoxShape3D_ej4cl")
 [node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 
-[node name="Entrances" type="Node3D" parent="ForegroundLayer/Background" unique_id=742483697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
-
 [node name="BackgroundWall" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1860237, 0, 0)
 collision_layer = 0
@@ -102,6 +108,22 @@ shape = SubResource("BoxShape3D_uaa7l")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Background/BackgroundWall" unique_id=265329696]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.245983, 2.3724833, -2.0417023)
 mesh = SubResource("QuadMesh_87wbx")
+
+[node name="hinder" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=64105433]
+collision_layer = 3
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/hinder" unique_id=55288645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6607666, 0.22406006, -0.25585938)
+shape = SubResource("BoxShape3D_w3lt0")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="ForegroundLayer/Background/hinder" unique_id=669009137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.340906, 1.412323, -1.2376709)
+shape = SubResource("BoxShape3D_82wne")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="ForegroundLayer/Background/hinder" unique_id=1019134084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.3323708, 0.22406006, -0.25585938)
+shape = SubResource("BoxShape3D_xmw8l")
 
 [node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)

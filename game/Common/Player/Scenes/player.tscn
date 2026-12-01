@@ -63,6 +63,7 @@
 [ext_resource type="Script" uid="uid://cgny5t4qtyn0l" path="res://Common/Player/Scripts/room_name_ui.gd" id="59_81r3h"]
 [ext_resource type="Texture2D" uid="uid://dx2ibeq21w30q" path="res://Scenes/InGame/Sprites/g_shroom.png" id="60_dp21v"]
 [ext_resource type="Script" uid="uid://dd56i87xhsol2" path="res://Common/Player/Scenes/intro_animation.gd" id="60_g0mnb"]
+[ext_resource type="Texture2D" uid="uid://duf8bxa12qo12" path="res://Common/buttonPromptKeyboardEat.png" id="61_djih8"]
 [ext_resource type="AudioStream" uid="uid://bcjnlqsjko1nf" path="res://Scenes/InGame/Cutscenes/1/1.ogg" id="63_nkfu0"]
 [ext_resource type="Texture2D" uid="uid://02hxywjxyb4k" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-1.png" id="63_tb3la"]
 [ext_resource type="AudioStream" uid="uid://cn50ncfey5rgh" path="res://Scenes/InGame/Cutscenes/1/2.ogg" id="64_02p6t"]
@@ -410,6 +411,67 @@ gradient = SubResource("Gradient_8kos1")
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.95, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_djih8"]
+offsets = PackedFloat32Array(0, 0.41759777)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nr8w8"]
+gradient = SubResource("Gradient_djih8")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_a2lm2"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_a2lm2"]
+gradient = SubResource("Gradient_a2lm2")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_djih8"]
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 53.68
+radial_velocity_min = -34.390022
+radial_velocity_max = 79.36997
+gravity = Vector3(0, 98, 0)
+color_ramp = SubResource("GradientTexture1D_a2lm2")
+
+[sub_resource type="Animation" id="Animation_djih8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_a2lm2"]
+resource_name = "eat"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.1, 0.23333335, 0.46666667),
+"transitions": PackedFloat32Array(0.61557215, 3.9999998, 1),
+"update": 0,
+"values": [0.0, 0.15009831567151274, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nr8w8"]
+_data = {
+&"RESET": SubResource("Animation_djih8"),
+&"eat": SubResource("Animation_a2lm2")
+}
 
 [sub_resource type="Animation" id="Animation_tb3la"]
 length = 0.001
@@ -1071,8 +1133,10 @@ grow_vertical = 2
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer/SecItem/Panel/VBoxContainer" unique_id=1108837813]
 layout_mode = 2
+size_flags_vertical = 3
 texture = ExtResource("54_rcdul")
-expand_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
 [node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer/SecItem/Panel/VBoxContainer" unique_id=488556018]
 custom_minimum_size = Vector2(0, 20)
@@ -1120,8 +1184,10 @@ grow_vertical = 2
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer/PrimItem/MarginContainer/Panel/VBoxContainer" unique_id=1249579078]
 layout_mode = 2
+size_flags_vertical = 3
 texture = ExtResource("54_rcdul")
-expand_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
 [node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ui/Items/Panel/VBoxContainer/HBoxContainer/PrimItem/MarginContainer/Panel/VBoxContainer" unique_id=1197531849]
 custom_minimum_size = Vector2(0, 20)
@@ -1236,6 +1302,35 @@ mouse_filter = 0
 mouse_default_cursor_shape = 2
 texture = ExtResource("60_dp21v")
 expand_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Ui/SanityFill" unique_id=1412840623]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("61_djih8")
+expand_mode = 2
+
+[node name="Control" type="Control" parent="CanvasLayer/Ui/SanityFill" unique_id=1299648778]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -87.0
+offset_top = -79.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="CanvasLayer/Ui/SanityFill/Control" unique_id=440238614]
+emitting = false
+texture = SubResource("GradientTexture2D_nr8w8")
+one_shot = true
+preprocess = 1.0
+process_material = SubResource("ParticleProcessMaterial_djih8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer/Ui/SanityFill" unique_id=731616799]
+libraries/ = SubResource("AnimationLibrary_nr8w8")
 
 [node name="Debug" type="Panel" parent="CanvasLayer/Ui" unique_id=995190179]
 layout_mode = 1
@@ -1540,6 +1635,7 @@ script = ExtResource("25_vb7bj")
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+theme = ExtResource("24_0eqiv")
 
 [node name="EndingFadeOut" type="TextureRect" parent="CanvasLayer/Overlays" unique_id=1886997554]
 modulate = Color(1, 1, 1, 0)

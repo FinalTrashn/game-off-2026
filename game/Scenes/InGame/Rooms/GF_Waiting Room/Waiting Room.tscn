@@ -107,22 +107,32 @@ size = Vector3(5.6069565, 3.9241943, 2.788086)
 [node name="ForgroundRoom" type="Node3D" unique_id=848268648]
 
 [node name="AmbientLightTop" type="AreaLight3D" parent="." unique_id=319551526]
-transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, 4.7997904, 4.842346, 1.860204)
+transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, -8.413852, 4.842346, 1.860204)
 layers = 3
 light_energy = 1.6
 light_cull_mask = 4294966275
 shadow_enabled = true
 shadow_caster_mask = 4294966275
-area_size = Vector2(50.348717, 0.43663782)
+area_size = Vector2(83.88333, 0.43663782)
 
 [node name="AmbientLightBottom" type="AreaLight3D" parent="." unique_id=1725829482]
-transform = Transform3D(1, 0, 0, 0, 0.2637348, 0.96459526, 0, -0.96459526, 0.2637348, 4.7997904, 1.2943969, 1.7628775)
+transform = Transform3D(1, 0, 0, 0, 0.2637348, 0.96459526, 0, -0.96459526, 0.2637348, -5.96432, 1.2943969, 1.7628775)
 layers = 3
 light_energy = 1.6
 light_cull_mask = 4294966275
 shadow_enabled = true
 shadow_caster_mask = 4294966275
-area_size = Vector2(50.348717, 0.43663782)
+area_size = Vector2(86.261475, 0.43663782)
+
+[node name="AmbientLightSpecial" type="AreaLight3D" parent="." unique_id=2105430769]
+transform = Transform3D(1, 0, 0, 0, 0.2637348, 0.96459526, 0, -0.96459526, 0.2637348, -27.073706, 3.9178748, -2.3364248)
+layers = 3
+light_energy = 0.457
+light_size = 0.272
+light_cull_mask = 4294966275
+shadow_enabled = true
+shadow_caster_mask = 4294966275
+area_size = Vector2(26.121328, 4.9424515)
 
 [node name="BackgroundLayer" type="Node3D" parent="." unique_id=681735042]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
@@ -340,12 +350,6 @@ transform = Transform3D(0.9667056, 0, 0.2558909, 0, 1, 0, -0.2558909, 0, 0.96670
 
 [node name="Chair5" parent="ForegroundLayer/Foreground/Chairs" unique_id=1337464854 instance=ExtResource("2_jyjoe")]
 transform = Transform3D(0.99134254, 0, 0.13130057, 0, 1, 0, -0.13130057, 0, 0.99134254, 16.683231, -0.16813302, -0.85970306)
-
-[node name="Chair6" parent="ForegroundLayer/Foreground/Chairs" unique_id=165837545 instance=ExtResource("2_jyjoe")]
-transform = Transform3D(0.999979, 0, -0.006464869, 0, 1, 0, 0.006464869, 0, 0.999979, 5.710287, -0.39276624, -3.3409936)
-
-[node name="Chair7" parent="ForegroundLayer/Foreground/Chairs" unique_id=1066810371 instance=ExtResource("2_jyjoe")]
-transform = Transform3D(0.999979, 0, -0.006464869, 0, 1, 0, 0.006464869, 0, 0.999979, 5.710287, 0.011133909, -3.6601427)
 
 [node name="Chair8" parent="ForegroundLayer/Foreground/Chairs" unique_id=1032568476 instance=ExtResource("2_jyjoe")]
 transform = Transform3D(0.999979, 0, -0.006464869, 0, 1, 0, 0.006464869, 0, 0.999979, 5.710287, 0.5694115, -4.0973043)

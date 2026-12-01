@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://345eshkt5dbw"]
 
 [ext_resource type="Material" uid="uid://dinlifwes2bb2" path="res://Scenes/InGame/Sprites/floor3.tres" id="1_ycred"]
-[ext_resource type="Material" uid="uid://xrwxtrqrdl0k" path="res://Scenes/InGame/Sprites/wall2.tres" id="3_pfrno"]
+[ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="3_pfrno"]
 [ext_resource type="PackedScene" uid="uid://nwc7rq8lim3f" path="res://Common/Table2/table2.blend" id="3_ycred"]
 [ext_resource type="Texture2D" uid="uid://c56tmu7xg777e" path="res://Scenes/InGame/Rooms/GF_Kitchen/IMG_0957.png" id="4_pfrno"]
 [ext_resource type="Texture2D" uid="uid://4in2huhx7w3v" path="res://Scenes/InGame/Rooms/GF_Kitchen/Titelloses 390_20261129215214.png" id="5_8url8"]
@@ -26,12 +26,12 @@ size = Vector2(23.965, 4.02)
 material = ExtResource("3_pfrno")
 size = Vector2(23.875, 7.38)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_gy62v"]
+size = Vector3(23.961288, 7.8237305, 0.28955078)
+
 [sub_resource type="PlaneMesh" id="PlaneMesh_iq4f4"]
 material = ExtResource("3_pfrno")
 size = Vector2(4.045, 7.38)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_gy62v"]
-size = Vector3(23.961288, 7.8237305, 0.28955078)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ycred"]
 size = Vector3(24.38379, 7.8237305, 0.28955078)
@@ -91,119 +91,122 @@ shadow_enabled = true
 shadow_caster_mask = 4294966275
 area_size = Vector2(15.70788, 0.43663782)
 
-[node name="BackgroundLayer" type="Node3D" parent="." unique_id=681735042]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+[node name="ForegroundLayer" type="Node3D" parent="." unique_id=681735042]
 
-[node name="Background" type="Node3D" parent="BackgroundLayer" unique_id=550256398]
+[node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=550256398]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4840813, 0, -1)
 
-[node name="table2" parent="BackgroundLayer" unique_id=61183095 instance=ExtResource("3_ycred")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.125512, -0.39715052, 0.97118735)
+[node name="table2" parent="ForegroundLayer" unique_id=61183095 instance=ExtResource("3_ycred")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.125512, -0.39715064, 0.97118735)
 
-[node name="hinder" type="StaticBody3D" parent="BackgroundLayer" unique_id=201527798]
+[node name="hinder" type="StaticBody3D" parent="ForegroundLayer" unique_id=201527798]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BackgroundLayer/hinder" unique_id=1276867873]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/hinder" unique_id=1276867873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.986794, 2.4207678, 1.2764282)
 shape = SubResource("BoxShape3D_w3lt0")
 
-[node name="Floor" type="Node3D" parent="BackgroundLayer" unique_id=763499834]
+[node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=763499834]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 
-[node name="Floor" type="StaticBody3D" parent="BackgroundLayer/Floor" unique_id=1895948215]
+[node name="Floor" type="StaticBody3D" parent="ForegroundLayer/Floor" unique_id=1895948215]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BackgroundLayer/Floor/Floor" unique_id=2013088521]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Floor/Floor" unique_id=2013088521]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0037078857, 0.026367188, 0)
 shape = SubResource("BoxShape3D_7t2l5")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="BackgroundLayer/Floor/Floor" unique_id=2038658607]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.85157895)
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Floor/Floor" unique_id=2038658607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.1920929e-07, 0.85157895)
 mesh = SubResource("PlaneMesh_uaa7l")
 
-[node name="Foreground" type="Node3D" parent="BackgroundLayer" unique_id=255377330]
+[node name="Foreground" type="Node3D" parent="ForegroundLayer" unique_id=255377330]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.591199, 0.656, 0.5)
 
-[node name="Walls" type="StaticBody3D" parent="BackgroundLayer" unique_id=92516982]
-collision_layer = 3
-collision_mask = 2
+[node name="BackWall" type="StaticBody3D" parent="ForegroundLayer" unique_id=1746228093]
+collision_layer = 1
+collision_mask = 0
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="BackgroundLayer/Walls" unique_id=186255710]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/BackWall" unique_id=186255710]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 3.194295, -1.0045643)
 mesh = SubResource("PlaneMesh_ej4cl")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="BackgroundLayer/Walls" unique_id=1195362244]
-transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, -11.956479, 3.194295, 0.8863983)
-mesh = SubResource("PlaneMesh_iq4f4")
-
-[node name="MeshInstance3D3" type="MeshInstance3D" parent="BackgroundLayer/Walls" unique_id=1623510402]
-transform = Transform3D(-4.3711385e-08, -0.99999994, 4.371139e-08, 0, -4.3711385e-08, -1, 0.99999994, -4.3711385e-08, 1.9106855e-15, 11.944196, 3.194295, 0.8318211)
-mesh = SubResource("PlaneMesh_iq4f4")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BackgroundLayer/Walls" unique_id=1387594747]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/BackWall" unique_id=1387594747]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11037445, 3.4118652, -0.9626689)
 shape = SubResource("BoxShape3D_gy62v")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="BackgroundLayer/Walls" unique_id=2030288319]
+[node name="Walls" type="StaticBody3D" parent="ForegroundLayer" unique_id=92516982]
+collision_layer = 3
+collision_mask = 2
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="ForegroundLayer/Walls" unique_id=1195362244]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, -11.95648, 3.194295, 0.8863983)
+mesh = SubResource("PlaneMesh_iq4f4")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="ForegroundLayer/Walls" unique_id=1623510402]
+transform = Transform3D(-4.371138e-08, -0.9999999, 4.371139e-08, -2.1175822e-22, -4.3711385e-08, -1, 0.9999999, -4.371138e-08, 1.9106855e-15, 11.944195, 3.194295, 0.8318211)
+mesh = SubResource("PlaneMesh_iq4f4")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=2030288319]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03353882, 3.4118652, 1.0187223)
 shape = SubResource("BoxShape3D_ycred")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="BackgroundLayer/Walls" unique_id=1807101379]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=1807101379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.071188, 3.4118652, 0.72837114)
 shape = SubResource("BoxShape3D_iq4f4")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="BackgroundLayer/Walls" unique_id=1336649342]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="ForegroundLayer/Walls" unique_id=1336649342]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.867939, 3.4118652, 0.72837114)
 shape = SubResource("BoxShape3D_iq4f4")
 
-[node name="bowl" type="Sprite3D" parent="BackgroundLayer" unique_id=541468146]
+[node name="bowl" type="Sprite3D" parent="ForegroundLayer" unique_id=541468146]
 transform = Transform3D(0.07, 0, 0, 0, 0.07, 0, 0, 0, 0.07, -7.6037917, 0.5909463, 1.1315849)
 shaded = true
 texture = ExtResource("4_pfrno")
 
-[node name="bowl2" type="Sprite3D" parent="BackgroundLayer" unique_id=353987983]
+[node name="bowl2" type="Sprite3D" parent="ForegroundLayer" unique_id=353987983]
 transform = Transform3D(0.07, 0, 0, 0, 0.07, 0, 0, 0, 0.07, -5.536901, 0.5909463, 1.5310478)
 shaded = true
 texture = ExtResource("4_pfrno")
 
-[node name="bowl3" type="Sprite3D" parent="BackgroundLayer" unique_id=1591853527]
+[node name="bowl3" type="Sprite3D" parent="ForegroundLayer" unique_id=1591853527]
 transform = Transform3D(0.07, 0, 0, 0, 0.07, 0, 0, 0, 0.07, -4.458006, 0.5909463, 0.8588965)
 shaded = true
 texture = ExtResource("4_pfrno")
 
-[node name="bottles" type="Sprite3D" parent="BackgroundLayer" unique_id=589882915]
+[node name="bottles" type="Sprite3D" parent="ForegroundLayer" unique_id=589882915]
 transform = Transform3D(0.07, 0, 0, 0, 0.07, 0, 0, 0, 0.07, -5.143923, 2.5294476, -0.7078159)
 shaded = true
 texture = ExtResource("5_88n8c")
 
-[node name="pilz" type="Sprite3D" parent="BackgroundLayer" unique_id=1023070310]
+[node name="pilz" type="Sprite3D" parent="ForegroundLayer" unique_id=1023070310]
 transform = Transform3D(0.019451583, -0.034917362, -0.001553335, 0.019173805, 0.009173829, 0.033885177, -0.029223284, -0.0172226, 0.021198612, -9.0470085, 2.1960468, -0.6399934)
 shaded = true
 texture = ExtResource("6_hu5nl")
 
-[node name="pilz2" type="Sprite3D" parent="BackgroundLayer" unique_id=1117526992]
+[node name="pilz2" type="Sprite3D" parent="ForegroundLayer" unique_id=1117526992]
 transform = Transform3D(0.035480935, 0.018351626, -0.002078525, -0.0016531795, 0.0076393513, 0.039228898, 0.018394815, -0.03471105, 0.0075347503, -10.380186, 2.0985875, 2.5932782)
 shaded = true
 texture = ExtResource("7_o63st")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="BackgroundLayer" unique_id=948637265]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer" unique_id=948637265]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -8.291779, 1.9478233, -0.810843)
 mesh = SubResource("PlaneMesh_w3lt0")
 
-[node name="MeshInstance3D5" type="MeshInstance3D" parent="BackgroundLayer" unique_id=194154019]
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="ForegroundLayer" unique_id=194154019]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -6.3417435, 3.854155, 0.7038696)
 mesh = SubResource("PlaneMesh_w4d84")
 
-[node name="MeshInstance3D6" type="MeshInstance3D" parent="BackgroundLayer" unique_id=272219244]
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="ForegroundLayer" unique_id=272219244]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -10.311299, 4.241032, 0.73812366)
 mesh = SubResource("PlaneMesh_iesue")
 
-[node name="MeshInstance3D3" type="MeshInstance3D" parent="BackgroundLayer" unique_id=1808906997]
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="ForegroundLayer" unique_id=1808906997]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -10.884554, 1.9478233, 0.5300174)
 mesh = SubResource("PlaneMesh_xpmxb")
 
-[node name="MeshInstance3D4" type="MeshInstance3D" parent="BackgroundLayer" unique_id=1609122992]
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="ForegroundLayer" unique_id=1609122992]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -10.884554, 1.9478233, 2.601842)
 mesh = SubResource("PlaneMesh_xpmxb")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="BackgroundLayer" unique_id=1084806144]
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="ForegroundLayer" unique_id=1084806144]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -4.4790406, 1.9478233, -0.810843)
 mesh = SubResource("PlaneMesh_w3lt0")

@@ -740,7 +740,7 @@ unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, -0.5)
 
 [node name="Leaver" parent="Items" unique_id=623837714 instance=ExtResource("8_4gcju")]
-transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 295.05182, 0.20924234, 0.49999997)
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 298.7266, 0.20924233, 0.49999994)
 
 [node name="Convex Wine" parent="Items" unique_id=1067764632 instance=ExtResource("8_4gcju")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 379.94647, 0, 0)
@@ -807,7 +807,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.906677, 0.541543, -0.93576
 exit = NodePath("../../Entrance Room/Entrance")
 
 [node name="CR Entrance" parent="Rooms/Waiting Room" unique_id=1086408560 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.312149, 1.1840479, -2.8009338)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.312149, 1.0078686, -2.8009338)
 exit = NodePath("../../Consulatation Room/Entrance Waiting Room")
 
 [node name="Up Stairs" parent="Rooms/Waiting Room" unique_id=572772506 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
@@ -820,7 +820,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.636757, 0.63516545, -0.97
 exit = NodePath("../../Lab/Waiting Room Entrance")
 
 [node name="Dining Entrance" parent="Rooms/Waiting Room" unique_id=1775192129 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.325943, 1.1327348, -2.8427086)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.325943, 0.9942266, -2.8427086)
 exit = NodePath("../../Dining/Waiting Room Entrance")
 
 [node name="PileOfWood" parent="Rooms/Waiting Room" unique_id=486290073 instance=ExtResource("14_62y87")]
@@ -910,14 +910,14 @@ exit = NodePath("../../Waiting Room/EntryRoom Entrance")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -167.7175, 0, 0)
 
 [node name="ItemSpawnerRandomCell" parent="Rooms/Kitchen" unique_id=812432768 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0539246, 0.7154653, -2.110757)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5403748, 0.7154653, -0.110757)
 
 [node name="Dining Entrance" parent="Rooms/Kitchen" unique_id=344677237 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.02388, 0.60821736, -2.980746)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.024, 0.608, -0.65)
 exit = NodePath("../../Dining/Kitchen Entrance")
 
 [node name="Pant Entrance" parent="Rooms/Kitchen" unique_id=508742498 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.235016, 0.6639472, -3.0039206)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0137787, 0.6639472, -0.94604874)
 exit = NodePath("../../Pantry/Kitchen Entrance")
 
 [node name="Consulatation Room" parent="Rooms" unique_id=17734811 instance=ExtResource("25_nyghb")]
@@ -1005,7 +1005,7 @@ exit = NodePath("../../1 Floor Main Hall/Dresser Entrance")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 242.9016, 0, 0)
 
 [node name="ItemSpawnerRandom" parent="Rooms/Master Bedroom" unique_id=1787007968 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.3353424, 0.007598877, -0.817894)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7400665, 0.007598877, -0.817894)
 
 [node name="1FMH Entrance" parent="Rooms/Master Bedroom" unique_id=2122127609 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.687881, 0.7884047, -0.83518696)
