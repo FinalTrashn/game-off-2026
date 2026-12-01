@@ -2,6 +2,7 @@ extends Node
 
 const SAVE_PATH := "user://save.json"
 const DEFAULT_VOLUME := 0.5
+const DEFAULT_WINDOW_MODE := 0
 const DB_OFFSET := 0.0
 
 @export var auto_save := true
@@ -16,6 +17,7 @@ var _data: Dictionary = {}
 func _ready() -> void:
 	load_data()
 	_set_sound_at_beginning()
+	apply_window_mode.call_deferred(get_window_mode())
 
 func set_value(key: String, value: String) -> void:
 	_data[key] = value
@@ -56,6 +58,25 @@ func load_data() -> void:
 	else:
 		push_warning("SaveManager: save file was invalid, starting fresh.")
 		_data = {}
+
+func get_window_mode() -> int:
+	return clampi(int(get_value("window-mode", str(DEFAULT_WINDOW_MODE))), 0, 2)
+
+func set_window_mode(index: int) -> void:
+	set_value("window-mode", str(index))
+	apply_window_mode(index)
+
+func apply_window_mode(index: int) -> void:
+	DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_BORDERLESS, false)
+
+	match index:
+		0:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+		1:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+		2:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MAXIMIZED)
+			DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_BORDERLESS, true)
 
 func _slider_to_db(value: float) -> float:
 	return linear_to_db(value) + DB_OFFSET

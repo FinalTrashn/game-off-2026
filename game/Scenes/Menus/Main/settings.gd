@@ -13,6 +13,8 @@ const DB_OFFSET := 0.0
 @onready var master_bus_id = AudioServer.get_bus_index("Master")
 @onready var ambient_bus_id = AudioServer.get_bus_index("Ambiance")
 
+@onready var window_mode_option: OptionButton = $MarginContainer/VBoxContainer/HBoxContainer/WindowMode
+
 signal close
 
 var last_sound_val := 0.0
@@ -23,6 +25,8 @@ func _ready() -> void:
 	master_slider.set_value_no_signal(_bus_to_slider(master_bus_id))
 	ambient_slider.set_value_no_signal(_bus_to_slider(ambient_bus_id))
 	last_sound_val = sound_slider.value
+	
+	window_mode_option.select(SaveManager.get_window_mode())
 
 func _slider_to_db(value: float) -> float:
 	return linear_to_db(value) + DB_OFFSET
@@ -62,12 +66,4 @@ func _on_close_pressed() -> void:
 
 
 func _on_window_mode_item_selected(index: int) -> void:
-	print(index)
-	match index:
-		0:
-			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
-		1:
-			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
-		2:
-			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MAXIMIZED)
-			DisplayServer.window_get_flag(DisplayServer.WINDOW_FLAG_BORDERLESS)
+	SaveManager.set_window_mode(index)

@@ -238,7 +238,6 @@ func _process(delta: float) -> void:
 	move_and_slide()
 	
 	if stamina_bar:
-		print(current_stamina)
 		if current_stamina >= 100.0:
 			$CanvasLayer/Staminabar.modulate = lerp($CanvasLayer/Staminabar.modulate, Color.TRANSPARENT, 0.05)
 		else:
