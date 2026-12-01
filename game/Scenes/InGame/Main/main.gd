@@ -15,6 +15,7 @@ func _ready() -> void:
 
 func finish_intro():
 	%Items.position = Vector3(0,0,-0.5)
+	$"Rooms/Entrance Room/TutorialPrompt2".position.y = 0.716
 	
 	$"Rooms/Waiting Room/CR Entrance".always_locked = false
 	$"Rooms/Waiting Room/Dining Entrance".always_locked = false
@@ -38,6 +39,10 @@ func finish_intro():
 	
 	%Player.insanity_changed.emit(false)
 	$Controller/SanityController.insanity_ratio = 1.0
+	
+	#delets shrooms when skiping intro
+	if $Rooms/Lab/Shrooms:
+		$Rooms/Lab/Shrooms.queue_free()
 	
 	SaveManager.set_value("intro_finished", "true")
 	

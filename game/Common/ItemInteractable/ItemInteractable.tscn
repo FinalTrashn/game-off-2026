@@ -66,6 +66,7 @@ script = ExtResource("1_tuowy")
 
 [node name="ButtonPrompt" type="Sprite3D" parent="." unique_id=703847484]
 transform = Transform3D(0.09, 0, 0, 0, 0.09, 0, 0, 0, 0.09, 0.628952, 1.7543498, 0)
+billboard = 2
 texture = ExtResource("2_rroxs")
 
 [node name="Area3D" type="Area3D" parent="." unique_id=319289886]

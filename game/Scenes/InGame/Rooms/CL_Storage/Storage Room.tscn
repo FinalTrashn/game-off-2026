@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://bm7to0ayewfbw"]
 
 [ext_resource type="Material" uid="uid://b8n8be2sxciq" path="res://Scenes/InGame/Sprites/floor2.tres" id="1_gp025"]
+[ext_resource type="Texture2D" uid="uid://cxa08i1x4q3a2" path="res://Scenes/InGame/Rooms/CL_Storage/Titelloses 367_20261117185627.png" id="1_hqmy4"]
 [ext_resource type="Material" uid="uid://xrwxtrqrdl0k" path="res://Scenes/InGame/Sprites/wall2.tres" id="2_gp025"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(27.44165, 1.1855469, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w3lt0"]
+size = Vector3(6.734253, 4.814575, 1)
 
 [sub_resource type="QuadMesh" id="QuadMesh_hqmy4"]
 material = ExtResource("1_gp025")
@@ -65,13 +69,46 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.591199, 0.656, 0.5)
 [node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 
-[node name="Entrances" type="Node3D" parent="ForegroundLayer/Background" unique_id=742483697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
-
-[node name="BackgroundWall" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1860237, 0, 0)
-collision_layer = 2
+[node name="hindern" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80515623, 0, 0)
+collision_layer = 3
 collision_mask = 0
+
+[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Background/hindern" unique_id=1635814770]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 0.80515623, 1.4270258, -0.24712038)
+texture = ExtResource("1_hqmy4")
+
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/Background/hindern" unique_id=736580124]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -2.5152273, 1.4270258, -0.24712038)
+texture = ExtResource("1_hqmy4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/hindern" unique_id=2003636315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.83758545, 1.9072876, 0)
+shape = SubResource("BoxShape3D_w3lt0")
+
+[node name="Sprite3D3" type="Sprite3D" parent="ForegroundLayer/Background/hindern" unique_id=91727927]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 10.133383, 1.4270258, -0.24712038)
+texture = ExtResource("1_hqmy4")
+
+[node name="Sprite3D4" type="Sprite3D" parent="ForegroundLayer/Background/hindern" unique_id=11230789]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 6.812999, 1.4270258, -0.24712038)
+texture = ExtResource("1_hqmy4")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="ForegroundLayer/Background/hindern" unique_id=1864630230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.490641, 1.9072876, 0)
+shape = SubResource("BoxShape3D_w3lt0")
+
+[node name="Sprite3D5" type="Sprite3D" parent="ForegroundLayer/Background/hindern" unique_id=677926218]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -6.9333615, 1.4270258, -0.24712038)
+texture = ExtResource("1_hqmy4")
+
+[node name="Sprite3D6" type="Sprite3D" parent="ForegroundLayer/Background/hindern" unique_id=791551041]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -10.253744, 1.4270258, -0.24712038)
+texture = ExtResource("1_hqmy4")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="ForegroundLayer/Background/hindern" unique_id=317230016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.576103, 1.9072876, 0)
+shape = SubResource("BoxShape3D_w3lt0")
 
 [node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)

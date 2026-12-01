@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhack77njpwqm"
-path="res://.godot/imported/Fire Axt.png-20c0bbba3043076647694cdd60047f07.ctex"
+uid="uid://bcsamy4dq75d5"
+path="res://.godot/imported/down.png-d79c02582f1aca18fe631d997c481ae6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Common/Item/Sprites/Types/Fire Axt.png"
-dest_files=["res://.godot/imported/Fire Axt.png-20c0bbba3043076647694cdd60047f07.ctex"]
+source_file="res://Common/Entrance/Sprites/down.png"
+dest_files=["res://.godot/imported/down.png-d79c02582f1aca18fe631d997c481ae6.ctex"]
 
 [params]
 

@@ -1,7 +1,21 @@
 [gd_scene format=3 uid="uid://bc7phsvxt5jho"]
 
+[ext_resource type="Texture2D" uid="uid://bq6sfevjg876k" path="res://Scenes/InGame/Rooms/1F_GuestBedroom/Titelloses 381_20261117201620.png" id="1_dq3qy"]
 [ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="1_jt3bs"]
+[ext_resource type="PackedScene" uid="uid://dhefm6yod0u11" path="res://Common/Lamp1/lamp1.tscn" id="2_75dcp"]
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="2_dq3qy"]
+[ext_resource type="Texture2D" uid="uid://ddpg4moso3x06" path="res://Common/Titelloses 375_20261117193616.png" id="3_iftbm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iftbm"]
+size = Vector3(7.850342, 5.5220947, 5.897461)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_16u8j"]
+transparency = 1
+albedo_texture = ExtResource("1_dq3qy")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_75dcp"]
+material = SubResource("StandardMaterial3D_16u8j")
+size = Vector2(5.35, 4.68)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(29.342773, 1.1855469, 1)
@@ -27,26 +41,50 @@ size = Vector2(1.875, 7.76)
 [node name="TemplateFgRoom" type="Node3D" unique_id=848268648]
 
 [node name="AmbientLightTop" type="AreaLight3D" parent="." unique_id=319551526]
-transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, 4.7997904, 4.842346, 1.860204)
+transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, 0.81419086, 4.842346, 1.860204)
 layers = 3
 light_energy = 1.6
 light_cull_mask = 4294966275
 shadow_enabled = true
 shadow_caster_mask = 4294966275
-area_size = Vector2(50.348717, 0.43663782)
+area_size = Vector2(28.166586, 0.43663782)
 
 [node name="ForegroundLayer" type="Node3D" parent="." unique_id=313849714]
 
 [node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 
-[node name="Entrances" type="Node3D" parent="ForegroundLayer/Background" unique_id=742483697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
-
-[node name="BackgroundWall" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
+[node name="hinder" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1860237, 0, 0)
-collision_layer = 2
+collision_layer = 3
 collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/hinder" unique_id=1400763916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6765566, 1.6215832, -1.2406206)
+shape = SubResource("BoxShape3D_iftbm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=303309300]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -10.667765, 1.9581034, 0.8295851)
+mesh = SubResource("PlaneMesh_75dcp")
+
+[node name="Lamp1" parent="ForegroundLayer/Background" unique_id=1192315633 instance=ExtResource("2_75dcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.243781, 2.161809, -1.7825093)
+
+[node name="s" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=1885383015]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 0, 5.1160808, 1.1002955)
+shaded = true
+texture = ExtResource("3_iftbm")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="ForegroundLayer/Background/s" unique_id=755176036]
+transform = Transform3D(2.7027028, 0, 0, 0, -1.181389e-07, 2.7027028, 0, -2.7027028, -1.181389e-07, 0, 0.96002865, 0.6790712)
+light_color = Color(0.98077756, 0.79368216, 0.60715866, 1)
+light_energy = 0.826
+light_indirect_energy = 4.493
+light_volumetric_fog_energy = 3.599
+shadow_enabled = true
+shadow_bias = 1.147
+spot_range = 11.91414
+spot_attenuation = 0.8
 
 [node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)

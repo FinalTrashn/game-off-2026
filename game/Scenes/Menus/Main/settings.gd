@@ -13,6 +13,8 @@ const DB_OFFSET := 0.0
 @onready var master_bus_id = AudioServer.get_bus_index("Master")
 @onready var ambient_bus_id = AudioServer.get_bus_index("Ambiance")
 
+signal close
+
 var last_sound_val := 0.0
 
 func _ready() -> void:
@@ -53,3 +55,7 @@ func _on_volume_reset_pressed() -> void:
 	music_slider.value = DEFAULT_VOLUME
 	master_slider.value = DEFAULT_VOLUME
 	ambient_slider.value = DEFAULT_VOLUME
+
+
+func _on_close_pressed() -> void:
+	close.emit()

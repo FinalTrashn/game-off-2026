@@ -80,6 +80,7 @@
 [ext_resource type="Texture2D" uid="uid://b0lx8uc384ygw" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-8.png" id="70_b5qfb"]
 [ext_resource type="Texture2D" uid="uid://1gotm0fpfrb1" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-9.png" id="71_0x4e2"]
 [ext_resource type="Texture2D" uid="uid://d0ugbinrtnpd2" path="res://Scenes/InGame/Cutscenes/1/Unbenanntes_Projekt-10.png" id="72_3dkg6"]
+[ext_resource type="PackedScene" uid="uid://bf28571ew0p4m" path="res://Scenes/Menus/Main/settings.tscn" id="81_3dkg6"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q8hir"]
 size = Vector3(1.7888527, 3.9063416, 0.7302246)
@@ -579,7 +580,7 @@ tracks/0/path = NodePath("GridContainer/1:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 1.3, 19.1, 23.69951),
+"times": PackedFloat32Array(0, 1.3, 20.7, 21.833334),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -591,7 +592,7 @@ tracks/1/path = NodePath("GridContainer/2:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(3.6, 4.8, 19.066668, 23.69951),
+"times": PackedFloat32Array(3.6, 4.8, 20.666668, 21.833334),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -603,7 +604,7 @@ tracks/2/path = NodePath("GridContainer/3:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(4.477819, 5.8, 18.766666, 23.69951),
+"times": PackedFloat32Array(4.477819, 5.8, 20.666666, 21.833334),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -615,7 +616,7 @@ tracks/3/path = NodePath("GridContainer/4:modulate")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(9, 10.322182, 19, 23.69951),
+"times": PackedFloat32Array(9, 10.322182, 20.7, 21.833334),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -627,7 +628,7 @@ tracks/4/path = NodePath("GridContainer/5:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(12.044485, 13.4, 18.933332, 23.69951),
+"times": PackedFloat32Array(12.044485, 13.4, 20.7, 21.833334),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -639,7 +640,7 @@ tracks/5/path = NodePath("GridContainer/6:modulate")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(16.933332, 18.288847, 20.733334, 23.69951),
+"times": PackedFloat32Array(16.933332, 18.288847, 20.733334, 21.833334),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -651,7 +652,7 @@ tracks/6/path = NodePath("GridContainer2/7:modulate")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
-"times": PackedFloat32Array(20.444487, 21.800001, 28.433332, 30.798183),
+"times": PackedFloat32Array(20.444487, 21.800001, 29.433332, 30.798183),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -663,7 +664,7 @@ tracks/7/path = NodePath("GridContainer2/8:modulate")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(23.5, 24.855513, 28.666666, 30.798183),
+"times": PackedFloat32Array(23.5, 24.855513, 29.433332, 30.798183),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -687,7 +688,7 @@ tracks/9/path = NodePath("10:modulate")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
-"times": PackedFloat32Array(29.977818, 31.266666, 33.19557, 34.93188),
+"times": PackedFloat32Array(31.033333, 32.32218, 35, 35.733334),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -1286,6 +1287,10 @@ text = "G"
 layout_mode = 2
 text = "Finish Intro"
 
+[node name="hideplayer" type="Button" parent="CanvasLayer/Ui/Debug/VBoxContainer" unique_id=76479167]
+layout_mode = 2
+text = "hide player"
+
 [node name="Overlays" type="Control" parent="CanvasLayer" unique_id=520609969]
 process_mode = 3
 layout_mode = 3
@@ -1507,12 +1512,6 @@ texture = ExtResource("72_3dkg6")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CanvasLayer/Overlays/IntroAnimation" unique_id=921563359]
-layout_mode = 0
-offset_right = 162.00009
-offset_bottom = 23.0
-text = "WOOOOOOOWOWW"
-
 [node name="Black" type="ColorRect" parent="CanvasLayer/Overlays" unique_id=1109680476]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
@@ -1536,6 +1535,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("25_vb7bj")
+
+[node name="Settings" parent="CanvasLayer/Overlays/Pause" unique_id=634478665 instance=ExtResource("81_3dkg6")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 
 [node name="EndingFadeOut" type="TextureRect" parent="CanvasLayer/Overlays" unique_id=1886997554]
 modulate = Color(1, 1, 1, 0)
@@ -1561,4 +1565,5 @@ collision_mask = 2
 [connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/OpenSecretBall" to="CanvasLayer/Ui/Debug" method="_on_open_secret_ball_pressed"]
 [connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/g/Button" to="CanvasLayer/Ui/Debug" method="_on_button_pressed_give"]
 [connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/Finish Intro" to="CanvasLayer/Ui/Debug" method="_on_finish_intro_pressed"]
+[connection signal="pressed" from="CanvasLayer/Ui/Debug/VBoxContainer/hideplayer" to="CanvasLayer/Ui/Debug" method="_on_hideplayer_pressed"]
 [connection signal="animation_finished" from="CanvasLayer/Overlays/IntroAnimation/AnimationPlayer" to="CanvasLayer/Overlays/IntroAnimation" method="_on_animation_player_animation_finished"]

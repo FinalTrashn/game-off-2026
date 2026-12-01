@@ -44,3 +44,7 @@ func _on_button_pressed_give() -> void:
 
 func _on_finish_intro_pressed() -> void:
 	$"../../../..".finish_intro()
+
+
+func _on_hideplayer_pressed() -> void:
+	$"../../..".visible != $"../../..".visible

@@ -2,6 +2,7 @@ extends PanelContainer
 
 func _ready() -> void:
 	$"../../../Overlay/Control/SettingsClose".visible = false
+	$"../../../Overlay/Control/SettingsClose/Settings".close.connect(_on_settings_close_pressed)
 
 func _on_exit_pressed() -> void:
 	$"../../../Overlay/Control/ColorRect/AnimationPlayer".play("fade_out")

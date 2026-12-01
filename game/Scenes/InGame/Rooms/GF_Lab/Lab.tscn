@@ -1,15 +1,26 @@
 [gd_scene format=3 uid="uid://c1qlle7xh384a"]
 
-[ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="1_puijt"]
 [ext_resource type="Material" uid="uid://dinlifwes2bb2" path="res://Scenes/InGame/Sprites/floor3.tres" id="2_2xmf6"]
+[ext_resource type="Texture2D" uid="uid://byvitg0culg5g" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled4_20261129225517.png" id="3_783ue"]
+[ext_resource type="PackedScene" uid="uid://nwc7rq8lim3f" path="res://Common/Table2/table2.blend" id="3_lf4qo"]
 [ext_resource type="Material" uid="uid://xrwxtrqrdl0k" path="res://Scenes/InGame/Sprites/wall2.tres" id="3_scubp"]
+[ext_resource type="Texture2D" uid="uid://c7krd6n7fwt7i" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled4_20261129225637.png" id="4_783ue"]
+[ext_resource type="Texture2D" uid="uid://bcrj8xjfokaur" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled4_20261129225916.png" id="4_oaa0l"]
+[ext_resource type="Texture2D" uid="uid://dixfmwavdn4dx" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled5_20261129230347.png" id="5_33skn"]
+[ext_resource type="Texture2D" uid="uid://c52e3qawfctlb" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled5_20261129230827.png" id="6_61app"]
+[ext_resource type="Texture2D" uid="uid://cnmr2dy8tm8yu" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231248.png" id="7_33skn"]
+[ext_resource type="Texture2D" uid="uid://duhcovbgp6h1j" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled4_20261129225736.png" id="8_esv5t"]
+[ext_resource type="Texture2D" uid="uid://cugc4afdmdp34" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231544.png" id="8_wgb1b"]
+[ext_resource type="Texture2D" uid="uid://cybl0xx5fy3tm" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231642.png" id="9_tfrd7"]
+[ext_resource type="Texture2D" uid="uid://d2bdmsawvahr3" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled4_20261129225821.png" id="9_wgb1b"]
+[ext_resource type="Texture2D" uid="uid://dbrj7a1cbnqfg" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled4_20261129230019.png" id="10_tfrd7"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(64.75586, 1.1855469, 1)
 
 [sub_resource type="QuadMesh" id="QuadMesh_uaa7l"]
 material = ExtResource("2_2xmf6")
-size = Vector2(64.07, 4)
+size = Vector2(64.07, 7.72)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_f1gsk"]
 size = Vector3(57.106064, 7.8237305, 1.3615112)
@@ -27,7 +38,11 @@ size = Vector2(57.04, 7.59)
 
 [sub_resource type="QuadMesh" id="QuadMesh_scubp"]
 material = ExtResource("3_scubp")
-size = Vector2(3.615, 7.67)
+size = Vector2(7.635, 7.67)
+
+[sub_resource type="QuadMesh" id="QuadMesh_2xmf6"]
+material = ExtResource("3_scubp")
+size = Vector2(2.695, 7.67)
 
 [node name="ForgroundRoom" type="Node3D" unique_id=848268648]
 
@@ -90,11 +105,301 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0037078857, 0.026367188, 0)
 shape = SubResource("BoxShape3D_7t2l5")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Floor/Floor" unique_id=1631344326]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.48002213, -1.4759736)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.48002213, 0.74000216)
 mesh = SubResource("QuadMesh_uaa7l")
 
 [node name="Foreground" type="Node3D" parent="ForegroundLayer" unique_id=201959878]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.656, 0.5)
+
+[node name="tables" type="Node3D" parent="ForegroundLayer" unique_id=768952714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.76112604)
+
+[node name="table2" parent="ForegroundLayer/tables" unique_id=1955649922 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 15.829877, 0.22698736, 3.7478638)
+
+[node name="table3" parent="ForegroundLayer/tables" unique_id=1658670984 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 11.045139, 0.22698736, 3.7478638)
+
+[node name="table4" parent="ForegroundLayer/tables" unique_id=2130159536 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.2505383, 0.22698736, 3.7478638)
+
+[node name="table5" parent="ForegroundLayer/tables" unique_id=266654684 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.4658008, 0.22698736, 3.7478638)
+
+[node name="table6" parent="ForegroundLayer/tables" unique_id=722763718 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.3359156, 0.22698736, 3.7478638)
+
+[node name="table7" parent="ForegroundLayer/tables" unique_id=1176130873 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -8.120653, 0.22698736, 3.7478638)
+
+[node name="table8" parent="ForegroundLayer/tables" unique_id=1777404209 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -12.915255, 0.22698736, 3.7478638)
+
+[node name="table9" parent="ForegroundLayer/tables" unique_id=1715488612 instance=ExtResource("3_lf4qo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17.699991, 0.22698736, 3.7478638)
+
+[node name="thigns" type="Node3D" parent="ForegroundLayer" unique_id=1471861518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.76112604)
+
+[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=708621673]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 15.332598, 1.4242826, 3.8059168)
+shaded = true
+texture = ExtResource("3_783ue")
+
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=157416347]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 1.9245453, 1.4242826, 4.0446987)
+shaded = true
+texture = ExtResource("3_783ue")
+
+[node name="Sprite3D3" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=783439759]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -1.3581576, 1.4242826, 3.8059168)
+shaded = true
+texture = ExtResource("3_783ue")
+
+[node name="Sprite3D4" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=2115140572]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -9.276255, 1.4242826, 3.5623665)
+shaded = true
+texture = ExtResource("3_783ue")
+
+[node name="Sprite3D5" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1804878514]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -18.11296, 1.4242826, 4.2953854)
+shaded = true
+texture = ExtResource("3_783ue")
+
+[node name="Sprite3D20" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1390741273]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -17.101803, 1.4242826, 3.5123396)
+shaded = true
+texture = ExtResource("4_oaa0l")
+
+[node name="Sprite3D28" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1405205497]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -18.845886, 1.4242826, 3.5123396)
+shaded = true
+texture = ExtResource("5_33skn")
+
+[node name="Sprite3D31" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=151702255]
+transform = Transform3D(0.12, 0, 0, 0, 0.12, 0, 0, 0, 0.12, -19.263084, 1.9135208, 3.2930026)
+shaded = true
+texture = ExtResource("6_61app")
+
+[node name="Sprite3D32" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=838935400]
+transform = Transform3D(0.09796134, 0, -0.06930783, 0, 0.12, 0, 0.06930783, 0, 0.09796134, -7.55116, 1.9135208, 3.2930026)
+shaded = true
+texture = ExtResource("6_61app")
+
+[node name="Sprite3D33" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=2105422716]
+transform = Transform3D(0.084765315, 0, -0.08494021, 0, 0.119999975, 0, 0.08494021, 0, 0.084765315, 14.142837, 1.9135208, 3.2930026)
+shaded = true
+texture = ExtResource("6_61app")
+
+[node name="Sprite3D29" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1641840402]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -8.196499, 1.4242826, 3.5123396)
+shaded = true
+texture = ExtResource("5_33skn")
+
+[node name="Sprite3D30" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1884444196]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 7.608824, 1.4242826, 3.5123396)
+shaded = true
+texture = ExtResource("5_33skn")
+
+[node name="Sprite3D21" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=687896350]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -6.734846, 1.4242826, 3.5123396)
+shaded = true
+texture = ExtResource("4_oaa0l")
+
+[node name="Sprite3D22" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=367433620]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 11.590866, 1.4242826, 4.2145224)
+shaded = true
+texture = ExtResource("4_oaa0l")
+
+[node name="Sprite3D34" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=575381898]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 8.8708315, 1.4242826, 4.2145224)
+shaded = true
+texture = ExtResource("7_33skn")
+
+[node name="Sprite3D35" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1849584204]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 12.433483, 1.4242826, 3.7869372)
+shaded = true
+texture = ExtResource("7_33skn")
+
+[node name="Sprite3D36" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=95974034]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 4.082345, 1.4242826, 4.723926)
+shaded = true
+texture = ExtResource("7_33skn")
+
+[node name="Sprite3D37" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=474274585]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -4.7169065, 1.2423918, 3.4438672)
+shaded = true
+texture = ExtResource("7_33skn")
+
+[node name="Sprite3D38" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1339571029]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -15.994832, 1.4242826, 4.4872255)
+shaded = true
+texture = ExtResource("7_33skn")
+
+[node name="Sprite3D40" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1949167652]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -14.573038, 1.4242826, 4.4872255)
+shaded = true
+texture = ExtResource("8_wgb1b")
+
+[node name="Sprite3D41" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=688153028]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -19.324587, 1.4242826, 4.9431324)
+shaded = true
+texture = ExtResource("8_wgb1b")
+
+[node name="Sprite3D42" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=342239853]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -5.3238373, 1.1970897, 4.141359)
+shaded = true
+texture = ExtResource("8_wgb1b")
+
+[node name="Sprite3D43" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1461106327]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0.2661991, 0.16544545, -2.1883502)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D44" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=663072999]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -1.2125853, 0.16544545, -1.0436614)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D45" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=688563616]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -2.3479648, 0.16544545, -1.170198)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D46" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1418911568]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -5.024143, 0.16544545, -1.170198)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D47" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1056494372]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -8.833972, 0.16544545, -1.9194307)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D48" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=2048175343]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -12.040302, 0.16544545, -1.5247339)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D49" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1949555654]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -12.596569, 0.16544545, -2.6038644)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D50" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=135511165]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -13.264215, 0.16544545, -2.2237794)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D51" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=113409330]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -15.663854, 0.16544545, -1.4910336)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D52" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1724173889]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -15.663854, 0.16544545, -1.4910336)
+shaded = true
+texture = ExtResource("9_tfrd7")
+
+[node name="Sprite3D39" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=704678324]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -18.838531, 1.4242826, 4.4872255)
+shaded = true
+texture = ExtResource("7_33skn")
+
+[node name="Sprite3D6" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1217840187]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -14.771961, 1.4242826, 3.8059168)
+shaded = true
+texture = ExtResource("4_783ue")
+
+[node name="Sprite3D7" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=232503749]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -9.700661, 1.4242826, 3.8059168)
+shaded = true
+texture = ExtResource("4_783ue")
+
+[node name="Sprite3D8" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1438250488]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 5.9571037, 1.4242826, 3.8059168)
+shaded = true
+texture = ExtResource("4_783ue")
+
+[node name="Sprite3D9" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1610024990]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 16.397385, 1.4242826, 4.315321)
+shaded = true
+texture = ExtResource("4_783ue")
+
+[node name="Sprite3D10" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1196564037]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 17.249498, 1.4242826, 4.315321)
+shaded = true
+texture = ExtResource("8_esv5t")
+
+[node name="Sprite3D11" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1991686619]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 10.255606, 1.4242826, 3.9903831)
+shaded = true
+texture = ExtResource("8_esv5t")
+
+[node name="Sprite3D12" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1956226394]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -5.9643345, 1.4242826, 3.9903831)
+shaded = true
+texture = ExtResource("8_esv5t")
+
+[node name="Sprite3D13" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1928214654]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -12.816231, 1.4242826, 4.559845)
+shaded = true
+texture = ExtResource("8_esv5t")
+
+[node name="Sprite3D14" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1485825239]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -11.826547, 1.4242826, 3.7436361)
+shaded = true
+texture = ExtResource("9_wgb1b")
+
+[node name="Sprite3D15" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=2080843125]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -3.570819, 1.4242826, 3.7436361)
+shaded = true
+texture = ExtResource("9_wgb1b")
+
+[node name="Sprite3D16" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=773060958]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 13.301133, 1.4242826, 3.7436361)
+shaded = true
+texture = ExtResource("9_wgb1b")
+
+[node name="Sprite3D17" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1990024406]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -31.483341, 0.29589057, 3.7436361)
+shaded = true
+texture = ExtResource("9_wgb1b")
+
+[node name="Sprite3D18" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=971526075]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -31.19185, 0.29589057, 3.1696029)
+shaded = true
+texture = ExtResource("9_wgb1b")
+
+[node name="Sprite3D19" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1526736061]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -31.002941, 0.29589057, 3.8118734)
+shaded = true
+texture = ExtResource("9_wgb1b")
+
+[node name="Sprite3D23" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1884489394]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -31.002941, 0.29589057, -2.1002474)
+shaded = true
+texture = ExtResource("10_tfrd7")
+
+[node name="Sprite3D24" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=143310876]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -29.844742, 0.29589057, -2.2922263)
+shaded = true
+texture = ExtResource("10_tfrd7")
+
+[node name="Sprite3D25" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=1811105169]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -24.893923, 0.29589057, -0.7167642)
+shaded = true
+texture = ExtResource("10_tfrd7")
+
+[node name="Sprite3D26" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=895867592]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -23.379042, 0.29589057, -0.7167642)
+shaded = true
+texture = ExtResource("10_tfrd7")
+
+[node name="Sprite3D27" type="Sprite3D" parent="ForegroundLayer/thigns" unique_id=644368972]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -22.529322, 0.29589057, -0.7167642)
+shaded = true
+texture = ExtResource("10_tfrd7")
 
 [node name="Walls" type="StaticBody3D" parent="." unique_id=1346911931]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0236948)
@@ -112,12 +417,8 @@ shape = SubResource("BoxShape3D_4s1x6")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.077793, 3.4118652, 0.9715352)
 shape = SubResource("BoxShape3D_4s1x6")
 
-[node name="sw3" type="Sprite3D" parent="Walls" unique_id=688288259]
-transform = Transform3D(-1.5010384e-07, 0, 1, 0, 5.6383433, 0, -3.4339757, 0, -4.371139e-08, 18.160326, 3.2777796, -0.8247788)
-texture = ExtResource("1_puijt")
-
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="Walls" unique_id=2024372907]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.161442, 3.4118652, -0.715461)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.161442, 3.4631338, -0.68096423)
 shape = SubResource("BoxShape3D_4s1x6")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Walls" unique_id=1223348045]
@@ -129,9 +430,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3396702, 3.4558911, 1.62774
 mesh = SubResource("QuadMesh_783ue")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Walls" unique_id=1420568978]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -31.77446, 3.45221, 0.7224554)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -31.77446, 3.45221, 2.8344178)
 mesh = SubResource("QuadMesh_scubp")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Walls" unique_id=1977180557]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 31.845892, 3.3689532, 0.7224554)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 31.845892, 3.3689532, 2.791532)
 mesh = SubResource("QuadMesh_scubp")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Walls" unique_id=1968492721]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 17.82714, 3.3689532, 0.28704023)
+mesh = SubResource("QuadMesh_2xmf6")

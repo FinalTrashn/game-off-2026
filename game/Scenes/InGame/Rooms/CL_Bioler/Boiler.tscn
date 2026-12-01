@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://diaju6ff6yrro"]
 
 [ext_resource type="Material" uid="uid://b8n8be2sxciq" path="res://Scenes/InGame/Sprites/floor2.tres" id="1_57p0c"]
+[ext_resource type="Texture2D" uid="uid://2p6gpa8ujesu" path="res://Scenes/InGame/Rooms/CL_Bioler/Titelloses 353_20261117124846.png" id="1_pi64o"]
 [ext_resource type="Material" uid="uid://xrwxtrqrdl0k" path="res://Scenes/InGame/Sprites/wall2.tres" id="2_1o38d"]
+[ext_resource type="Texture2D" uid="uid://bmo5tushjpi3w" path="res://Scenes/InGame/Rooms/CL_Bioler/Titelloses 352_20261117124756.png" id="2_pi64o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w3lt0"]
+size = Vector3(5, 4, 3.6738281)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(15.779541, 1.1855469, 1)
@@ -43,10 +48,23 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 [node name="Entrances" type="Node3D" parent="ForegroundLayer/Background" unique_id=742483697]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
 
-[node name="BackgroundWall" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1860237, 0, 0)
-collision_layer = 2
+[node name="boiler" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0514212, 0, 0.6503848)
 collision_mask = 0
+
+[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Background/boiler" unique_id=1247425672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6039023, 1.3755586, 0)
+shaded = true
+texture = ExtResource("1_pi64o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/boiler" unique_id=495234295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.5, -0.33691406)
+shape = SubResource("BoxShape3D_w3lt0")
+
+[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=1062027149]
+transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, -2.616833, 0.2976184, 0)
+shaded = true
+texture = ExtResource("2_pi64o")
 
 [node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)

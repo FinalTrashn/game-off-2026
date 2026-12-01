@@ -2,17 +2,18 @@
 
 [ext_resource type="Material" uid="uid://b8n8be2sxciq" path="res://Scenes/InGame/Sprites/floor2.tres" id="1_x7tf7"]
 [ext_resource type="Material" uid="uid://xrwxtrqrdl0k" path="res://Scenes/InGame/Sprites/wall2.tres" id="2_x7tf7"]
+[ext_resource type="PackedScene" uid="uid://dhefm6yod0u11" path="res://Common/Lamp1/lamp1.tscn" id="3_su8lw"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_ki5dq"]
 material = ExtResource("2_x7tf7")
-size = Vector2(40.215, 7.455)
+size = Vector2(37.605, 7.455)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(40.38501, 1.1855469, 1)
 
 [sub_resource type="QuadMesh" id="QuadMesh_su8lw"]
 material = ExtResource("1_x7tf7")
-size = Vector2(40.195, 3.62)
+size = Vector2(40.195, 6.09)
 
 [sub_resource type="QuadMesh" id="QuadMesh_3ayto"]
 material = ExtResource("2_x7tf7")
@@ -23,6 +24,18 @@ size = Vector3(36.929703, 7.723633, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4s1x6"]
 size = Vector3(0.07090759, 7.8237305, 2.1403809)
+
+[sub_resource type="QuadMesh" id="QuadMesh_x7tf7"]
+material = ExtResource("2_x7tf7")
+size = Vector2(5.71, 7.47)
+
+[sub_resource type="QuadMesh" id="QuadMesh_txdkc"]
+material = ExtResource("2_x7tf7")
+size = Vector2(2.1, 7.47)
+
+[sub_resource type="QuadMesh" id="QuadMesh_2771s"]
+material = ExtResource("2_x7tf7")
+size = Vector2(2.4, 3.01)
 
 [sub_resource type="QuadMesh" id="QuadMesh_inn25"]
 material = ExtResource("2_x7tf7")
@@ -59,7 +72,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4840813, 0, -1)
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="BackgroundLayer/Background" unique_id=405162392]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4840813, 3.4131827, -0.2488668)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.669714, 3.4131827, -0.016637325)
 mesh = SubResource("QuadMesh_ki5dq")
 
 [node name="Floor" type="Node3D" parent="BackgroundLayer" unique_id=763499834]
@@ -72,7 +85,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0037078857, 0.026367188, 0)
 shape = SubResource("BoxShape3D_7t2l5")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="BackgroundLayer/Floor/Floor" unique_id=203577316]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.025383472, 0.19882369, 0.7799653)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.025383472, 0.19882369, -0.47241068)
 mesh = SubResource("QuadMesh_su8lw")
 
 [node name="Foreground" type="Node3D" parent="BackgroundLayer" unique_id=255377330]
@@ -128,8 +141,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7683836, 3.4118652, -0.037
 shape = SubResource("BoxShape3D_4s1x6")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Walls" unique_id=1183913231]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -19.987246, 3.4403052, 0.6691363)
-mesh = SubResource("QuadMesh_inn25")
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.07288, 3.4403052, -0.21967411)
+mesh = SubResource("QuadMesh_x7tf7")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Walls" unique_id=1146953743]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17.651005, 3.4403052, -2.0421302)
+mesh = SubResource("QuadMesh_txdkc")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Walls" unique_id=2028225984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.871622, 1.1902456, -3.0471919)
+mesh = SubResource("QuadMesh_2771s")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Walls" unique_id=1673305863]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20.110569, 3.4403052, 0.60745215)
@@ -138,3 +159,6 @@ mesh = SubResource("QuadMesh_inn25")
 [node name="MeshInstance3D4" type="MeshInstance3D" parent="Walls" unique_id=874122994]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.7833862, 3.4403052, -0.015664339)
 mesh = SubResource("QuadMesh_nn7l7")
+
+[node name="Lamp1" parent="." unique_id=1192315633 instance=ExtResource("3_su8lw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5846786, 2.5788836, -2.878305)

@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://c46a66umbr48p"]
 
-[ext_resource type="Texture2D" uid="uid://bw0pgi18ekowk" path="res://Common/Entrance/Sprites/door.webp" id="1_1i6ro"]
 [ext_resource type="Script" uid="uid://b0stbfvjspyjy" path="res://Common/Entrance/Scripts/entrance.gd" id="1_vdlsj"]
 [ext_resource type="AudioStream" uid="uid://jamo7djre1n6" path="res://Common/Sounds/391724__jpolito__jp_circuitbox_locked01.ogg" id="2_efwi5"]
 [ext_resource type="AudioStream" uid="uid://dt8k8pf5ja7tb" path="res://Common/Sounds/door_normal.ogg" id="2_opb37"]
 [ext_resource type="AudioStream" uid="uid://cvclmo35o3ewu" path="res://Common/Sounds/466096__nixuya__door-unlock.ogg" id="3_jderr"]
 [ext_resource type="Texture2D" uid="uid://b7lyam12bpk1m" path="res://Common/Entrance/Sprites/buttonPromptKeyboard.png" id="4_dyyeq"]
+[ext_resource type="Texture2D" uid="uid://cb5uojlttgxj5" path="res://Common/Entrance/Sprites/Titelloses 350_20261117124627.png" id="5_jderr"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fl6ly"]
 size = Vector3(2.15802, 2.7619324, 0.45544434)
@@ -25,19 +25,21 @@ process_mode = 3
 
 [node name="Locked" type="AudioStreamPlayer" parent="Sounds" unique_id=1574154157]
 stream = ExtResource("2_efwi5")
-bus = &"Footsteps"
+bus = &"Sounds"
 
 [node name="Unlock" type="AudioStreamPlayer" parent="Sounds" unique_id=1569950626]
 stream = ExtResource("3_jderr")
+bus = &"Sounds"
 
 [node name="DoorNormal" type="AudioStreamPlayer" parent="Sounds" unique_id=1153196875]
 stream = ExtResource("2_opb37")
 volume_db = -11.143
+bus = &"Sounds"
 
 [node name="Sprite" type="Sprite3D" parent="." unique_id=1895692033]
-transform = Transform3D(0.76, 0, 0, 0, 0.76, 0, 0, 0, 0.76, 0, 0, 0)
+transform = Transform3D(0.76, 0, 0, 0, 0.76, 0, 0, 0, 0.76, 0, 0.59699357, 0)
 shaded = true
-texture = ExtResource("1_1i6ro")
+texture = ExtResource("5_jderr")
 
 [node name="Collision" type="CollisionShape3D" parent="." unique_id=822151802]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022369385, 0.16850281, 0.00018310547)
@@ -49,11 +51,12 @@ shape = SubResource("BoxShape3D_fl6ly")
 shape = SubResource("BoxShape3D_7t2l5")
 
 [node name="PlayerCollider" type="ShapeCast3D" parent="." unique_id=400597463]
-transform = Transform3D(2.25, 0, 0, 0, 0.5, 0, 0, 0, 1.5, 0, 0, 0)
+transform = Transform3D(2.25, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
 shape = SubResource("BoxShape3D_glrit")
-target_position = Vector3(0, 0, 0.5)
-collision_mask = 4
+target_position = Vector3(0, 0, 1)
+collision_mask = 256
 
 [node name="ButtonPrompt" type="Sprite3D" parent="." unique_id=1779111219]
 transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 1.5022492, 0.23678398)
+billboard = 2
 texture = ExtResource("4_dyyeq")

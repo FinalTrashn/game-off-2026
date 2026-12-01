@@ -8,45 +8,50 @@ uniform vec2 mask_size = vec2(1, 1);
 uniform vec2 mask_rotation_pivot = vec2(0.5, 0.5);
 uniform vec2 mask_scale_pivot = vec2(0.5, 0.5);
 
+uniform float mask_overscan : hint_range(1.0, 3.0) = 1.0;
+uniform float mask_gain : hint_range(1.0, 50.0) = 1.0;
+
 uniform bool invert_mask = false;
 uniform bool use_different_texture = false;
 uniform sampler2D mask_texture : filter_nearest;
 
 vec2 rotate_degrees(vec2 uv, vec2 pivot, float deg){
 	float rad = radians(deg + 90.0);
-	mat2 rotation = mat2(vec2(sin(rad), -cos(rad)),vec2(cos(rad), sin(rad)));
-	
+	mat2 rotation = mat2(vec2(sin(rad), -cos(rad)), vec2(cos(rad), sin(rad)));
 	uv -= pivot;
 	uv = uv * rotation;
 	uv += pivot;
 	return uv;
 }
 
-vec2 scale(vec2 uv, vec2 pivot, vec2 scale){
+vec2 scale(vec2 uv, vec2 pivot, vec2 s){
 	uv -= pivot;
-	uv = uv / scale;
+	uv = uv / s;
 	uv += pivot;
 	return uv;
 }
 
 void fragment(){
 	vec2 uv_rotated = rotate_degrees(UV, mask_rotation_pivot, mask_rotation);
-	vec2 uv_position = scale(uv_rotated, mask_scale_pivot, mask_size * (1.0 - fill_amount)) + mask_offset;
-	
+	vec2 safe_size = max(mask_size * (1.0 - fill_amount) * mask_overscan, vec2(0.0001));
+	vec2 uv_position = scale(uv_rotated, mask_scale_pivot, safe_size) + mask_offset;
+
 	float alpha_total = texture(TEXTURE, uv_position).a;
-	
+
 	if (use_different_texture)
 		alpha_total = texture(mask_texture, uv_position).a;
-	
+
+	alpha_total = clamp(alpha_total * mask_gain, 0.0, 1.0);
+
 	bool is_within_bounds = uv_position.x >= 0.0 && uv_position.y >= 0.0 && uv_position.x <= 1.0 && uv_position.y <= 1.0;
-	
+
 	if (!invert_mask){
 		if (is_within_bounds)
 			COLOR.a -= alpha_total;
 	}
 	else{
 		COLOR.a -= 1.0 - alpha_total;
-		
+
 		if (!is_within_bounds)
 			COLOR.a = 0.0;
 	}

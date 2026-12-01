@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://dak6imhj0qbxm"]
 
-[ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="1_70bi8"]
+[ext_resource type="Texture2D" uid="uid://dhtre45steox2" path="res://Scenes/InGame/Rooms/1F_BallRoom/Titelloses 378_20261117195030.png" id="1_s60wb"]
 [ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="2_txkyv"]
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="3_s60wb"]
+[ext_resource type="Texture2D" uid="uid://wr4es624ucch" path="res://Common/Titelloses 375_20261117201918.png" id="4_s60wb"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(31.82837, 1.1855469, 1)
@@ -28,9 +29,9 @@ size = Vector2(3.985, 7.13)
 [node name="Ball Room" type="Node3D" unique_id=848268648]
 
 [node name="AmbientLightTop" type="AreaLight3D" parent="." unique_id=319551526]
-transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, -0.8937433, 7.773197, -1.4809029)
+transform = Transform3D(1, 0, 0, 0, -0.30458832, 0.95248413, 0, -0.95248413, -0.30458832, -0.8937433, 7.403558, -1.4809029)
 layers = 3
-light_energy = 1.6
+light_energy = 0.828
 light_size = 0.53
 light_cull_mask = 4294966275
 shadow_enabled = true
@@ -41,7 +42,7 @@ area_size = Vector2(28.318, 6.222)
 [node name="AmbientLightBottom" type="AreaLight3D" parent="." unique_id=1725829482]
 transform = Transform3D(1, 0, 0, 0, 0.2637348, 0.96459526, 0, -0.96459526, 0.2637348, 4.7997904, 1.2943969, 1.7628775)
 layers = 3
-light_energy = 1.6
+light_energy = 0.179
 light_cull_mask = 4294966275
 shadow_enabled = true
 shadow_caster_mask = 4294966275
@@ -90,81 +91,71 @@ shape = SubResource("BoxShape3D_7t2l5")
 [node name="Foreground" type="Node3D" parent="ForegroundLayer" unique_id=201959878]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.656, 0.5)
 
-[node name="Pillar" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=844833485]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.517353, 0, 0)
-collision_layer = 7
-collision_mask = 0
-
-[node name="Pillar2" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=1608671985]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.19577, 0, 0)
-collision_layer = 7
-collision_mask = 0
-
-[node name="Pillar3" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=2012252168]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.842194, 0, 0)
-collision_layer = 7
-collision_mask = 0
-
 [node name="Pillar4" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=504974141]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.226124, 0, 0)
 collision_layer = 7
 collision_mask = 0
 
-[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar4" unique_id=616389989]
-transform = Transform3D(1, 0, 0, 0, 5.355739, 0, 0, 0, 1, 0, 2.50489, 0)
-texture = ExtResource("1_70bi8")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Foreground/Pillar4" unique_id=1635995047]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8285522, 0)
 shape = SubResource("BoxShape3D_uaa7l")
+
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar4" unique_id=1234920410]
+transform = Transform3D(0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, -0.08647251, 2.9997725, -0.051757336)
+shaded = true
+texture = ExtResource("1_s60wb")
 
 [node name="Pillar5" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=252152936]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.269436, 0, -2.253666)
 collision_layer = 7
 collision_mask = 0
 
-[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar5" unique_id=984550966]
-transform = Transform3D(1, 0, 0, 0, 5.355739, 0, 0, 0, 1, 0, 2.50489, 0)
-texture = ExtResource("1_70bi8")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Foreground/Pillar5" unique_id=448801584]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8285522, 0)
 shape = SubResource("BoxShape3D_uaa7l")
+
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar5" unique_id=584971612]
+transform = Transform3D(0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, -0.08647251, 2.9997725, -0.051757336)
+shaded = true
+texture = ExtResource("1_s60wb")
 
 [node name="Pillar6" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=569203978]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9985456, 0, 0)
 collision_layer = 7
 collision_mask = 0
 
-[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar6" unique_id=294716596]
-transform = Transform3D(1, 0, 0, 0, 5.355739, 0, 0, 0, 1, 0, 2.50489, 0)
-texture = ExtResource("1_70bi8")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Foreground/Pillar6" unique_id=1340707197]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8285522, 0)
 shape = SubResource("BoxShape3D_uaa7l")
+
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar6" unique_id=1474719733]
+transform = Transform3D(0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, -0.08647251, 2.9997725, -0.051757336)
+shaded = true
+texture = ExtResource("1_s60wb")
 
 [node name="Pillar7" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=1501576644]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3988523, 0, -2.642858)
 collision_layer = 7
 collision_mask = 0
 
-[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar7" unique_id=1924027230]
-transform = Transform3D(1, 0, 0, 0, 5.355739, 0, 0, 0, 1, 0, 2.50489, 0)
-texture = ExtResource("1_70bi8")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Foreground/Pillar7" unique_id=850813557]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8285522, 0)
 shape = SubResource("BoxShape3D_uaa7l")
+
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar7" unique_id=284491469]
+transform = Transform3D(0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, -0.08647251, 2.9997725, -0.051757336)
+shaded = true
+texture = ExtResource("1_s60wb")
 
 [node name="Pillar8" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=1943848810]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.715891, 0, 0)
 collision_layer = 7
 collision_mask = 0
 
-[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar8" unique_id=223671144]
-transform = Transform3D(1, 0, 0, 0, 5.355739, 0, 0, 0, 1, 0, 2.50489, 0)
-texture = ExtResource("1_70bi8")
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar8" unique_id=1889458683]
+transform = Transform3D(0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, 0.2740469, 2.9997725, -0.24936831)
+shaded = true
+texture = ExtResource("1_s60wb")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Foreground/Pillar8" unique_id=1761499899]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8285522, 0)
@@ -176,22 +167,13 @@ collision_layer = 7
 collision_mask = 0
 
 [node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Foreground/Pillar9" unique_id=41921223]
-transform = Transform3D(1, 0, 0, 0, 5.355739, 0, 0, 0, 1, 0, 2.50489, 0)
-texture = ExtResource("1_70bi8")
+transform = Transform3D(0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, 0, 2.9997725, 0)
+shaded = true
+texture = ExtResource("1_s60wb")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Foreground/Pillar9" unique_id=1575906761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8285522, 0)
 shape = SubResource("BoxShape3D_uaa7l")
-
-[node name="Pillar10" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=1164326697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8516, 0, 0)
-collision_layer = 7
-collision_mask = 0
-
-[node name="Pillar11" type="StaticBody3D" parent="ForegroundLayer/Foreground" unique_id=2076236097]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.4259, 0, 0)
-collision_layer = 7
-collision_mask = 0
 
 [node name="Walls" type="StaticBody3D" parent="." unique_id=1346911931]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0236948)
@@ -220,3 +202,51 @@ mesh = SubResource("QuadMesh_txkyv")
 [node name="MeshInstance3D4" type="MeshInstance3D" parent="Walls" unique_id=1957379370]
 transform = Transform3D(0, 0, -1.0000001, 0, 1, 0, 1.0000001, 0, 0, 15.834461, 3.4867887, 0.9564848)
 mesh = SubResource("QuadMesh_txkyv")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1731163266]
+transform = Transform3D(0.37, 0, 0, 0, 0.37, 0, 0, 0, 0.37, 0.2327547, 5.310939, -1.266674)
+shaded = true
+texture = ExtResource("4_s60wb")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Sprite3D" unique_id=2027229878]
+transform = Transform3D(2.7027028, 0, 0, 0, -1.181389e-07, 2.7027028, 0, -2.7027028, -1.181389e-07, 0, 0.96002865, 0.6790712)
+light_color = Color(0.98077756, 0.79368216, 0.60715866, 1)
+light_energy = 0.826
+light_indirect_energy = 4.493
+light_volumetric_fog_energy = 3.599
+shadow_enabled = true
+shadow_bias = 1.147
+spot_range = 11.91414
+spot_attenuation = 0.8
+
+[node name="Sprite3D2" type="Sprite3D" parent="." unique_id=343692288]
+transform = Transform3D(0.37, 0, 0, 0, 0.37, 0, 0, 0, 0.37, -9.624486, 5.310939, -1.266674)
+shaded = true
+texture = ExtResource("4_s60wb")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Sprite3D2" unique_id=1427022870]
+transform = Transform3D(2.7027028, 0, 0, 0, -1.181389e-07, 2.7027028, 0, -2.7027028, -1.181389e-07, 0, 0.96002865, 0.6790712)
+light_color = Color(0.98077756, 0.79368216, 0.60715866, 1)
+light_energy = 0.826
+light_indirect_energy = 4.493
+light_volumetric_fog_energy = 3.599
+shadow_enabled = true
+shadow_bias = 1.147
+spot_range = 11.91414
+spot_attenuation = 0.8
+
+[node name="Sprite3D3" type="Sprite3D" parent="." unique_id=1269084434]
+transform = Transform3D(0.37, 0, 0, 0, 0.37, 0, 0, 0, 0.37, 8.741057, 5.310939, -1.266674)
+shaded = true
+texture = ExtResource("4_s60wb")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Sprite3D3" unique_id=1242624835]
+transform = Transform3D(2.7027028, 0, 0, 0, -1.181389e-07, 2.7027028, 0, -2.7027028, -1.181389e-07, 0, 0.96002865, 0.6790712)
+light_color = Color(0.98077756, 0.79368216, 0.60715866, 1)
+light_energy = 0.826
+light_indirect_energy = 4.493
+light_volumetric_fog_energy = 3.599
+shadow_enabled = true
+shadow_bias = 1.147
+spot_range = 11.91414
+spot_attenuation = 0.8

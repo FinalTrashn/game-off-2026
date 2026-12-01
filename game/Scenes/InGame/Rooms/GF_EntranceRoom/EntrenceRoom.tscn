@@ -2,6 +2,7 @@
 
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="1_2fkxb"]
 [ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="2_2fkxb"]
+[ext_resource type="PackedScene" uid="uid://ch08fdrjoanub" path="res://Common/TutorialPrompt/TutorialPrompt.tscn" id="3_6nknk"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uaa7l"]
 size = Vector3(31.14766, 6.897705, 1.7861328)
@@ -77,6 +78,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.882564, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Floor/Floor" unique_id=151252201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.20819688, 0)
 shape = SubResource("ConcavePolygonShape3D_3tdqp")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Floor/Floor" unique_id=1710741899]
@@ -85,3 +87,7 @@ mesh = SubResource("QuadMesh_u2d1p")
 
 [node name="Foreground" type="Node3D" parent="ForegroundLayer" unique_id=201959878]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.656, 0.5)
+
+[node name="TutorialPrompt" parent="." unique_id=596184970 instance=ExtResource("3_6nknk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7426312, 2.337607, -0.8758402)
+text = "Run with \"shift\"."

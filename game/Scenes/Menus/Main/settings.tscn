@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://bf28571ew0p4m"]
+
+[ext_resource type="Script" uid="uid://cctc7hevv8uky" path="res://Scenes/Menus/Main/settings.gd" id="1_paiv0"]
+[ext_resource type="Texture2D" uid="uid://bkfqajg18n1uk" path="res://Common/refresh_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" id="2_jy2yv"]
+[ext_resource type="Texture2D" uid="uid://4xmnb7ita1bq" path="res://Common/refresh_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 Kopie.png" id="3_hjgf1"]
+[ext_resource type="AudioStream" uid="uid://fiyt4b75ofs0" path="res://Common/Sounds/thunder_short.ogg" id="4_ohmqh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w3lt0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gxvha"]
+
+[node name="Settings" type="PanelContainer" unique_id=634478665]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -313.5
+offset_top = -250.0
+offset_right = 331.5
+offset_bottom = 276.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_paiv0")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1097812256]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1074160973]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=959699548]
+layout_mode = 2
+theme_override_constants/separation = 19
+
+[node name="Volume" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=62857985]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Volume" unique_id=1669791945]
+layout_mode = 2
+
+[node name="Lable" type="RichTextLabel" parent="MarginContainer/VBoxContainer/Volume/HBoxContainer" unique_id=1846466323]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+text = "Volume"
+fit_content = true
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer/VBoxContainer/Volume/HBoxContainer" unique_id=1000035377]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_w3lt0")
+
+[node name="Reset" type="TextureButton" parent="MarginContainer/VBoxContainer/Volume/HBoxContainer" unique_id=2078053831]
+layout_mode = 2
+texture_normal = ExtResource("2_jy2yv")
+texture_pressed = ExtResource("3_hjgf1")
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/Volume" unique_id=1902128565]
+layout_mode = 2
+theme_override_constants/separation = 19
+
+[node name="Everything" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Volume" unique_id=1161871131]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 105
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer/Volume/Everything" unique_id=1450416199]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 18
+text = "Everything"
+
+[node name="HSlider" type="HSlider" parent="MarginContainer/VBoxContainer/Volume/Everything" unique_id=480001017]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 10
+max_value = 1.0
+step = 0.01
+
+[node name="TestSound" type="AudioStreamPlayer" parent="MarginContainer/VBoxContainer/Volume/Everything" unique_id=1782058535]
+stream = ExtResource("4_ohmqh")
+bus = &"Sounds"
+
+[node name="Sound" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Volume" unique_id=951127551]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 105
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer/Volume/Sound" unique_id=1350138412]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 18
+text = "Sound"
+
+[node name="HSlider" type="HSlider" parent="MarginContainer/VBoxContainer/Volume/Sound" unique_id=964562819]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 10
+max_value = 1.0
+step = 0.01
+
+[node name="TestSound" type="AudioStreamPlayer" parent="MarginContainer/VBoxContainer/Volume/Sound" unique_id=595356189]
+stream = ExtResource("4_ohmqh")
+bus = &"Sounds"
+
+[node name="Music" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Volume" unique_id=1267590649]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 105
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer/Volume/Music" unique_id=185397632]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 18
+text = "Music"
+
+[node name="HSlider" type="HSlider" parent="MarginContainer/VBoxContainer/Volume/Music" unique_id=1005011374]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 10
+max_value = 1.0
+step = 0.01
+
+[node name="Ambient Sounds" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Volume" unique_id=1379500055]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 105
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer/Volume/Ambient Sounds" unique_id=2012195730]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 18
+text = "Ambient Sounds"
+
+[node name="HSlider" type="HSlider" parent="MarginContainer/VBoxContainer/Volume/Ambient Sounds" unique_id=726975612]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 10
+max_value = 1.0
+step = 0.01
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=663801610]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 19
+theme_override_styles/separator = SubResource("StyleBoxEmpty_gxvha")
+
+[node name="BottomButtons" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=2032753741]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="Close" type="Button" parent="MarginContainer/VBoxContainer/BottomButtons" unique_id=1742737433]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 3
+theme_override_font_sizes/font_size = 19
+text = "Close"
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=379456866]
+layout_mode = 2
+theme_override_constants/separation = 19
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Volume/HBoxContainer/Reset" to="." method="_on_volume_reset_pressed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume/Everything/HSlider" to="." method="_on_every_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume/Sound/HSlider" to="." method="_on_sound_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume/Music/HSlider" to="." method="_on_mmusic_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume/Ambient Sounds/HSlider" to="." method="_on_ambient_sounds_value_changed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BottomButtons/Close" to="." method="_on_close_pressed"]

@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bjdtyobw63xur"]
+[gd_scene format=4 uid="uid://bjdtyobw63xur"]
 
 [ext_resource type="Script" uid="uid://dv842jau2hh5s" path="res://Scenes/InGame/Main/main.gd" id="1_sdp5e"]
 [ext_resource type="PackedScene" uid="uid://bcleukcqgmo4n" path="res://Common/Player/Scenes/player.tscn" id="1_td30v"]
@@ -29,11 +29,14 @@
 [ext_resource type="AudioStream" uid="uid://db6a1e4cryry2" path="res://Common/Sounds/585257__lesaucisson__swoosh-1.ogg" id="16_8swjn"]
 [ext_resource type="Texture2D" uid="uid://c3r3a31msot16" path="res://icon.svg" id="16_mg11r"]
 [ext_resource type="Script" uid="uid://lt52d1syn01x" path="res://Scenes/InGame/Main/room_controller.gd" id="16_ng53i"]
+[ext_resource type="Texture2D" uid="uid://cgupu65vvjyv0" path="res://Scenes/InGame/Main/textures/Untitled.png" id="18_ihmeh"]
 [ext_resource type="PackedScene" uid="uid://b7q1ykxytxr4b" path="res://Scenes/InGame/Rooms/GF_Cortyard/Cortyard.tscn" id="18_ng53i"]
 [ext_resource type="Texture2D" uid="uid://hrkqvecqkfta" path="res://Scenes/InGame/Sprites/cobweb.png" id="19_krusx"]
+[ext_resource type="PackedScene" uid="uid://ch08fdrjoanub" path="res://Common/TutorialPrompt/TutorialPrompt.tscn" id="22_37udk"]
 [ext_resource type="PackedScene" uid="uid://pu46my4wldo5" path="res://Scenes/InGame/Rooms/1F_MainHall/1F_MainHall.tscn" id="23_iu00n"]
 [ext_resource type="PackedScene" uid="uid://dddmh8540lkhw" path="res://Scenes/InGame/Rooms/1F_Dresser/Dresser.tscn" id="24_vea1n"]
 [ext_resource type="PackedScene" uid="uid://df3fbyj0eaqky" path="res://Scenes/InGame/Rooms/1F_MasterBath/MasterBath.tscn" id="25_ituyg"]
+[ext_resource type="PackedScene" uid="uid://daepar8rlto32" path="res://Scenes/InGame/Rooms/GF_CR/CR.tscn" id="25_nyghb"]
 [ext_resource type="PackedScene" uid="uid://ddottssqf260g" path="res://Common/ItemSpawnerRadnom/ItemSpawnerRandome.tscn" id="27_jrpwp"]
 [ext_resource type="PackedScene" uid="uid://8mu6j04rlda7" path="res://Scenes/InGame/Rooms/1F_GuestBedroom/GuestBedroom.tscn" id="27_kmroj"]
 [ext_resource type="PackedScene" uid="uid://c6et2nlbjgatp" path="res://Scenes/InGame/Rooms/1F_GuestBathroom/GuestBathroom.tscn" id="28_ggvdr"]
@@ -56,6 +59,7 @@
 [ext_resource type="Texture2D" uid="uid://5v456snr4kt6" path="res://Common/buttonPromptInteract.png" id="40_q3e22"]
 [ext_resource type="Texture2D" uid="uid://can361qsa07lp" path="res://Common/Leaver/Leaver3d.png" id="41_8cv16"]
 [ext_resource type="AudioStream" uid="uid://boof2i1t5ukt3" path="res://Common/Sounds/835881__matustrm__failed.ogg" id="41_as8dp"]
+[ext_resource type="AudioStream" uid="uid://cvclmo35o3ewu" path="res://Common/Sounds/466096__nixuya__door-unlock.ogg" id="44_3tptk"]
 [ext_resource type="PackedScene" uid="uid://37ep0nc86p6b" path="res://Common/BookShelf/book_shelf.tscn" id="45_aaeh5"]
 [ext_resource type="AudioStream" uid="uid://bpthpyye1pnum" path="res://Common/Sounds/Chase (FAR).ogg" id="45_as8dp"]
 [ext_resource type="Script" uid="uid://bk6vrqns640q8" path="res://Scenes/InGame/Rooms/1F_Library/library.gd" id="45_sovg4"]
@@ -109,13 +113,339 @@ _surfaces = [{
 "primitive": 3,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 3,
-"vertex_data": PackedByteArray(0, 0, 128, 191, 0, 0, 128, 191, 0, 0, 0, 0, 0, 0, 64, 64, 0, 0, 128, 191, 0, 0, 0, 0, 0, 0, 128, 191, 0, 0, 64, 64, 0, 0, 0, 0)
+"vertex_data": PackedByteArray("AACAvwAAgL8AAAAAAABAQAAAgL8AAAAAAACAvwAAQEAAAAAA")
 }]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ahvxq"]
+resource_name = "Material.001"
+cull_mode = 2
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("18_ihmeh")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_tgni5"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jae6n"]
+resource_name = "wood_pile_Cube_001"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_tgni5")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_iekuu"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_etfyy"]
+resource_name = "wood_pile_Cube_002"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_iekuu")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_vgful"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_hl564"]
+resource_name = "wood_pile_Cube_003"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_vgful")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_d5px8"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_hj5wv"]
+resource_name = "wood_pile_Cube_004"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_d5px8")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_rnsoo"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ss3kq"]
+resource_name = "wood_pile_Cube_005"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_rnsoo")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_iwqsx"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2wq41"]
+resource_name = "wood_pile_Cube_006"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_iwqsx")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_mr36c"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_r7ays"]
+resource_name = "wood_pile_Cube_007"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_mr36c")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jdxmv"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_nd0x4"]
+resource_name = "wood_pile_Cube_008"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_jdxmv")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_khpdo"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_up1xg"]
+resource_name = "wood_pile_Cube_009"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_khpdo")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_nska7"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_pmub4"]
+resource_name = "wood_pile_Cube_010"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ahvxq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_nska7")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_62y87"]
 size = Vector3(1, 2.8842773, 2.7295532)
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_nfoxi"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ej4cl"]
 size = Vector3(2.4105167, 3.375, 1.5150146)
@@ -242,7 +572,7 @@ material = SubResource("StandardMaterial3D_62y87")
 size = Vector2(4.51, 6.985)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_uaa7l"]
-radius = 2.6477907
+radius = 3.0120344
 
 [sub_resource type="Animation" id="Animation_q3e22"]
 length = 0.001
@@ -256,7 +586,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector3(0, 0, 0)]
+"values": [Vector3(0, 3.1415927, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_as8dp"]
@@ -268,7 +598,7 @@ tracks/0/path = NodePath(".:rotation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.033333335, 0.96666664),
+"times": PackedFloat32Array(0, 0.96666664),
 "transitions": PackedFloat32Array(9.189581, 1),
 "update": 0,
 "values": [Vector3(0, 3.1415927, 0), Vector3(3.1415927, 3.1415927, 0)]
@@ -280,8 +610,12 @@ tracks/1/path = NodePath("../AnimationPlayer/use")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"clips": [],
-"times": PackedFloat32Array()
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("44_3tptk")
+}],
+"times": PackedFloat32Array(0.46666667)
 }
 tracks/1/use_blend = true
 
@@ -290,6 +624,15 @@ _data = {
 &"RESET": SubResource("Animation_q3e22"),
 &"flip": SubResource("Animation_as8dp")
 }
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nyghb"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("41_8cv16")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_w3lt0"]
+material = SubResource("StandardMaterial3D_nyghb")
+size = Vector2(1.53, 6.49)
 
 [sub_resource type="Animation" id="Animation_hp4ic"]
 length = 0.001
@@ -303,7 +646,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector3(0.628952, 1.7543498, 0)]
+"values": [Vector3(0.6289673, 0.57928634, 0.375139)]
 }
 
 [sub_resource type="Animation" id="Animation_nj4lg"]
@@ -316,10 +659,10 @@ tracks/0/path = NodePath("ButtonPrompt:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.3969048, 0.4969048, 0.5969048),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334, 0.20015717, 0.26666668, 0.33333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector3(0.628952, 1.7543498, 0), Vector3(0.50009155, 1.7543498, 0), Vector3(0.628952, 1.7543498, 0), Vector3(0.50009155, 1.7543498, 0), Vector3(0.628952, 1.7543498, 0), Vector3(0.50009155, 1.7543498, 0), Vector3(0.628952, 1.7543498, 0)]
+"values": [Vector3(0.6289673, 0.57928634, 0.375139), Vector3(0.78378296, 0.57928634, 0.375139), Vector3(0.6289673, 0.57928634, 0.375139), Vector3(0.78378296, 0.57928634, 0.375139), Vector3(0.6289673, 0.57928634, 0.375139), Vector3(0.78378296, 0.57928634, 0.375139)]
 }
 tracks/1/type = "audio"
 tracks/1/imported = false
@@ -414,8 +757,8 @@ stream = ExtResource("6_l6rpe")
 [node name="Library Key" parent="Items" unique_id=340849504 instance=ExtResource("8_4gcju")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 179.439, 0, 0)
 
-[node name="Fire Axt" parent="Items" unique_id=1578416029 instance=ExtResource("8_4gcju")]
-transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 55.939613, 0.026367184, 0.16718197)
+[node name="Fire Axe" parent="Items" unique_id=1578416029 instance=ExtResource("8_4gcju")]
+transform = Transform3D(1, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 58.16536, 0.026367182, 0.16718197)
 
 [node name="Main Entrance Key" parent="Items" unique_id=1262019678 instance=ExtResource("8_4gcju")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -339.469, 0, 0)
@@ -426,9 +769,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -339.469, 0, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.89282, 0, 0)
 
 [node name="MainEntrance" parent="SpecialRooms/Cortyard" unique_id=1610729764 node_paths=PackedStringArray("exit") instance=ExtResource("4_unmd2")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -30.337967, 0.7746624, 0.69189453)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -29.595718, -0.4415449, -0.8344263)
 disabled = false
 exit = NodePath("../../../Rooms/Entrance Room/MainEntrance")
+sprite_hidden = true
 
 [node name="Ambiance" type="Node3D" parent="." unique_id=2015630404]
 
@@ -446,53 +790,90 @@ script = ExtResource("3_fx46b")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.082542, 0, 0)
 
 [node name="Kitchen Entrance" parent="Rooms/Dining" unique_id=2079732095 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.4929085, 1.1522875, -2.321016)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.4929085, 0.777722, -3.0319803)
 exit = NodePath("../../Kitchen/Dining Entrance")
 
 [node name="Waiting Room Entrance" parent="Rooms/Dining" unique_id=1894213556 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.94989, 1.1475148, -2.377471)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.94989, 0.7650912, -3.0304148)
 exit = NodePath("../../Waiting Room/Dining Entrance")
 
 [node name="Waiting Room" parent="Rooms" unique_id=388544862 instance=ExtResource("7_5ac6x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.738625, -2.3841858e-07, 0.00809288)
 
 [node name="Down Stairs" parent="Rooms/Waiting Room" unique_id=1054853913 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.947044, 1.1911931, -2.824713)
-exit = NodePath("../../CLMainRoom/Up Stairs")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.929268, 0.6071098, -3.333073)
+exit = NodePath("../../Cellar/Up Stairs")
 is_stairs = true
 
 [node name="EntryRoom Entrance" parent="Rooms/Waiting Room" unique_id=531227826 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.814201, 1.168, -0.9791857)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.906677, 0.541543, -0.9357685)
 exit = NodePath("../../Entrance Room/Entrance")
 
 [node name="CR Entrance" parent="Rooms/Waiting Room" unique_id=1086408560 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.312149, 1.1840479, -2.8009338)
-exit = NodePath("../../CR/Entrance Waiting Room")
+exit = NodePath("../../Consulatation Room/Entrance Waiting Room")
 
 [node name="Up Stairs" parent="Rooms/Waiting Room" unique_id=572772506 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.698326, 1.1894968, -2.1417494)
+transform = Transform3D(1.68, 0, 0, 0, 1.68, 0, 0, 0, 1.68, -50.210518, 0.52074265, -2.766309)
 exit = NodePath("../../1 Floor Main Hall/Stairs Down")
 is_stairs = true
 
 [node name="Lab Entrance" parent="Rooms/Waiting Room" unique_id=142541953 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.828987, 1.1266499, -0.51853895)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.636757, 0.63516545, -0.97934127)
 exit = NodePath("../../Lab/Waiting Room Entrance")
 
 [node name="Dining Entrance" parent="Rooms/Waiting Room" unique_id=1775192129 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.325943, 1.3079879, -2.7839622)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.325943, 1.1327348, -2.8427086)
 exit = NodePath("../../Dining/Waiting Room Entrance")
 
 [node name="PileOfWood" parent="Rooms/Waiting Room" unique_id=486290073 instance=ExtResource("14_62y87")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.68505, 0, -2.0415173)
-item_needed = "Fire Axt"
+item_needed = "Fire Axe"
 use_sound = ExtResource("14_nj4lg")
+
+[node name="Cube" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1960319459]
+transform = Transform3D(0.036218382, 0, 0.4580323, 0, 0.109342396, 0, 0.26168376, 0, -0.06339405, -0.03286743, -0.70006585, 0.13036227)
+mesh = SubResource("ArrayMesh_jae6n")
+
+[node name="Cube_001" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1359731774]
+transform = Transform3D(0.016697388, 0.005873824, 0.45803225, -0.0423918, 0.12309024, -8.2138474e-16, 0.12064136, 0.042439338, -0.06339403, -0.0011444092, -0.5795469, 0.5397892)
+mesh = SubResource("ArrayMesh_etfyy")
+
+[node name="Cube_002" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=693024606]
+transform = Transform3D(0.06187747, -0.0039995564, 0.4580323, 0.30849817, 0.042680316, 0, 0.44707495, -0.028897442, -0.06339405, -0.059631348, -0.5795469, -0.21527386)
+mesh = SubResource("ArrayMesh_hl564")
+
+[node name="Cube_003" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=167140563]
+transform = Transform3D(-0.15837315, -0.0050164475, 0.1969476, -0.0028616171, 0.07056169, 0.53371096, 0.022992948, -0.025770979, 1.4229789, -0.059631348, -0.22881258, -0.21527386)
+mesh = SubResource("ArrayMesh_hj5wv")
+
+[node name="Cube_004" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1559168121]
+transform = Transform3D(-0.15718615, 0.002186577, 0.07055551, -0.0029186436, 0.123140775, -0.14016932, 0.02095284, 0.033556502, 0.50977564, 0.33888245, -0.35521156, 0.58809257)
+mesh = SubResource("ArrayMesh_ss3kq")
+
+[node name="Cube_005" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1749624994]
+transform = Transform3D(-0.13480829, -0.004764751, -0.03605521, -0.0024881621, 0.1229715, -0.14059448, -0.010118475, 0.033241693, 0.51493543, -0.38449097, -0.35521156, 0.7669834)
+mesh = SubResource("ArrayMesh_2wq41")
+
+[node name="Cube_006" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1728779977]
+transform = Transform3D(-0.034958746, -0.051618803, -0.07012456, -0.0051151067, 0.06532304, -0.05638117, -0.25239018, 0.0058258846, 0.010855655, -0.42279053, 0.45410663, 0.27256525)
+mesh = SubResource("ArrayMesh_r7ays")
+
+[node name="Cube_007" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=2027948109]
+transform = Transform3D(-0.037849043, -0.011912345, -0.36771348, -0.004333165, 0.10813115, -0.040473513, -0.25328675, -6.9797214e-05, 0.05564044, 0.08467102, 0.45410663, 0.14706814)
+mesh = SubResource("ArrayMesh_nd0x4")
+
+[node name="Cube_008" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=288211873]
+transform = Transform3D(-0.009939865, 0.05652603, -0.98432565, -0.031113563, 0.08537844, 0.64119846, -0.19114114, -0.016837234, -0.05318532, 0.7395325, 0.45410663, -0.014879227)
+mesh = SubResource("ArrayMesh_up1xg")
+
+[node name="Cube_009" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1203533552]
+transform = Transform3D(0.059535604, 0.04988476, -1.104418, -0.028476913, 0.071977824, 0.79855436, -0.18479568, 0.0049796174, -0.47886708, 0.40570068, 0.45410663, 0.63195467)
+mesh = SubResource("ArrayMesh_pmub4")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1516011751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9421387, -0.12246704)
 shape = SubResource("BoxShape3D_62y87")
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="Rooms/Waiting Room/PileOfWood" unique_id=1835124299]
-mesh = SubResource("CapsuleMesh_nfoxi")
 
 [node name="BigCobweb" parent="Rooms/Waiting Room" unique_id=1033953847 instance=ExtResource("14_62y87")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.537895, 0, -2.2057347)
@@ -509,19 +890,23 @@ shaded = true
 texture = ExtResource("19_krusx")
 
 [node name="Sprite3D2" type="Sprite3D" parent="Rooms/Waiting Room/BigCobweb" unique_id=156090107]
-transform = Transform3D(0.25028294, -0.67720175, 0.104553476, -0.74012125, -0.3246846, -0.051021505, 0.28890866, -0.2451085, -0.22128126, -0.6278838, 1.3536526, -0.30740738)
+transform = Transform3D(0.25028294, -0.67720175, 0.104553476, -0.74012125, -0.3246846, -0.051021505, 0.28890866, -0.2451085, -0.22128126, -0.48654938, 1.4133431, -0.20692301)
 shaded = true
 texture = ExtResource("19_krusx")
 
 [node name="Entrance Room" parent="Rooms" unique_id=494643628 instance=ExtResource("6_70f0n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.574226, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.082, 0.32073474, 0.78)
+
+[node name="TutorialPrompt2" parent="Rooms/Entrance Room" unique_id=596184970 instance=ExtResource("22_37udk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.620203, 7.762884, 0)
+text = "Eat the mushroom to hold back the madness.\\nBut your body adapts, and each dose wears off faster."
 
 [node name="MainEntrance" parent="Rooms/Entrance Room" unique_id=1130818194 node_paths=PackedStringArray("exit") instance=ExtResource("4_unmd2")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.8476143, 0.89401054, 0.5270748)
+transform = Transform3D(-2.8849517e-08, 0, -0.66, 0, 0.66, 0, 0.66, 0, -2.8849517e-08, 1.7863731, -0.2515446, 0.26061678)
 exit = NodePath("../../?/Entrance")
 
 [node name="Entrance" parent="Rooms/Entrance Room" unique_id=1683013020 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.757, 1.129, -0.9)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.757, 0.80979943, -0.9960835)
 exit = NodePath("../../Waiting Room/EntryRoom Entrance")
 
 [node name="Kitchen" parent="Rooms" unique_id=539365797 instance=ExtResource("11_5ac6x")]
@@ -531,28 +916,28 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -167.7175, 0, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0539246, 0.7154653, -2.110757)
 
 [node name="Dining Entrance" parent="Rooms/Kitchen" unique_id=344677237 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.02388, 1.1938503, -2.6903372)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.02388, 0.60821736, -2.980746)
 exit = NodePath("../../Dining/Kitchen Entrance")
 
 [node name="Pant Entrance" parent="Rooms/Kitchen" unique_id=508742498 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.235016, 1.1938503, -2.6903372)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.235016, 0.6639472, -3.0039206)
 exit = NodePath("../../Pantry/Kitchen Entrance")
 
-[node name="CR" parent="Rooms" unique_id=425210454 instance=ExtResource("6_70f0n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.3395195, 0, 0)
+[node name="Consulatation Room" parent="Rooms" unique_id=17734811 instance=ExtResource("25_nyghb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.488834, 0, 0)
 
-[node name="ItemSpawnerRandom" parent="Rooms/CR" unique_id=2060917036 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.323109, 1.129, 0.07394862)
+[node name="ItemSpawnerRandom" parent="Rooms/Consulatation Room" unique_id=2060917036 instance=ExtResource("27_jrpwp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.545042, 1.129, 0.07394862)
 
-[node name="Entrance Waiting Room" parent="Rooms/CR" unique_id=1590336971 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8223705, 0.8882077, -0.9758066)
+[node name="Entrance Waiting Room" parent="Rooms/Consulatation Room" unique_id=1590336971 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.66905, 0.8882077, -0.9758066)
 exit = NodePath("../../Waiting Room/CR Entrance")
 
 [node name="Surgery" parent="Rooms" unique_id=944143579 instance=ExtResource("14_vvmuv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 517.3404, 0, 0)
 
 [node name="Lab Entrance" parent="Rooms/Surgery" unique_id=161593253 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.30188, 1.2034585, -0.74633586)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7669678, 0.6026771, -0.74633586)
 exit = NodePath("../../Lab/Surgory Entrance2")
 
 [node name="ItemSpawnerRandom" parent="Rooms/Surgery" unique_id=1634412591 instance=ExtResource("27_jrpwp")]
@@ -569,7 +954,7 @@ exit = NodePath("../../Kitchen/Pant Entrance")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -213.15051, 0, 0)
 
 [node name="Waiting Room Entrance" parent="Rooms/Lab" unique_id=334820837 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.381027, 1.1558412, -0.29091638)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.381027, 1.0929435, -0.36960524)
 exit = NodePath("../../Waiting Room/Lab Entrance")
 
 [node name="Surgory Entrance2" parent="Rooms/Lab" unique_id=1191275570 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
@@ -583,60 +968,60 @@ transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 15.25, 0.55
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -269.04517, 0, 0)
 
 [node name="Dresser Entrance" parent="Rooms/1 Floor Main Hall" unique_id=677027873 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.239685, 1.107271, -0.5217155)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.239685, 0.8481754, -0.77666366)
 exit = NodePath("../../Dresser/1FMH Entrance")
 
 [node name="MBa Entrance" parent="Rooms/1 Floor Main Hall" unique_id=1186846497 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.388306, 1.107271, -0.5217155)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.388306, 0.7943623, -0.7662066)
 exit = NodePath("../../Master Bathroom/1FMH Entrance")
 
 [node name="MBe Entrance" parent="Rooms/1 Floor Main Hall" unique_id=1198343681 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0335388, 1.107271, -0.5217155)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0335388, 0.81428564, -0.7824057)
 exit = NodePath("../../Master Bedroom/1FMH Entrance")
 
 [node name="Stairs Down" parent="Rooms/1 Floor Main Hall" unique_id=1439339871 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.745636, 1.5973015, -2.989267)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.842163, -0.14990735, -3.79837)
 exit = NodePath("../../Waiting Room/Up Stairs")
 is_stairs = true
 
 [node name="GBe Entrance" parent="Rooms/1 Floor Main Hall" unique_id=1231968614 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.390991, 0.88799155, -2.790944)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.390991, 0.75199234, -3.0888753)
 exit = NodePath("../../Guest Bedroom/1FMH Entrance")
 
 [node name="Music Entrance" parent="Rooms/1 Floor Main Hall" unique_id=792113270 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8698425, 0.88799155, -2.790944)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8698425, 0.68812764, -3.0761685)
 exit = NodePath("../../Music Room/1FMH Entrance")
 item_required = "Music Room Key"
 
 [node name="Ball Entrance" parent="Rooms/1 Floor Main Hall" unique_id=789432020 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6753235, 0.88799155, -2.790944)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6753235, 0.6831708, -3.0731587)
 exit = NodePath("../../Ball Room/1FMH Entrance")
 
 [node name="Dresser" parent="Rooms" unique_id=1605810335 instance=ExtResource("24_vea1n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 181.60094, 0, 0)
 
 [node name="1FMH Entrance" parent="Rooms/Dresser" unique_id=1903074749 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9026947, 1.0213492, -0.7313996)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9026947, 1.0213492, -0.8404658)
 exit = NodePath("../../1 Floor Main Hall/Dresser Entrance")
 
 [node name="Master Bedroom" parent="Rooms" unique_id=1179039185 instance=ExtResource("11_fkcb3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 242.9016, 0, 0)
 
 [node name="ItemSpawnerRandom" parent="Rooms/Master Bedroom" unique_id=1787007968 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3188934, 0.007598877, -0.817894)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.3353424, 0.007598877, -0.817894)
 
 [node name="1FMH Entrance" parent="Rooms/Master Bedroom" unique_id=2122127609 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.687881, 1.1105239, -0.8506116)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.687881, 0.7884047, -0.83518696)
 exit = NodePath("../../1 Floor Main Hall/MBe Entrance")
 
 [node name="Master Bathroom" parent="Rooms" unique_id=817039326 instance=ExtResource("25_ituyg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.57562, 0, 0)
 
 [node name="ItemSpawnerRandom" parent="Rooms/Master Bathroom" unique_id=959119748 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.775421, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9915009, 0, 0.17730188)
 
 [node name="1FMH Entrance" parent="Rooms/Master Bathroom" unique_id=869544371 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4530487, 1.0046661, -0.78719604)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4530487, 0.8486748, -0.84318966)
 exit = NodePath("../../1 Floor Main Hall/MBa Entrance")
 
 [node name="Guest Bedroom" parent="Rooms" unique_id=1021096972 instance=ExtResource("27_kmroj")]
@@ -646,31 +1031,31 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -320.15955, 0, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6571655, 0.8507986, 0)
 
 [node name="GBaEntrance" parent="Rooms/Guest Bedroom" unique_id=1189035240 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.016846, 0.96184087, -1.0775517)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.016846, 0.8378153, -1.2892483)
 exit = NodePath("../../Guest Bathroom/GBeEntrance")
 
 [node name="1FMH Entrance" parent="Rooms/Guest Bedroom" unique_id=1710375187 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.750824, 1.715141, -2.3379908)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.546295, 0.7048155, -2.917353)
 exit = NodePath("../../1 Floor Main Hall/GBe Entrance")
 
 [node name="Guest Bathroom" parent="Rooms" unique_id=1420294968 instance=ExtResource("28_ggvdr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 267.12653, 0, 0)
 
 [node name="ItemSpawnerRandom" parent="Rooms/Guest Bathroom" unique_id=1988124576 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.363678, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8658447, 0.68993926, 0)
 
 [node name="GBeEntrance" parent="Rooms/Guest Bathroom" unique_id=754196185 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.023376465, 1.1063983, -0.8139129)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1564026, 1.1063983, -0.8139129)
 exit = NodePath("../../Guest Bedroom/GBaEntrance")
 
 [node name="ItemSpawnerRandom2" parent="Rooms/Guest Bathroom" unique_id=1933326494 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0344238, 0.168509, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20974731, 0.9138856, 0)
 
 [node name="Music Room" parent="Rooms" unique_id=1078204619 instance=ExtResource("29_wjnoh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 298.91574, 0, 0)
 
 [node name="1FMH Entrance" parent="Rooms/Music Room" unique_id=1595505089 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8926697, 1.1395078, -0.6993754)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8926697, 0.80023, -0.8414429)
 exit = NodePath("../../1 Floor Main Hall/Music Entrance")
 
 [node name="Ball Room" parent="Rooms" unique_id=200863175 instance=ExtResource("30_vm5d8")]
@@ -683,7 +1068,7 @@ exit = NodePath("../../Library/Ball Room Entrance")
 item_required = "Library Key"
 
 [node name="1FMH Entrance" parent="Rooms/Ball Room" unique_id=1047133612 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.61676, 1.0633671, -3.1093152)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.61676, 1.0633671, -3.0686984)
 exit = NodePath("../../1 Floor Main Hall/Ball Entrance")
 
 [node name="hiddenroom" type="StaticBody3D" parent="Rooms/Ball Room" unique_id=500971198]
@@ -717,37 +1102,37 @@ _holding_item = "Concave Wine"
 [node name="Pedastol3" parent="Rooms/Ball Room" unique_id=1061108039 instance=ExtResource("33_iycym")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.701233, 0, 0)
 
-[node name="CLMainRoom" parent="Rooms" unique_id=1876950609 instance=ExtResource("31_ggccx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -394.39792, 0, 0)
+[node name="Cellar" parent="Rooms" unique_id=1876950609 instance=ExtResource("31_ggccx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -394.41064, 0.005273819, -0.02319336)
 
-[node name="Up Stairs" parent="Rooms/CLMainRoom" unique_id=276416497 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.28479, 1.0622339, -2.8039436)
+[node name="Up Stairs" parent="Rooms/Cellar" unique_id=276416497 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.866333, 1.0622339, -3.584867)
 exit = NodePath("../../Waiting Room/Down Stairs")
 is_stairs = true
 
-[node name="StorageRoom Entrance" parent="Rooms/CLMainRoom" unique_id=1245735401 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5012817, 1.0868164, -3.0320754)
+[node name="StorageRoom Entrance" parent="Rooms/Cellar" unique_id=1245735401 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5012817, 0.85788834, -3.011891)
 exit = NodePath("../../Storage Room/CLMR Locked")
 always_locked = true
 
-[node name="Coal Locked" parent="Rooms/CLMainRoom" unique_id=205570580 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7860107, 1.0622339, -0.61382675)
+[node name="Coal Locked" parent="Rooms/Cellar" unique_id=205570580 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7860107, 0.8166344, -0.9373453)
 exit = NodePath("../../Coal Room/CLMR Entrance")
 always_locked = true
 
-[node name="Boiler Entrance" parent="Rooms/CLMainRoom" unique_id=311121277 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.997162, 1.0622339, -0.61382675)
+[node name="Boiler Entrance" parent="Rooms/Cellar" unique_id=311121277 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.997162, 0.8258331, -0.92826796)
 exit = NodePath("../../Boiler Room/CLMR Entrance")
 
 [node name="Wine Celler" parent="Rooms" unique_id=640415335 instance=ExtResource("32_4l75k")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 384.057, 0, 0)
 
 [node name="Coal Entrance" parent="Rooms/Wine Celler" unique_id=1196089631 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27597046, 1.1626407, -0.9132055)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27597046, 0.73413634, -0.9690546)
 exit = NodePath("../../Coal Room/Wine Entrance Locked")
 
 [node name="Backroom Locked" parent="Rooms/Wine Celler" unique_id=796659042 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.27597046, 1.1626407, 0.796101)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.27597046, 0.90030515, 0.9741179)
 exit = NodePath("../../Backrooms/Wine Entrance")
 always_locked = true
 
@@ -755,18 +1140,23 @@ always_locked = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 346.16373, 0, 0)
 
 [node name="ItemSpawnerRandom" parent="Rooms/Boiler Room" unique_id=1279500993 instance=ExtResource("27_jrpwp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7134705, 0.45012617, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7960815, 0.45012617, 0)
 blocked_items = Array[String](["Knive", "Music Room Key"])
 
 [node name="CLMR Entrance" parent="Rooms/Boiler Room" unique_id=1837885771 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0881958, 1.121028, -0.700037)
-exit = NodePath("../../CLMainRoom/Boiler Entrance")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0881958, 0.80964327, -1.1675754)
+exit = NodePath("../../Cellar/Boiler Entrance")
 
 [node name="LeaverPlate" type="Area3D" parent="Rooms/Boiler Room" unique_id=1395954457]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.575897, 2.312709, -1.2948782)
 collision_layer = 0
 collision_mask = 4
 script = ExtResource("39_fcxey")
+
+[node name="466096NixuyaDoorUnlock" type="AudioStreamPlayer3D" parent="Rooms/Boiler Room/LeaverPlate" unique_id=1101502904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9864807, 0, 0)
+stream = ExtResource("44_3tptk")
+bus = &"Sounds"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rooms/Boiler Room/LeaverPlate" unique_id=1999316572]
 shape = SubResource("SphereShape3D_uaa7l")
@@ -784,15 +1174,15 @@ libraries/ = SubResource("AnimationLibrary_aaeh5")
 bus = &"Sounds"
 
 [node name="LeaverBox" type="Node3D" parent="Rooms/Boiler Room/LeaverPlate/Plate" unique_id=1562634457]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1634521, 0, 0.34996593)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.1634521, 0, 0.8266411)
 
-[node name="Leaver" type="Sprite3D" parent="Rooms/Boiler Room/LeaverPlate/Plate/LeaverBox" unique_id=1272049413]
-transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, -3.3698063, 0)
-shaded = true
-texture = ExtResource("41_8cv16")
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Rooms/Boiler Room/LeaverPlate/Plate/LeaverBox" unique_id=1519234005]
+transform = Transform3D(1, -8.7422784e-08, 8.742281e-08, 8.742279e-08, 1.3113417e-07, -1, 8.7422784e-08, 1, 1.3113421e-07, 0, -3.4907093, 0.6223917)
+mesh = SubResource("PlaneMesh_w3lt0")
 
 [node name="ButtonPrompt" type="Sprite3D" parent="Rooms/Boiler Room/LeaverPlate" unique_id=575103363]
-transform = Transform3D(0.09, 0, 0, 0, 0.09, 0, 0, 0, 0.09, 0.628952, 1.7543498, 0)
+transform = Transform3D(0.09, 0, 0, 0, 0.09, 0, 0, 0, 0.09, 0.6289673, 0.57928634, 0.375139)
+billboard = 2
 texture = ExtResource("40_q3e22")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Rooms/Boiler Room/LeaverPlate" unique_id=619043548]
@@ -805,11 +1195,11 @@ bus = &"Sounds"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 364.6681, 0, 0)
 
 [node name="CLMR Entrance" parent="Rooms/Coal Room" unique_id=709432730 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46365356, 1.0781189, -0.7850437)
-exit = NodePath("../../CLMainRoom/Coal Locked")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46365356, 0.86995256, -1.1780118)
+exit = NodePath("../../Cellar/Coal Locked")
 
 [node name="Wine Entrance Locked" parent="Rooms/Coal Room" unique_id=1025998204 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.46365356, 1.0781189, 0.7970793)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.46365356, 1.031871, 0.99343204)
 exit = NodePath("../../Wine Celler/Coal Entrance")
 always_locked = true
 
@@ -817,11 +1207,11 @@ always_locked = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -431.95352, 0, 0)
 
 [node name="Wine Entrance" parent="Rooms/Backrooms" unique_id=687149334 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.028107, 1.7151406, -2.2709732)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.028107, 0.84225535, -3.2290127)
 exit = NodePath("../../Wine Celler/Backroom Locked")
 
 [node name="Storage Entrance" parent="Rooms/Backrooms" unique_id=2096128015 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.194733, 1.7151406, -2.2709732)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.194733, 0.79243207, -3.2314394)
 exit = NodePath("../../Storage Room/Backroom Entrance")
 
 [node name="Library" parent="Rooms" unique_id=1799141925 instance=ExtResource("31_phtcn")]
@@ -851,12 +1241,12 @@ exit = NodePath("../../Ball Room/Library Entrance")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -461.32288, 0, 0)
 
 [node name="Backroom Entrance" parent="Rooms/Storage Room" unique_id=1021961248 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17034912, 1.0167222, -2.507536)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17034912, 0.8547106, -3.209105)
 exit = NodePath("../../Backrooms/Storage Entrance")
 
 [node name="CLMR Locked" parent="Rooms/Storage Room" unique_id=667232100 node_paths=PackedStringArray("exit") instance=ExtResource("5_kyxfq")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.17034912, 1.0167222, 0.7109895)
-exit = NodePath("../../CLMainRoom/StorageRoom Entrance")
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.17034912, 0.8830645, 0.7109895)
+exit = NodePath("../../Cellar/StorageRoom Entrance")
 always_locked = true
 
 [node name="?" parent="Rooms" unique_id=153844958 instance=ExtResource("40_nfoxi")]

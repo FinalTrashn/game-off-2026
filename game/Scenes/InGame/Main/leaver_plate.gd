@@ -33,7 +33,8 @@ func _input(event: InputEvent) -> void:
 			$Plate/LeaverBox.visible = true
 			$Plate/AnimationPlayer.play("flip")
 			$CollisionShape3D.disabled = true
-			$"../../CLMainRoom/StorageRoom Entrance".always_locked = false
+			$"../../Cellar/StorageRoom Entrance".always_locked = false
+			
 		else:
 			if !$AnimationPlayer.is_playing():
 				$AnimationPlayer.play("shake")

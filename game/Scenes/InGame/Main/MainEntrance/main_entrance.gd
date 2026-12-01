@@ -6,11 +6,14 @@ extends StaticBody3D
 @export var exit: Node3D
 @onready var player = %Player
 @onready var parent_room = $"../"
+@export var sprite_hidden = false
 var player_overlay_player: AnimationPlayer
 
 var _player_in = false
 
 func _ready() -> void:
+	if sprite_hidden:
+		$Sprite3D.visible = false
 	player_overlay_player = player.get_node("CanvasLayer/Overlays/Black/AnimationPlayer")
 	player_overlay_player.connect("animation_finished", _fade_animation_finished)
 
@@ -31,7 +34,7 @@ func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("interact") and _player_in:
 		player_overlay_player.play("fade_out_in")
 		get_tree().paused = true
-		#$Sounds/DoorNormal.play()
+		$BigDoor.play()
 		await get_tree().create_timer(0.2, true).connect("timeout", func(): move_player())
 		player.room_changed.emit(exit.parent_room.name)
 

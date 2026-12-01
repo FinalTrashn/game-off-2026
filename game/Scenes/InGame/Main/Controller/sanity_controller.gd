@@ -25,6 +25,9 @@ func reset_sanity():
 	var tween = create_tween()
 	tween.tween_property(self, "insanity_ratio", 0, 0.5)
 	
+	if $"../../Rooms/Entrance Room/TutorialPrompt2":
+		$"../../Rooms/Entrance Room/TutorialPrompt2"._on_body_exited(%Player)
+	
 	sanity_drain *= sanity_drain_worsen_percentage
 	if sanity_drain > 0.3:
 		# TODO: disable shroom function
@@ -44,9 +47,15 @@ func _process(delta: float) -> void:
 	gradient.fill_to.x = lerp(vignette_max_out, vignette_max_in, insanity_ratio)
 	sanity_filter.modulate.a = insanity_ratio
 
-
 func _on_sanity_fill_gui_input(event: InputEvent) -> void:
 	if insanity_ratio > 0.3 and event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		print("SanityFill clicked")
-		$"640107Paulwidd8EatingSoundEffect".play()
-		reset_sanity()
+		_refill_sanity()
+
+func _input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed("eat"):
+		_refill_sanity()
+
+func _refill_sanity():
+	$"640107Paulwidd8EatingSoundEffect".play()
+	reset_sanity()

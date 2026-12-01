@@ -1,7 +1,13 @@
 [gd_scene format=3 uid="uid://do4nw4t1ge41p"]
 
+[ext_resource type="Texture2D" uid="uid://bfroqjrbglvy0" path="res://Scenes/InGame/Rooms/CL_Coal/Titelloses 359_20261117131211.png" id="1_574mf"]
+[ext_resource type="Texture2D" uid="uid://c6es2ktjnl3eq" path="res://Scenes/InGame/Rooms/CL_Coal/Titelloses 361_20261117131340.png" id="1_hw80l"]
 [ext_resource type="Material" uid="uid://b8n8be2sxciq" path="res://Scenes/InGame/Sprites/floor2.tres" id="1_qi3i7"]
 [ext_resource type="Material" uid="uid://xrwxtrqrdl0k" path="res://Scenes/InGame/Sprites/wall2.tres" id="2_574mf"]
+[ext_resource type="Texture2D" uid="uid://bmo5tushjpi3w" path="res://Scenes/InGame/Rooms/CL_Bioler/Titelloses 352_20261117124756.png" id="2_5336c"]
+[ext_resource type="Texture2D" uid="uid://css5r3di8in4o" path="res://Scenes/InGame/Rooms/CL_Coal/Titelloses 351_20261117124714.png" id="3_t1sbq"]
+[ext_resource type="Texture2D" uid="uid://coiwpjjn4oxi1" path="res://Scenes/InGame/Rooms/CL_Coal/Titelloses 356_20261117130652.png" id="4_icyqx"]
+[ext_resource type="Texture2D" uid="uid://c46h075tsgjo8" path="res://Scenes/InGame/Rooms/CL_Coal/Titelloses 356_20261117130656.png" id="5_hw80l"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(15.878662, 1.1855469, 1)
@@ -37,12 +43,18 @@ light_energy = 1.6
 light_cull_mask = 4294966275
 shadow_enabled = true
 shadow_caster_mask = 4294966275
-area_size = Vector2(7.0731754, 0.43663782)
+area_range = 5.6
+area_size = Vector2(9.912406, 0.43663782)
 
 [node name="ForegroundLayer" type="Node3D" parent="." unique_id=313849714]
 
 [node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="oil" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=932054587]
+transform = Transform3D(0.72, 0, 0, 0, 0.72, 0, 0, 0, 0.72, -4.582529, 0.41270113, 0.38099658)
+shaded = true
+texture = ExtResource("1_hw80l")
 
 [node name="Entrances" type="Node3D" parent="ForegroundLayer/Background" unique_id=742483697]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
@@ -51,6 +63,36 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1860237, 0, 0)
 collision_layer = 2
 collision_mask = 0
+
+[node name="cob" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=902882466]
+transform = Transform3D(0.93006223, 0, 0.36740202, 0.10173999, -0.96089375, -0.25755036, 0.3530343, 0.27691734, -0.893691, -6.6335096, 0.87368727, 0.26421022)
+shaded = true
+texture = ExtResource("1_574mf")
+
+[node name="cob2" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=511394136]
+transform = Transform3D(-0.8743985, 0, 0.48520848, 0, 1, 0, -0.48520848, 0, -0.8743985, 6.598606, 5.592044, 0.3136878)
+shaded = true
+texture = ExtResource("1_574mf")
+
+[node name="coalbuck" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=1335149364]
+transform = Transform3D(0.67, 0, 0, 0, 0.67, 0, 0, 0, 0.67, -2.7912223, 0.36403108, 0)
+shaded = true
+texture = ExtResource("2_5336c")
+
+[node name="coalbuck2" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=1440470073]
+transform = Transform3D(0.72, 0, 0, 0, 0.72, 0, 0, 0, 0.72, 1.9520206, 0, 0.81085014)
+shaded = true
+texture = ExtResource("3_t1sbq")
+
+[node name="coal" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=204247849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.920641, 1.6340253, 0.5704726)
+shaded = true
+texture = ExtResource("4_icyqx")
+
+[node name="coal2" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=236509623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8289676, 3.743345, 1.2787699)
+shaded = true
+texture = ExtResource("5_hw80l")
 
 [node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)

@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://daepar8rlto32"]
+
+[ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="1_m7vl5"]
+[ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="2_sakbf"]
+[ext_resource type="PackedScene" uid="uid://cur07oucjgsa5" path="res://Common/Table/table.blend" id="3_d2o5m"]
+[ext_resource type="PackedScene" uid="uid://cd711pwici2qd" path="res://Common/Chair1/chair.tscn" id="4_8cbhm"]
+[ext_resource type="Texture2D" uid="uid://cnmr2dy8tm8yu" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231248.png" id="4_ohg3l"]
+[ext_resource type="Texture2D" uid="uid://br47046i76uw5" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231338.png" id="5_5bml1"]
+[ext_resource type="Texture2D" uid="uid://cugc4afdmdp34" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231544.png" id="5_7slmi"]
+[ext_resource type="Texture2D" uid="uid://cybl0xx5fy3tm" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231642.png" id="6_cc6kn"]
+[ext_resource type="Texture2D" uid="uid://bavjsu2ejpupn" path="res://Scenes/InGame/Rooms/GF_Lab/Untitled6_20261129231452.png" id="8_ml278"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uaa7l"]
+size = Vector3(31.14766, 6.897705, 1.7861328)
+
+[sub_resource type="QuadMesh" id="QuadMesh_uaa7l"]
+material = ExtResource("1_m7vl5")
+size = Vector2(19.5, 6.425)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ej4cl"]
+size = Vector3(2.4234009, 5.9500732, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_ej4cl"]
+material = ExtResource("1_m7vl5")
+size = Vector2(4.42, 6.38)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_3tdqp"]
+data = PackedVector3Array(-15.7226, 0.5, 1, 15.7226, 0.5, 1, -15.7226, -0.5, 1, 15.7226, 0.5, 1, 15.7226, -0.5, 1, -15.7226, -0.5, 1, 15.7226, 0.5, -1, -15.7226, 0.5, -1, 15.7226, -0.5, -1, -15.7226, 0.5, -1, -15.7226, -0.5, -1, 15.7226, -0.5, -1, 15.7226, 0.5, 1, 15.7226, 0.5, -1, 15.7226, -0.5, 1, 15.7226, 0.5, -1, 15.7226, -0.5, -1, 15.7226, -0.5, 1, -15.7226, 0.5, -1, -15.7226, 0.5, 1, -15.7226, -0.5, -1, -15.7226, 0.5, 1, -15.7226, -0.5, 1, -15.7226, -0.5, -1, 15.7226, 0.5, 1, -15.7226, 0.5, 1, 15.7226, 0.5, -1, -15.7226, 0.5, 1, -15.7226, 0.5, -1, 15.7226, 0.5, -1, -15.7226, -0.5, 1, 15.7226, -0.5, 1, -15.7226, -0.5, -1, 15.7226, -0.5, 1, 15.7226, -0.5, -1, -15.7226, -0.5, -1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_u2d1p"]
+material = ExtResource("2_sakbf")
+size = Vector2(19.665, 4.42)
+
+[node name="CR" type="Node3D" unique_id=848268648]
+
+[node name="ForegroundLayer" type="Node3D" parent="." unique_id=313849714]
+
+[node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Walls" type="Node3D" parent="ForegroundLayer/Background" unique_id=1867525873]
+
+[node name="back_wall" type="StaticBody3D" parent="ForegroundLayer/Background/Walls" unique_id=507487844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.882564, 0, 0)
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/Walls/back_wall" unique_id=1423288674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.052497864, 2.753296, 0.3930664)
+shape = SubResource("BoxShape3D_uaa7l")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Background/Walls/back_wall" unique_id=100089027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.061844826, 2.9211712, 0)
+mesh = SubResource("QuadMesh_uaa7l")
+
+[node name="left_wall" type="StaticBody3D" parent="ForegroundLayer/Background/Walls" unique_id=1749524759]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.1403096, 0, 0.93863964)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/Walls/left_wall" unique_id=2002215041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.043304443, 2.4750366, 0)
+shape = SubResource("BoxShape3D_ej4cl")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Background/Walls/left_wall" unique_id=1428585104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2345145, 2.9218912, 0)
+mesh = SubResource("QuadMesh_ej4cl")
+
+[node name="right_wall" type="StaticBody3D" parent="ForegroundLayer/Background/Walls" unique_id=1743980637]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -22.736246, 0, 0.93863827)
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="ForegroundLayer/Background/Walls/right_wall" unique_id=331006236]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.2345158, 2.9218912, -0.018663406)
+mesh = SubResource("QuadMesh_ej4cl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/Walls/right_wall" unique_id=1071312842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.043304443, 2.4750366, 0)
+shape = SubResource("BoxShape3D_ej4cl")
+
+[node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="Floor" type="StaticBody3D" parent="ForegroundLayer/Floor" unique_id=2032125679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.882564, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Floor/Floor" unique_id=151252201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.20819688, 0)
+shape = SubResource("ConcavePolygonShape3D_3tdqp")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Floor/Floor" unique_id=1710741899]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.19882369, 1.196444)
+mesh = SubResource("QuadMesh_u2d1p")
+
+[node name="Foreground" type="Node3D" parent="ForegroundLayer" unique_id=201959878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.656, 0.5)
+
+[node name="table" parent="ForegroundLayer" unique_id=744538860 instance=ExtResource("3_d2o5m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.201752, -0.20819664, 1.4576235)
+
+[node name="Sprite3D38" type="Sprite3D" parent="ForegroundLayer/table" unique_id=2025332693]
+transform = Transform3D(8.147044e-10, 0.047477476, 0.015680868, 4.1506123e-09, 0.015680868, -0.047477476, -0.05, 2.0753064e-09, -3.6857064e-09, -0.4838302, 1.1364527, -1.0100775)
+shaded = true
+texture = ExtResource("4_ohg3l")
+
+[node name="Sprite3D43" type="Sprite3D" parent="ForegroundLayer/table" unique_id=384158417]
+transform = Transform3D(8.147044e-10, 0.047477476, 0.015680868, 4.1506123e-09, 0.015680868, -0.047477476, -0.05, 2.0753064e-09, -3.6857064e-09, 0.073661566, 1.1364527, -1.005209)
+shaded = true
+texture = ExtResource("5_7slmi")
+
+[node name="Sprite3D44" type="Sprite3D" parent="ForegroundLayer/table" unique_id=1570013449]
+transform = Transform3D(8.147044e-10, 0.047477476, 0.015680868, 4.1506123e-09, 0.015680868, -0.047477476, -0.05, 2.0753064e-09, -3.6857064e-09, 0.073661566, 1.1364527, 0.5690527)
+shaded = true
+texture = ExtResource("6_cc6kn")
+
+[node name="Sprite3D39" type="Sprite3D" parent="ForegroundLayer/table" unique_id=839915728]
+transform = Transform3D(8.147044e-10, 0.047477476, 0.015680868, 4.1506123e-09, 0.015680868, -0.047477476, -0.05, 2.0753064e-09, -3.6857064e-09, -0.4838302, 1.1364527, 0.7798033)
+shaded = true
+texture = ExtResource("4_ohg3l")
+
+[node name="Sprite3D40" type="Sprite3D" parent="ForegroundLayer/table" unique_id=2103344480]
+transform = Transform3D(5.203916e-10, 0.046229824, 0.019047413, 4.0415387e-09, 0.019047413, -0.046229824, -0.05000001, 2.0207698e-09, -3.5385501e-09, -0.22522712, 1.1936212, -0.24974728)
+shaded = true
+texture = ExtResource("5_5bml1")
+
+[node name="Sprite3D41" type="Sprite3D" parent="ForegroundLayer/table" unique_id=1477300978]
+transform = Transform3D(0.011142095, 0.04184087, 0.02500392, 3.7521932e-09, 0.025648871, -0.042920113, -0.04874273, 0.009564398, 0.005715638, -0.22522724, 1.1936212, 1.285738)
+shaded = true
+texture = ExtResource("5_5bml1")
+
+[node name="Sprite3D42" type="Sprite3D" parent="ForegroundLayer/table" unique_id=456800614]
+transform = Transform3D(0.011142095, 0.04184087, 0.02500392, 3.7521932e-09, 0.025648871, -0.042920113, -0.04874273, 0.009564398, 0.005715638, -0.22522712, 1.1936212, 0.04333687)
+shaded = true
+texture = ExtResource("8_ml278")
+
+[node name="Chair" parent="ForegroundLayer" unique_id=660549112 instance=ExtResource("4_8cbhm")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -13.689371, 0.15637517, 2.8937056)

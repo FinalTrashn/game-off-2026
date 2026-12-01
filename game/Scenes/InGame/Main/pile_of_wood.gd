@@ -30,34 +30,37 @@ func _physics_process(delta: float) -> void:
 		button_prompt.modulate = lerp(button_prompt.modulate, Color.TRANSPARENT, 0.2)
 
 func _input(event: InputEvent) -> void:
-	if Input.is_action_just_pressed("interact") and _player_here:
+	if event.is_action_pressed("interact") and _player_here:
 		if %Player.get_node("Workers/InventoryManager").primary_item == item_needed:
-			#removes any things to interact with
 			$Area3D.queue_free()
 			button_prompt.queue_free()
 			%Player.del_prim_item()
 			
-			#final start and deletion
 			$AnimationPlayer/use.play()
 			
-			var target: GeometryInstance3D = null
+			# turn off this body's own collision right away
+			set_deferred("collision_layer", 0)
+			set_deferred("collision_mask", 0)
+			for shape in find_children("*", "CollisionShape3D", true, false):
+				shape.set_deferred("disabled", true)
+				
+			var targets: Array[GeometryInstance3D] = []
 			for c in get_children():
-				if c is CollisionObject3D: #deletes the collision objects so the player can already go
-					c.queue_free()
-				elif c is MeshInstance3D:
-					target = c
-					break  # mesh has prio
-				elif c is Sprite3D and target == null:
-					target = c  # only using sprite if no mesh is found
-			
-			if target == null:
+				if c is MeshInstance3D or c is Sprite3D:
+					targets.append(c)
+					
+			if targets.is_empty():
 				push_error(name, " had the error that it didnt find a mesh or sprite")
 				return
-			
+				
+			if not %LayerController.currently_on_background_layer:
+				%LayerController.currently_colliding_with_wall = false
+				
 			var tw := create_tween()
-			tw.tween_property(target, "transparency", 1.0, 2)
-			tw.tween_callback(queue_free)  
+			tw.set_parallel(true)
+			for t in targets:
+				tw.tween_property(t, "transparency", 1.0, 2)
+			tw.chain().tween_callback(queue_free)
 		else:
 			if !$AnimationPlayer.is_playing():
 				$AnimationPlayer.play("shake")
-			

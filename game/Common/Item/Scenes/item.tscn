@@ -75,6 +75,7 @@ font_size = 670
 horizontal_alignment = 0
 
 [node name="Sprite3D" type="Sprite3D" parent="ButtonPrompt" unique_id=1995033333]
+billboard = 2
 texture = ExtResource("3_ok18s")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

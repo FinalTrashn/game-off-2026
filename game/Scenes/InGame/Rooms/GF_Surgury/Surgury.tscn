@@ -1,7 +1,54 @@
 [gd_scene format=3 uid="uid://c1t01g1smawnb"]
 
+[ext_resource type="Texture2D" uid="uid://phrejtv8f57u" path="res://Scenes/InGame/Rooms/GF_Surgury/Titelloses 394_20261129221516.png" id="1_7p41h"]
 [ext_resource type="Material" uid="uid://dinlifwes2bb2" path="res://Scenes/InGame/Sprites/floor3.tres" id="1_nkxit"]
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="2_7p41h"]
+[ext_resource type="Texture2D" uid="uid://cgufjevpx35m" path="res://Scenes/InGame/Rooms/GF_Surgury/Titelloses 394_20261129221651.png" id="2_s31ct"]
+[ext_resource type="Texture2D" uid="uid://bivtrx6botvy8" path="res://Scenes/InGame/Rooms/GF_Surgury/Untitled4_20261129225736.png" id="3_acweo"]
+[ext_resource type="Texture2D" uid="uid://bdeu6mgjgb6lo" path="res://Scenes/InGame/Rooms/GF_Surgury/Titelloses 394_20261129222053.png" id="3_gvtm3"]
+[ext_resource type="Texture2D" uid="uid://dr2ag31040uew" path="res://Scenes/InGame/Rooms/GF_Surgury/Untitled4_20261129230019.png" id="4_rxvl0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w3lt0"]
+size = Vector3(6.4763794, 4.216675, 2.5977783)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s31ct"]
+transparency = 1
+albedo_texture = ExtResource("1_7p41h")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_w3lt0"]
+material = SubResource("StandardMaterial3D_s31ct")
+size = Vector2(6, 6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gvtm3"]
+transparency = 1
+albedo_texture = ExtResource("2_s31ct")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_acweo"]
+material = SubResource("StandardMaterial3D_gvtm3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rxvl0"]
+transparency = 1
+albedo_texture = ExtResource("3_acweo")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_fu85p"]
+material = SubResource("StandardMaterial3D_rxvl0")
+size = Vector2(1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fu85p"]
+transparency = 1
+albedo_texture = ExtResource("4_rxvl0")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_u5tfe"]
+material = SubResource("StandardMaterial3D_fu85p")
+size = Vector2(0.5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_acweo"]
+transparency = 1
+albedo_texture = ExtResource("3_gvtm3")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_rxvl0"]
+material = SubResource("StandardMaterial3D_acweo")
+size = Vector2(7, 7)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(21.5, 1.1855469, 1)
@@ -40,13 +87,50 @@ area_size = Vector2(50.348717, 0.43663782)
 [node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 
-[node name="Entrances" type="Node3D" parent="ForegroundLayer/Background" unique_id=742483697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
-
-[node name="BackgroundWall" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
+[node name="Hindern" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1860237, 0, 0)
-collision_layer = 2
+collision_layer = 3
 collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/Hindern" unique_id=258058898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16366577, 1.6083374, 0.79888916)
+shape = SubResource("BoxShape3D_w3lt0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=1135307334]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -8.289654, 1.9864383, 1.294584)
+mesh = SubResource("PlaneMesh_w3lt0")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=106392239]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -3.222399, 0.13089818, 0.39763862)
+mesh = SubResource("PlaneMesh_acweo")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=1644370620]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 8.674307, 0.13089818, 0.39763862)
+mesh = SubResource("PlaneMesh_acweo")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=104089284]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 8.674307, 0.7117408, 0.09330481)
+mesh = SubResource("PlaneMesh_fu85p")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=1345712748]
+transform = Transform3D(0.975817, -0.0527725, -0.21212302, 0, 0.9704198, -0.24142349, 0.21858889, 0.23558515, 0.94695216, 7.3614388, -0.42186302, 0.5715577)
+mesh = SubResource("PlaneMesh_fu85p")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=927926835]
+transform = Transform3D(-0.98270166, 0.044710614, 0.17971772, 0.056233667, 0.9966408, 0.059540585, -0.17645185, 0.06861687, -0.98191476, 9.205546, -0.42186302, 1.1365659)
+mesh = SubResource("PlaneMesh_fu85p")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=1498341664]
+transform = Transform3D(-0.8096105, 0.06288196, -0.5835895, -0.1638574, 0.9305063, 0.3275808, 0.56363255, 0.36083838, -0.743044, 8.100001, -0.42186302, 1.0464442)
+mesh = SubResource("PlaneMesh_u5tfe")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=1644253978]
+transform = Transform3D(0.9660692, 0.24633461, 0.07764995, 0.043054134, 0.14284588, -0.9888083, -0.25466952, 0.95860034, 0.12739325, 8.3776, -0.35198766, 0.32333815)
+mesh = SubResource("PlaneMesh_u5tfe")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="ForegroundLayer/Background" unique_id=950075990]
+transform = Transform3D(0.9623111, 0.27195093, -1.1887352e-08, 0, -4.371139e-08, -1, -0.27195093, 0.9623111, -4.2063952e-08, -5.469221, 1.3311732, 1.4926443)
+mesh = SubResource("PlaneMesh_rxvl0")
 
 [node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)

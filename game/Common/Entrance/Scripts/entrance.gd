@@ -16,6 +16,21 @@ var player_overlay_player: AnimationPlayer
 
 var unlocked = false
 
+func _get_frame_size(sprite: Sprite3D) -> Vector2:
+	if sprite.region_enabled:
+		return sprite.region_rect.size
+	return sprite.texture.get_size() / Vector2(sprite.hframes, sprite.vframes)
+
+func _get_sprite_world_size(sprite: Sprite3D) -> float:
+	var size := _get_frame_size(sprite)
+	return maxf(size.x, size.y) * sprite.pixel_size
+
+func fit_sprite(sprite: Sprite3D, target_size: float) -> void:
+	if sprite.texture == null:
+		return
+	var size := _get_frame_size(sprite)
+	sprite.pixel_size = target_size / maxf(size.x, size.y)
+
 func _ready() -> void:
 	player_overlay_player = player.get_node("CanvasLayer/Overlays/Black/AnimationPlayer")
 	player_overlay_player.connect("animation_finished", _fade_animation_finished)
@@ -28,7 +43,14 @@ func _ready() -> void:
 		push_warning("Entrance in ",parent_room.name, " has no exit")
 	
 	if is_stairs:
-		$Sprite.texture = load("res://Common/Entrance/Sprites/stairs.png")
+		var original_size := _get_sprite_world_size($Sprite)
+		
+		if "Down" in name:
+			$Sprite.texture = load("res://Common/Entrance/Sprites/down.png")
+		else:
+			$Sprite.texture = load("res://Common/Entrance/Sprites/stairs.png")
+		
+		fit_sprite($Sprite, original_size)
 		$Sounds/DoorNormal.stream = load("res://Common/Sounds/thunder.ogg")
 	
 	if always_locked and rotation.y != 0.0:
@@ -37,9 +59,17 @@ func _ready() -> void:
 func _fade_animation_finished(anim_name):
 	get_tree().paused = false
 
+# The shape cast also hits floors and walls (they share the player's collision
+# layer), so only count it as "player in range" when the player is the body hit.
+func is_player_in_range() -> bool:
+	for i in $PlayerCollider.get_collision_count():
+		if $PlayerCollider.get_collider(i) == player:
+			return true
+	return false
+
 func _input(event: InputEvent) -> void:
 	if player.is_on_floor() \
-	and $PlayerCollider.is_colliding() \
+	and is_player_in_range() \
 	and Input.is_action_just_pressed("use_door") \
 	and player.teleportation_allowed:
 		if always_locked:
@@ -74,7 +104,7 @@ func move_player():
 	var z_pos = 0 if not on_background else -layer_controller.background_z_offset
 	player.global_position = Vector3(new_pos.x, new_pos.y, z_pos)
 	
-	player.get_node("Sprite").render_priority = -2 * 20 if on_background else 0
+	player.get_node("Sprite").render_priority = player.global_position.z * 10 if on_background else 0
 
 func move_fungus_man_if_in_range():
 	if !fungus_man:
@@ -107,8 +137,9 @@ func move_fungus_man_if_in_range():
 func _physics_process(delta: float) -> void:
 	if always_locked:
 		$ButtonPrompt.visible = false
+		$ButtonPrompt.modulate = Color.TRANSPARENT
 		return
-	if $PlayerCollider.is_colliding():
+	if is_player_in_range():
 		$ButtonPrompt.modulate = lerp($ButtonPrompt.modulate, Color.WHITE, 0.2)
 	else:
 		$ButtonPrompt.modulate = lerp($ButtonPrompt.modulate, Color.TRANSPARENT, 0.2)

@@ -1,7 +1,13 @@
 [gd_scene format=3 uid="uid://co11gsrcf71g4"]
 
+[ext_resource type="Texture2D" uid="uid://dqkscx8iq8t6k" path="res://Scenes/InGame/Rooms/GF_Pantry/Titelloses 369_20261117190713.png" id="1_fc5oo"]
 [ext_resource type="Material" uid="uid://8xe6bbi0egnu" path="res://Scenes/InGame/Sprites/floor1.tres" id="1_t7kjd"]
+[ext_resource type="Texture2D" uid="uid://dybecvouwveog" path="res://Scenes/InGame/Rooms/GF_Pantry/Titelloses 370_20261117190840.png" id="2_8trmp"]
 [ext_resource type="Material" uid="uid://hvqi3h6eh183" path="res://Scenes/InGame/Sprites/wall1.tres" id="2_ndgwk"]
+[ext_resource type="Texture2D" uid="uid://dq42fnvqk48kb" path="res://Scenes/InGame/Rooms/GF_Pantry/Titelloses 371_20261117190807.png" id="3_g5gwi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w3lt0"]
+size = Vector3(2.9907227, 1.40625, 2.4404297)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7t2l5"]
 size = Vector3(12.350098, 1.1855469, 1)
@@ -40,13 +46,29 @@ area_size = Vector2(3.4936523, 0.41581106)
 [node name="Background" type="Node3D" parent="ForegroundLayer" unique_id=66736751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 
-[node name="Entrances" type="Node3D" parent="ForegroundLayer/Background" unique_id=742483697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
-
-[node name="BackgroundWall" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
+[node name="hindern" type="StaticBody3D" parent="ForegroundLayer/Background" unique_id=583479048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1860237, 0, 0)
-collision_layer = 2
+collision_layer = 3
 collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ForegroundLayer/Background/hindern" unique_id=84037297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.703707, 0.35803956, 0.68786097)
+shape = SubResource("BoxShape3D_w3lt0")
+
+[node name="Sprite3D" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=127942107]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 21.352715, 0.52284503, 1.2591221)
+shaded = true
+texture = ExtResource("1_fc5oo")
+
+[node name="Sprite3D2" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=1933318741]
+transform = Transform3D(0.44, 0, 0, 0, 0.44, 0, 0, 0, 0.44, 24.88809, 0.3668909, 0.6797035)
+shaded = true
+texture = ExtResource("2_8trmp")
+
+[node name="Sprite3D3" type="Sprite3D" parent="ForegroundLayer/Background" unique_id=496728691]
+transform = Transform3D(0.64, 0, 0, 0, 0.64, 0, 0, 0, 0.64, 30.929903, 0.40142202, 0.66121864)
+shaded = true
+texture = ExtResource("3_g5gwi")
 
 [node name="Floor" type="Node3D" parent="ForegroundLayer" unique_id=2127064873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)

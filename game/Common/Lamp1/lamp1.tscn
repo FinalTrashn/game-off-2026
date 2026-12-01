@@ -1,7 +1,21 @@
 [gd_scene format=3 uid="uid://dhefm6yod0u11"]
 
+[ext_resource type="PackedScene" uid="uid://duipbspu1rhd2" path="res://Common/Lamp1/lamp1.blend" id="1_rf4nr"]
+
 [node name="Lamp1" type="Node3D" unique_id=1192315633]
 
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1693215101]
+[node name="lamp1" parent="." unique_id=1952368254 instance=ExtResource("1_rf4nr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.027245343)
+
+[node name="li" type="AreaLight3D" parent="." unique_id=620768325]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 0, -0.40568197, -0.034276307)
 light_color = Color(0.5844649, 0.51561487, 0.18656167, 1)
+light_energy = 3.964
+shadow_enabled = true
+area_size = Vector2(3.178615, 1.7991939)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1457246989]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, -0.034276307)
+light_color = Color(0.5844649, 0.51561487, 0.18656167, 1)
+light_energy = 3.964
 shadow_enabled = true

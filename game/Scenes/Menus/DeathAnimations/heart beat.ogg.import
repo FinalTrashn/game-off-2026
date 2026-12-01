@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dvqe7r8txnwkb"
+path="res://.godot/imported/heart beat.ogg-6e18e6d6b9b101643f11a51b7f376bf7.oggvorbisstr"
+
+[deps]
+
+source_file="res://Scenes/Menus/DeathAnimations/heart beat.ogg"
+dest_files=["res://.godot/imported/heart beat.ogg-6e18e6d6b9b101643f11a51b7f376bf7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
