@@ -1,15 +1,10 @@
 extends Node
 
-signal progress_changed(value: float)  # 0.0 - 1.0
+signal progress_changed(value: float)
 signal load_failed(path: String)
 
 const LOADING_SCREEN := "res://Scenes/Menus/Loading/loading.tscn"
 
-## DER SCHEIẞ HIER IS GROD NO KI SLOP
-## DER MUAS NO GECHECKT WERDEN, WEIL KA WIE MA DES MIM SWITCHES MIT ANIMATION MOCHT
-
-## Minimum time the loading screen stays visible. 0 = skip it entirely
-## when the scene is already loaded by the time the first fade finishes.
 var min_loading_time := 0.0
 var fade_time := 0.4
 var fade_color := Color.BLACK
@@ -23,7 +18,7 @@ var _fade_target_alpha: float = 0.0
 
 
 func _ready() -> void:
-	# Overlay above everything, invisible until a fade starts
+	# overlay above everything, invisible until a fade starts
 	var layer := CanvasLayer.new()
 	layer.layer = 128
 	add_child(layer)
@@ -36,7 +31,7 @@ func _ready() -> void:
 	layer.add_child(_overlay)
 
 
-## path: scene to load (a String, never a loaded scene)
+## path: scene to load
 ## properties: {"variable_name": value}, set on the new scene before it starts
 func go_to(path: String, properties: Dictionary = {}) -> void:
 	if busy:
@@ -52,7 +47,7 @@ func go_to(path: String, properties: Dictionary = {}) -> void:
 
 	busy = true
 	progress = 0.0
-	_run(path, properties)  # coroutine, no need to await it
+	_run(path, properties)  # coroutine
 
 
 func _run(path: String, properties: Dictionary) -> void:

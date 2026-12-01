@@ -37,6 +37,10 @@ var currently_penalty_recharging = false
 @onready var layer_controller = %LayerController
 @onready var footstep_sound = $Sounds/footsteps_gatsch
 
+const STAMINA_FULL := Color(1.0, 1.0, 1.0, 1.0)
+const STAMINA_LOW := Color(0.82, 0.303, 0.373, 1.0)
+const STAMINA_PENALTY := Color.WHITE
+
 var is_colliding_with_wall: bool = false
 var last_collider: Node = null
 signal colliding_with_wall(colliding: bool, last_collider: Node, new_collider: Node)
@@ -154,7 +158,7 @@ func handle_sprinting(delta):
 	# stop from using stamina if no stamina left
 	if current_stamina <= 0 and not currently_penalty_recharging:
 		currently_penalty_recharging = true
-		stamina_bar.tint_progress = Color.WHITE
+		stamina_bar.tint_progress = STAMINA_PENALTY
 		blink_player.play("Blink")
 
 	# handle sprinting if not on penalty
@@ -172,17 +176,18 @@ func handle_sprinting(delta):
 		current_speed = walk_speed
 		
 		# regenerate stamina if not already on 100
-		if current_stamina < 100 and is_on_floor():
+		if current_stamina < max_stamina and is_on_floor():
 			current_stamina += stamina_regen * delta
 		# stamina is fully recovered, remove penalty
 		elif currently_penalty_recharging and is_on_floor():
-			stamina_bar.tint_progress = Color.WHITE
 			currently_penalty_recharging = false
 			blink_player.stop()
 	
 	# visualize on ui progress bar
 	if stamina_bar:
 		stamina_bar.value = current_stamina
+		if not currently_penalty_recharging:
+			stamina_bar.tint_progress = STAMINA_LOW.lerp(STAMINA_FULL, clampf(current_stamina / float(max_stamina), 0.0, 1.0))
 
 func _process(delta: float) -> void:
 	# print(current_stamina)
@@ -238,7 +243,7 @@ func _process(delta: float) -> void:
 	move_and_slide()
 	
 	if stamina_bar:
-		if current_stamina >= 100.0:
+		if current_stamina >= max_stamina:
 			$CanvasLayer/Staminabar.modulate = lerp($CanvasLayer/Staminabar.modulate, Color.TRANSPARENT, 0.05)
 		else:
 			$CanvasLayer/Staminabar.modulate = lerp($CanvasLayer/Staminabar.modulate, Color.WHITE, 0.05)
